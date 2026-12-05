@@ -36,6 +36,7 @@ module.exports = {
       items: [
         {type: 'dropdown', label: 'Subjects', position: 'left', items: subjects.map(s => ({label: s.title, to: `/docs/${s.slug}/start-here/`}))},
         {label: 'Study guide', to: '/docs/study-guide/', position: 'left'},
+        {label: 'Concept videos', to: '/docs/youtube-guide/', position: 'left'},
         {label: 'Search notes', to: '/search/', position: 'right'},
       ],
     },

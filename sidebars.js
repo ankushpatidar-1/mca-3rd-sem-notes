@@ -2,6 +2,7 @@ const manifest = require('./content/manifest.json');
 module.exports = {
   notes: [
     'study-guide',
+    'youtube-guide',
     ...manifest.subjects.map(s => ({
       type: 'category',
       label: s.title,
