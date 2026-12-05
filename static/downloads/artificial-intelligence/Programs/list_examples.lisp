@@ -1,0 +1,10 @@
+; Common Lisp list and arithmetic examples
+(format t "~A~%" (+ 2 3))
+(format t "~A~%" (* 4 5))
+(format t "~A~%" (+ 2 (* 3 4)))
+(format t "~A~%" (car '(A B C)))
+(format t "~A~%" (cdr '(A B C)))
+(format t "~A~%" (cons 'A '(B C)))
+(format t "~A~%" (append '(1 2) '(3 4)))
+(format t "~A~%" (length '(A B C)))
+(format t "~A~%" (reverse '(A B C)))

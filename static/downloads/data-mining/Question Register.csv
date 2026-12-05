@@ -1,0 +1,99 @@
+Paper,Question,Question in easy English,Topic groups
+N22,1a,Define data mining and knowledge discovery. Explain how database growth led to mining.,intro; kdd
+N22,1b,Explain major mining issues about methods user interaction speed and varied data.,issues
+N22,2a,Define a data warehouse and compare it with an operational database.,warehouse
+N22,2b,Explain the benefits of a data warehouse.,warehouse
+N22,3a,Explain data cleaning and its approaches.,cleaning
+N22,3b,Explain the primitives used to state a mining task.,primitives
+N22,4a,Explain constraint based association mining.,constraints
+N22,4b,Explain Apriori and ways to improve it.,apriori; efficiency
+N22,5a,Explain partitioning and density based clustering and their uses.,clustering
+N22,5b,Explain data mining tools.,tools
+N22,6a,Explain data warehouse architecture and implementation.,warehousearch; warehouseimpl
+N22,6b,Explain major clustering methods.,clustering
+N22,7a,Explain OLAP operations.,olap
+N22,7b,Explain data marts.,datamart
+N22,8a,Explain how rules are generated from frequent itemsets.,rulegeneration
+N22,8b,Explain major topics in classification and prediction.,classpred
+N23,1a,Define mining and explain its tasks.,intro; functions
+N23,1b,Explain ways to classify data mining systems.,systemtypes
+N23,2a,Explain OLAP operations with examples.,olap
+N23,2b,Explain a multidimensional data model.,cube
+N23,3a,Explain cleaning and methods to fill missing values.,cleaning
+N23,3b,Explain mining primitives and languages.,primitives; languages
+N23,4a,Explain market basket analysis with an example.,association
+N23,4b,Explain constraint based association mining with an example.,constraints
+N23,5,Use Apriori on nine transactions with minimum support 20 percent.,apriori; apriorinumeric
+N23,6a,Explain Naive Bayes classification with an example.,bayes
+N23,6b,Compare classification and clustering.,classpred; clustering; classcluster
+N23,7a,Explain uses of data mining.,applications
+N23,7b,Explain decision tree learning with an example.,tree
+N23,8a,Explain outlier analysis.,outlier
+N23,8b,Explain prediction.,classpred
+N23,8c,Explain clustering.,clustering
+M24,1a,Draw and explain data warehouse architecture.,warehousearch
+M24,1b,Explain knowledge discovery steps.,kdd
+M24,2a,Compare operational databases and warehouses.,warehouse
+M24,2b,Explain data cubes and warehouse schemas.,cube; schemas
+M24,3a,Explain cleaning activities and their process.,cleaning
+M24,3b,Define data processing and explain its need and forms.,processing
+M24,4,Use Apriori on the nine-transaction table with minimum support 20 percent.,apriori; apriorinumeric
+M24,5a,Explain other methods for finding frequent itemsets.,efficiency
+M24,5b,Explain clustering methods with examples.,clustering
+M24,6a,Explain outlier analysis with an example.,outlier
+M24,6b,Explain prediction and why predictive analysis is useful.,classpred
+M24,7a,Explain association rule mining with an example.,association
+M24,7b,Explain multilevel association rules.,multilevel
+M24,8a,Explain OLAP.,olap
+M24,8b,Explain support and confidence.,measures
+M24,8c,Explain concept and class description.,concept
+D24,1a,Explain major mining issues about methods users performance and varied data.,issues
+D24,1b,Give four uses of data mining.,applications
+D24,2a,Explain the needs that led to data mining.,intro
+D24,2b,Explain knowledge discovery stages with an example.,kdd
+D24,3a,Compare operational databases and a warehouse.,warehouse
+D24,3b,Explain data cube computation for warehouse implementation.,cube; cubecompute
+D24,4a,Draw a snowflake schema with an example.,schemas
+D24,4b,Explain OLAP server types.,olapservers
+D24,5a,Compare cleaning and transformation.,cleaning; transformation
+D24,5b,Explain preprocessing methods.,preprocessing
+D24,6a,Use Apriori on four transactions with support 60 percent and confidence 80 percent.,apriori; apriorinumeric
+D24,6b,Explain multilevel rules and checking redundant rules.,multilevel
+D24,7a,Explain how to evaluate classification and prediction.,classpred; evaluation
+D24,7b,Explain K means with an example.,clustering; kmeans
+D24,8a,Explain constraint based association mining.,constraints
+D24,8b,Explain outlier analysis.,outlier
+D24,8c,Explain the Gini index.,tree; gini
+D24,8d,Explain OLAP MOLAP and HOLAP.,olap; olapservers
+D24,8e,Explain data integration.,integration
+J25,1a,Draw and explain knowledge discovery steps.,kdd
+J25,1b,Explain data mining tasks with an example.,functions
+J25,2a,Explain major data mining issues.,issues
+J25,2b,Draw the parts of a typical mining system.,miningarch
+J25,3a,Compare OLTP and OLAP with their features.,warehouse
+J25,3b,Draw a three tier warehouse architecture.,warehousearch
+J25,4a,Explain efficient data cube computation.,cube; cubecompute
+J25,4b,Explain schemas in multidimensional databases.,schemas
+J25,5a,Explain data cleaning methods.,cleaning
+J25,5b,Normalize age 45 to zero to one using the given ages from 13 to 72.,transformation; normalization
+J25,6,Use Apriori on the MONKEY DONKEY MAKE MUCKY COOKIE data with support 60 and confidence 80 percent.,apriori; apriorinumeric; rulegeneration
+J25,7a,Explain K nearest neighbour classification with an example.,knn
+J25,7b,Explain hierarchical clustering.,clustering; hierarchical
+J25,8a,Explain data mining uses in the Indian finance sector.,applications; finance
+J25,8b,Explain types of information retrieval systems.,retrieval
+D25,1a,Define mining and explain its need and importance.,intro
+D25,1b,Explain relational warehouse and transaction data.,datatypes
+D25,2a,Explain concept description association classification prediction clustering and outlier tasks.,functions; concept; association; classpred; clustering; outlier
+D25,2b,Classify mining systems and explain major issues.,systemtypes; issues
+D25,3a,Compare operational databases and warehouses.,warehouse
+D25,3b,Explain multidimensional models and cubes with an example.,cube
+D25,4a,Explain warehouse architecture and its parts.,warehousearch
+D25,4b,Explain warehouse implementation and OLAP role.,warehouseimpl; olap
+D25,5a,Explain cleaning integration and their importance.,cleaning; integration
+D25,5b,Explain reduction discretization and concept hierarchies.,reduction; hierarchy
+D25,6a,Explain characterization and class comparison.,concept
+D25,6b,Explain mining primitives query languages and system architectures.,primitives; languages; miningarch
+D25,7a,Explain association rules market baskets and Apriori.,association; apriori
+D25,7b,Find frequent sets in four ABC transactions at support 50 percent.,apriori; apriorinumeric
+D25,8a,Explain classification prediction and any two classification methods.,classpred
+D25,8b,Explain clustering methods applications and current mining trends.,clustering; applications; trends

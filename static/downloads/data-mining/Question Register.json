@@ -1,0 +1,1058 @@
+{
+  "papers": {
+    "N22": [
+      "November 2022",
+      "mca-301-data-mining-nov-2022.pdf"
+    ],
+    "N23": [
+      "November 2023",
+      "mca-301-data-mining-nov-2023.pdf"
+    ],
+    "M24": [
+      "May 2024",
+      "mca-301-data-mining-may-2024.pdf"
+    ],
+    "D24": [
+      "December 2024",
+      "mca-301-data-mining-dec-2024.pdf"
+    ],
+    "J25": [
+      "June 2025",
+      "mca-301-data-ming-jun-2025.pdf"
+    ],
+    "D25": [
+      "December 2025",
+      "mca-301-data-mining-dec-2025.pdf"
+    ]
+  },
+  "questions": [
+    {
+      "paper": "N22",
+      "question": "1a",
+      "question_in_easy_english": "Define data mining and knowledge discovery. Explain how database growth led to mining.",
+      "topics": [
+        "intro",
+        "kdd"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "1b",
+      "question_in_easy_english": "Explain major mining issues about methods user interaction speed and varied data.",
+      "topics": [
+        "issues"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2a",
+      "question_in_easy_english": "Define a data warehouse and compare it with an operational database.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2b",
+      "question_in_easy_english": "Explain the benefits of a data warehouse.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3a",
+      "question_in_easy_english": "Explain data cleaning and its approaches.",
+      "topics": [
+        "cleaning"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3b",
+      "question_in_easy_english": "Explain the primitives used to state a mining task.",
+      "topics": [
+        "primitives"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4a",
+      "question_in_easy_english": "Explain constraint based association mining.",
+      "topics": [
+        "constraints"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4b",
+      "question_in_easy_english": "Explain Apriori and ways to improve it.",
+      "topics": [
+        "apriori",
+        "efficiency"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5a",
+      "question_in_easy_english": "Explain partitioning and density based clustering and their uses.",
+      "topics": [
+        "clustering"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5b",
+      "question_in_easy_english": "Explain data mining tools.",
+      "topics": [
+        "tools"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6a",
+      "question_in_easy_english": "Explain data warehouse architecture and implementation.",
+      "topics": [
+        "warehousearch",
+        "warehouseimpl"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6b",
+      "question_in_easy_english": "Explain major clustering methods.",
+      "topics": [
+        "clustering"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7a",
+      "question_in_easy_english": "Explain OLAP operations.",
+      "topics": [
+        "olap"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7b",
+      "question_in_easy_english": "Explain data marts.",
+      "topics": [
+        "datamart"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8a",
+      "question_in_easy_english": "Explain how rules are generated from frequent itemsets.",
+      "topics": [
+        "rulegeneration"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8b",
+      "question_in_easy_english": "Explain major topics in classification and prediction.",
+      "topics": [
+        "classpred"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1a",
+      "question_in_easy_english": "Define mining and explain its tasks.",
+      "topics": [
+        "intro",
+        "functions"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1b",
+      "question_in_easy_english": "Explain ways to classify data mining systems.",
+      "topics": [
+        "systemtypes"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2a",
+      "question_in_easy_english": "Explain OLAP operations with examples.",
+      "topics": [
+        "olap"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2b",
+      "question_in_easy_english": "Explain a multidimensional data model.",
+      "topics": [
+        "cube"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3a",
+      "question_in_easy_english": "Explain cleaning and methods to fill missing values.",
+      "topics": [
+        "cleaning"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3b",
+      "question_in_easy_english": "Explain mining primitives and languages.",
+      "topics": [
+        "primitives",
+        "languages"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4a",
+      "question_in_easy_english": "Explain market basket analysis with an example.",
+      "topics": [
+        "association"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4b",
+      "question_in_easy_english": "Explain constraint based association mining with an example.",
+      "topics": [
+        "constraints"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5",
+      "question_in_easy_english": "Use Apriori on nine transactions with minimum support 20 percent.",
+      "topics": [
+        "apriori",
+        "apriorinumeric"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6a",
+      "question_in_easy_english": "Explain Naive Bayes classification with an example.",
+      "topics": [
+        "bayes"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6b",
+      "question_in_easy_english": "Compare classification and clustering.",
+      "topics": [
+        "classpred",
+        "clustering",
+        "classcluster"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7a",
+      "question_in_easy_english": "Explain uses of data mining.",
+      "topics": [
+        "applications"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7b",
+      "question_in_easy_english": "Explain decision tree learning with an example.",
+      "topics": [
+        "tree"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8a",
+      "question_in_easy_english": "Explain outlier analysis.",
+      "topics": [
+        "outlier"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8b",
+      "question_in_easy_english": "Explain prediction.",
+      "topics": [
+        "classpred"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8c",
+      "question_in_easy_english": "Explain clustering.",
+      "topics": [
+        "clustering"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1a",
+      "question_in_easy_english": "Draw and explain data warehouse architecture.",
+      "topics": [
+        "warehousearch"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1b",
+      "question_in_easy_english": "Explain knowledge discovery steps.",
+      "topics": [
+        "kdd"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2a",
+      "question_in_easy_english": "Compare operational databases and warehouses.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2b",
+      "question_in_easy_english": "Explain data cubes and warehouse schemas.",
+      "topics": [
+        "cube",
+        "schemas"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3a",
+      "question_in_easy_english": "Explain cleaning activities and their process.",
+      "topics": [
+        "cleaning"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3b",
+      "question_in_easy_english": "Define data processing and explain its need and forms.",
+      "topics": [
+        "processing"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4",
+      "question_in_easy_english": "Use Apriori on the nine-transaction table with minimum support 20 percent.",
+      "topics": [
+        "apriori",
+        "apriorinumeric"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5a",
+      "question_in_easy_english": "Explain other methods for finding frequent itemsets.",
+      "topics": [
+        "efficiency"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5b",
+      "question_in_easy_english": "Explain clustering methods with examples.",
+      "topics": [
+        "clustering"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6a",
+      "question_in_easy_english": "Explain outlier analysis with an example.",
+      "topics": [
+        "outlier"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6b",
+      "question_in_easy_english": "Explain prediction and why predictive analysis is useful.",
+      "topics": [
+        "classpred"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7a",
+      "question_in_easy_english": "Explain association rule mining with an example.",
+      "topics": [
+        "association"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7b",
+      "question_in_easy_english": "Explain multilevel association rules.",
+      "topics": [
+        "multilevel"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8a",
+      "question_in_easy_english": "Explain OLAP.",
+      "topics": [
+        "olap"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8b",
+      "question_in_easy_english": "Explain support and confidence.",
+      "topics": [
+        "measures"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8c",
+      "question_in_easy_english": "Explain concept and class description.",
+      "topics": [
+        "concept"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1a",
+      "question_in_easy_english": "Explain major mining issues about methods users performance and varied data.",
+      "topics": [
+        "issues"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1b",
+      "question_in_easy_english": "Give four uses of data mining.",
+      "topics": [
+        "applications"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2a",
+      "question_in_easy_english": "Explain the needs that led to data mining.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2b",
+      "question_in_easy_english": "Explain knowledge discovery stages with an example.",
+      "topics": [
+        "kdd"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3a",
+      "question_in_easy_english": "Compare operational databases and a warehouse.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3b",
+      "question_in_easy_english": "Explain data cube computation for warehouse implementation.",
+      "topics": [
+        "cube",
+        "cubecompute"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4a",
+      "question_in_easy_english": "Draw a snowflake schema with an example.",
+      "topics": [
+        "schemas"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4b",
+      "question_in_easy_english": "Explain OLAP server types.",
+      "topics": [
+        "olapservers"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5a",
+      "question_in_easy_english": "Compare cleaning and transformation.",
+      "topics": [
+        "cleaning",
+        "transformation"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5b",
+      "question_in_easy_english": "Explain preprocessing methods.",
+      "topics": [
+        "preprocessing"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6a",
+      "question_in_easy_english": "Use Apriori on four transactions with support 60 percent and confidence 80 percent.",
+      "topics": [
+        "apriori",
+        "apriorinumeric"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6b",
+      "question_in_easy_english": "Explain multilevel rules and checking redundant rules.",
+      "topics": [
+        "multilevel"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7a",
+      "question_in_easy_english": "Explain how to evaluate classification and prediction.",
+      "topics": [
+        "classpred",
+        "evaluation"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7b",
+      "question_in_easy_english": "Explain K means with an example.",
+      "topics": [
+        "clustering",
+        "kmeans"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8a",
+      "question_in_easy_english": "Explain constraint based association mining.",
+      "topics": [
+        "constraints"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8b",
+      "question_in_easy_english": "Explain outlier analysis.",
+      "topics": [
+        "outlier"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8c",
+      "question_in_easy_english": "Explain the Gini index.",
+      "topics": [
+        "tree",
+        "gini"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8d",
+      "question_in_easy_english": "Explain OLAP MOLAP and HOLAP.",
+      "topics": [
+        "olap",
+        "olapservers"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8e",
+      "question_in_easy_english": "Explain data integration.",
+      "topics": [
+        "integration"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1a",
+      "question_in_easy_english": "Draw and explain knowledge discovery steps.",
+      "topics": [
+        "kdd"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1b",
+      "question_in_easy_english": "Explain data mining tasks with an example.",
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2a",
+      "question_in_easy_english": "Explain major data mining issues.",
+      "topics": [
+        "issues"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2b",
+      "question_in_easy_english": "Draw the parts of a typical mining system.",
+      "topics": [
+        "miningarch"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3a",
+      "question_in_easy_english": "Compare OLTP and OLAP with their features.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3b",
+      "question_in_easy_english": "Draw a three tier warehouse architecture.",
+      "topics": [
+        "warehousearch"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4a",
+      "question_in_easy_english": "Explain efficient data cube computation.",
+      "topics": [
+        "cube",
+        "cubecompute"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4b",
+      "question_in_easy_english": "Explain schemas in multidimensional databases.",
+      "topics": [
+        "schemas"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "5a",
+      "question_in_easy_english": "Explain data cleaning methods.",
+      "topics": [
+        "cleaning"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "5b",
+      "question_in_easy_english": "Normalize age 45 to zero to one using the given ages from 13 to 72.",
+      "topics": [
+        "transformation",
+        "normalization"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "6",
+      "question_in_easy_english": "Use Apriori on the MONKEY DONKEY MAKE MUCKY COOKIE data with support 60 and confidence 80 percent.",
+      "topics": [
+        "apriori",
+        "apriorinumeric",
+        "rulegeneration"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7a",
+      "question_in_easy_english": "Explain K nearest neighbour classification with an example.",
+      "topics": [
+        "knn"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7b",
+      "question_in_easy_english": "Explain hierarchical clustering.",
+      "topics": [
+        "clustering",
+        "hierarchical"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8a",
+      "question_in_easy_english": "Explain data mining uses in the Indian finance sector.",
+      "topics": [
+        "applications",
+        "finance"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8b",
+      "question_in_easy_english": "Explain types of information retrieval systems.",
+      "topics": [
+        "retrieval"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "1a",
+      "question_in_easy_english": "Define mining and explain its need and importance.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "1b",
+      "question_in_easy_english": "Explain relational warehouse and transaction data.",
+      "topics": [
+        "datatypes"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "2a",
+      "question_in_easy_english": "Explain concept description association classification prediction clustering and outlier tasks.",
+      "topics": [
+        "functions",
+        "concept",
+        "association",
+        "classpred",
+        "clustering",
+        "outlier"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "2b",
+      "question_in_easy_english": "Classify mining systems and explain major issues.",
+      "topics": [
+        "systemtypes",
+        "issues"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "3a",
+      "question_in_easy_english": "Compare operational databases and warehouses.",
+      "topics": [
+        "warehouse"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "3b",
+      "question_in_easy_english": "Explain multidimensional models and cubes with an example.",
+      "topics": [
+        "cube"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "4a",
+      "question_in_easy_english": "Explain warehouse architecture and its parts.",
+      "topics": [
+        "warehousearch"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "4b",
+      "question_in_easy_english": "Explain warehouse implementation and OLAP role.",
+      "topics": [
+        "warehouseimpl",
+        "olap"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "5a",
+      "question_in_easy_english": "Explain cleaning integration and their importance.",
+      "topics": [
+        "cleaning",
+        "integration"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "5b",
+      "question_in_easy_english": "Explain reduction discretization and concept hierarchies.",
+      "topics": [
+        "reduction",
+        "hierarchy"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "6a",
+      "question_in_easy_english": "Explain characterization and class comparison.",
+      "topics": [
+        "concept"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "6b",
+      "question_in_easy_english": "Explain mining primitives query languages and system architectures.",
+      "topics": [
+        "primitives",
+        "languages",
+        "miningarch"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "7a",
+      "question_in_easy_english": "Explain association rules market baskets and Apriori.",
+      "topics": [
+        "association",
+        "apriori"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "7b",
+      "question_in_easy_english": "Find frequent sets in four ABC transactions at support 50 percent.",
+      "topics": [
+        "apriori",
+        "apriorinumeric"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "8a",
+      "question_in_easy_english": "Explain classification prediction and any two classification methods.",
+      "topics": [
+        "classpred"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "8b",
+      "question_in_easy_english": "Explain clustering methods applications and current mining trends.",
+      "topics": [
+        "clustering",
+        "applications",
+        "trends"
+      ]
+    }
+  ],
+  "topics": {
+    "intro": [
+      1,
+      "Mining meaning need and importance"
+    ],
+    "kdd": [
+      1,
+      "Knowledge discovery steps"
+    ],
+    "functions": [
+      1,
+      "Data mining tasks or functionalities"
+    ],
+    "issues": [
+      1,
+      "Major data mining issues"
+    ],
+    "systemtypes": [
+      1,
+      "Classification of mining systems"
+    ],
+    "datatypes": [
+      1,
+      "Types of data for mining"
+    ],
+    "outlier": [
+      1,
+      "Outlier analysis"
+    ],
+    "warehouse": [
+      2,
+      "Warehouse benefits and operational database comparison"
+    ],
+    "warehousearch": [
+      2,
+      "Warehouse architecture"
+    ],
+    "warehouseimpl": [
+      2,
+      "Warehouse implementation"
+    ],
+    "datamart": [
+      2,
+      "Data marts"
+    ],
+    "cube": [
+      2,
+      "Multidimensional models and cubes"
+    ],
+    "cubecompute": [
+      2,
+      "Efficient cube computation"
+    ],
+    "schemas": [
+      2,
+      "Star snowflake and related schemas"
+    ],
+    "olap": [
+      2,
+      "OLAP idea operations and role"
+    ],
+    "olapservers": [
+      2,
+      "ROLAP MOLAP and HOLAP servers"
+    ],
+    "cleaning": [
+      3,
+      "Data cleaning and missing values"
+    ],
+    "preprocessing": [
+      3,
+      "General preprocessing methods"
+    ],
+    "transformation": [
+      3,
+      "Transformation and scaling"
+    ],
+    "normalization": [
+      3,
+      "Min max numerical problem"
+    ],
+    "integration": [
+      3,
+      "Data integration"
+    ],
+    "reduction": [
+      3,
+      "Data reduction"
+    ],
+    "hierarchy": [
+      3,
+      "Discretization and concept hierarchies"
+    ],
+    "primitives": [
+      3,
+      "Mining task primitives"
+    ],
+    "languages": [
+      3,
+      "Mining query languages"
+    ],
+    "miningarch": [
+      3,
+      "Mining system architecture"
+    ],
+    "concept": [
+      3,
+      "Concept and class description"
+    ],
+    "association": [
+      4,
+      "Association rules and market baskets"
+    ],
+    "measures": [
+      4,
+      "Support and confidence"
+    ],
+    "apriori": [
+      4,
+      "Apriori algorithm"
+    ],
+    "apriorinumeric": [
+      4,
+      "Apriori worked data sets"
+    ],
+    "rulegeneration": [
+      4,
+      "Rules from frequent itemsets"
+    ],
+    "efficiency": [
+      4,
+      "Apriori improvements and other frequent pattern methods"
+    ],
+    "multilevel": [
+      4,
+      "Multilevel association and redundancy"
+    ],
+    "constraints": [
+      4,
+      "Constraint based association mining"
+    ],
+    "classpred": [
+      5,
+      "Classification prediction and evaluation"
+    ],
+    "evaluation": [
+      5,
+      "Evaluation criteria"
+    ],
+    "classcluster": [
+      5,
+      "Classification versus clustering"
+    ],
+    "tree": [
+      5,
+      "Decision trees and Gini index"
+    ],
+    "gini": [
+      5,
+      "Gini index"
+    ],
+    "bayes": [
+      5,
+      "Naive Bayes classification"
+    ],
+    "knn": [
+      5,
+      "K nearest neighbour classification"
+    ],
+    "clustering": [
+      5,
+      "Clustering and major methods"
+    ],
+    "kmeans": [
+      5,
+      "K means method"
+    ],
+    "hierarchical": [
+      5,
+      "Hierarchical clustering"
+    ],
+    "applications": [
+      5,
+      "Applications of data mining"
+    ],
+    "finance": [
+      5,
+      "Finance sector application example"
+    ],
+    "tools": [
+      5,
+      "Data mining tools"
+    ],
+    "trends": [
+      5,
+      "Data mining trends"
+    ],
+    "processing": [
+      0,
+      "General data processing"
+    ],
+    "retrieval": [
+      0,
+      "Information retrieval systems"
+    ]
+  }
+}

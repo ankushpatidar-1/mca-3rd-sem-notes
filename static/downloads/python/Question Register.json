@@ -1,0 +1,1050 @@
+{
+  "papers": {
+    "N22": [
+      "November 2022",
+      "mca-303-1-python-programming-mca-303-nov-2022.pdf"
+    ],
+    "N23": [
+      "November 2023",
+      "mca-303-1-python-programming-nov-2023.pdf"
+    ],
+    "M24": [
+      "May 2024",
+      "mca-303-1-python-programming-may-2024.pdf"
+    ],
+    "D24": [
+      "December 2024",
+      "mca-303-1-python-programming-dec-2024.pdf"
+    ],
+    "J25": [
+      "June 2025",
+      "mca-3031-python-programming-jun-2025.pdf"
+    ],
+    "D25": [
+      "December 2025",
+      "mca-303-elective-1-dec-2025.pdf"
+    ]
+  },
+  "questions": [
+    {
+      "paper": "N22",
+      "question": "1a",
+      "question_in_simple_english": "Explain scope and lifetime of variables with an example.",
+      "topics": [
+        "scope"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "1b",
+      "question_in_simple_english": "Swap two numbers using a function.",
+      "topics": [
+        "swap"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2a",
+      "question_in_simple_english": "Explain a function with parameters and a return value.",
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2b",
+      "question_in_simple_english": "Find the bigger of two numbers using if else.",
+      "topics": [
+        "decisions",
+        "largest"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3a",
+      "question_in_simple_english": "Explain different flow control statements with examples.",
+      "topics": [
+        "decisions",
+        "loops"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3b",
+      "question_in_simple_english": "Read a list of numbers and display sum and average.",
+      "topics": [
+        "sum"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4a",
+      "question_in_simple_english": "Define a tuple and show its immutability.",
+      "topics": [
+        "tuples",
+        "mutable"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4b",
+      "question_in_simple_english": "Perform linear search and print success or failure.",
+      "topics": [
+        "linear"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5a",
+      "question_in_simple_english": "Explain the list copy method with examples.",
+      "topics": [
+        "lists",
+        "clone"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5b",
+      "question_in_simple_english": "Explain the list count method with examples.",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5c",
+      "question_in_simple_english": "Explain the list pop method with examples.",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5d",
+      "question_in_simple_english": "Explain the list sort method with examples.",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6a",
+      "question_in_simple_english": "Explain Python OOP concepts with an example.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6b",
+      "question_in_simple_english": "Create a class and an object to calculate the area of a circle.",
+      "topics": [
+        "oop",
+        "circle"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7a",
+      "question_in_simple_english": "Access data members and call methods using classes and objects.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7b",
+      "question_in_simple_english": "Show pandas and NumPy modules with examples.",
+      "topics": [
+        "external"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8a",
+      "question_in_simple_english": "Give syntax and a program for handling various exceptions.",
+      "topics": [
+        "exceptions"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8b",
+      "question_in_simple_english": "Define a package and explain the steps to create one.",
+      "topics": [
+        "packages"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1a",
+      "question_in_simple_english": "Explain key features and applications of Python.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1b",
+      "question_in_simple_english": "Show the difference between parameters and arguments with examples.",
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2a",
+      "question_in_simple_english": "Circulate the values of N variables.",
+      "topics": [
+        "rotate"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2b",
+      "question_in_simple_english": "Explain different types of control flow statements.",
+      "topics": [
+        "decisions",
+        "loops"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3a",
+      "question_in_simple_english": "Explain variable scope using functions with inputs.",
+      "topics": [
+        "scope"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3b",
+      "question_in_simple_english": "Write a program for binary search on an array.",
+      "topics": [
+        "binary"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4a",
+      "question_in_simple_english": "Explain mutable and immutable types.",
+      "topics": [
+        "mutable"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4b",
+      "question_in_simple_english": "Find selection sort comparisons for 23 5 8 2 87 3 23 8 7 5.",
+      "topics": [
+        "selection"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5a",
+      "question_in_simple_english": "Explain why parent and child class links are useful.",
+      "topics": [
+        "inheritance"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5b",
+      "question_in_simple_english": "Explain different types of methods in a class.",
+      "topics": [
+        "methods"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6a",
+      "question_in_simple_english": "Explain multiple inheritance with an example.",
+      "topics": [
+        "inheritance"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6b",
+      "question_in_simple_english": "Describe file handling operations with examples.",
+      "topics": [
+        "files"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7a",
+      "question_in_simple_english": "Explain the advantages of modules.",
+      "topics": [
+        "modules"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7b",
+      "question_in_simple_english": "Explain how a module keeps its own names.",
+      "topics": [
+        "modules",
+        "namespace"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8a",
+      "question_in_simple_english": "Short note on operator precedence.",
+      "topics": [
+        "operators"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8b",
+      "question_in_simple_english": "Short note on string functions and methods.",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8c",
+      "question_in_simple_english": "Short note on command line arguments.",
+      "topics": [
+        "cli"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8d",
+      "question_in_simple_english": "Short note on fruitful functions.",
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1a",
+      "question_in_simple_english": "Discuss advantages and disadvantages of Python compared with other languages.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1b",
+      "question_in_simple_english": "Explain the order Python uses to work out an expression.",
+      "topics": [
+        "operators"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2a",
+      "question_in_simple_english": "Find the distance between two points.",
+      "topics": [
+        "distance"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2b",
+      "question_in_simple_english": "Explain why a fruitful function returns a value.",
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3a",
+      "question_in_simple_english": "Show the difference between string functions methods and the string module with examples.",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3b",
+      "question_in_simple_english": "Write a program for linear search on a one dimensional array.",
+      "topics": [
+        "linear"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4a",
+      "question_in_simple_english": "Explain why list comprehension is useful with examples.",
+      "topics": [
+        "comprehension"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4b",
+      "question_in_simple_english": "Give bubble sort algorithm and passes for 95 79 23 5 8 2 87 3 19 43 52 3.",
+      "topics": [
+        "bubble"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5a",
+      "question_in_simple_english": "Explain built in dictionary functions and operations.",
+      "topics": [
+        "dictionary"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5b",
+      "question_in_simple_english": "Explain the role of classes and objects in OOP.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6a",
+      "question_in_simple_english": "Explain how to draw and check parent and child class links.",
+      "topics": [
+        "inheritance"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6b",
+      "question_in_simple_english": "Explain the file object and its operations.",
+      "topics": [
+        "files"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7a",
+      "question_in_simple_english": "Explain exception handling with an example.",
+      "topics": [
+        "exceptions"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7b",
+      "question_in_simple_english": "Copy one file to another using command line arguments.",
+      "topics": [
+        "copyfile",
+        "cli"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8a",
+      "question_in_simple_english": "Short note on the format operator.",
+      "topics": [
+        "format"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8b",
+      "question_in_simple_english": "Short note on cloning lists.",
+      "topics": [
+        "clone"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8c",
+      "question_in_simple_english": "Short note on local and global scope.",
+      "topics": [
+        "scope"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8d",
+      "question_in_simple_english": "Short note on values and types.",
+      "topics": [
+        "types"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1a",
+      "question_in_simple_english": "Explain Python data types.",
+      "topics": [
+        "types"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1b",
+      "question_in_simple_english": "Explain any six arithmetic operators with examples.",
+      "topics": [
+        "operators"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2a",
+      "question_in_simple_english": "Calculate the distance between two points.",
+      "topics": [
+        "distance"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2b",
+      "question_in_simple_english": "Swap two numbers.",
+      "topics": [
+        "swap"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3a",
+      "question_in_simple_english": "Explain purpose syntax and meaning of loop statements with examples.",
+      "topics": [
+        "loops"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3b",
+      "question_in_simple_english": "Compare lists and arrays and explain the array module with programs.",
+      "topics": [
+        "arrays"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4a",
+      "question_in_simple_english": "Check whether three sides can form a triangle.",
+      "topics": [
+        "decisions",
+        "triangle"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4b",
+      "question_in_simple_english": "Find the largest of three numbers using a decision statement.",
+      "topics": [
+        "decisions",
+        "largest"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5a",
+      "question_in_simple_english": "Store N numbers in a list and sort using insertion sort.",
+      "topics": [
+        "insertion"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5b",
+      "question_in_simple_english": "Compare tuples and lists.",
+      "topics": [
+        "tuples",
+        "mutable"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6a",
+      "question_in_simple_english": "Explain different ways to copy a dictionary.",
+      "topics": [
+        "dictionary",
+        "dictcopy"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6b",
+      "question_in_simple_english": "Read numbers and display their sum and average.",
+      "topics": [
+        "sum"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7a",
+      "question_in_simple_english": "Explain classes and objects with a program.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7b",
+      "question_in_simple_english": "Explain constructor and destructor with a program.",
+      "topics": [
+        "constructor"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8a",
+      "question_in_simple_english": "Explain exception handling and different exceptions.",
+      "topics": [
+        "exceptions"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8b",
+      "question_in_simple_english": "Write a function to read rgvp.txt line by line and display it.",
+      "topics": [
+        "files"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1a",
+      "question_in_simple_english": "Explain how Python works out an expression.",
+      "topics": [
+        "operators"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1b",
+      "question_in_simple_english": "Swap two integer values.",
+      "topics": [
+        "swap"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2a",
+      "question_in_simple_english": "Discuss selection control statements.",
+      "topics": [
+        "decisions"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2b",
+      "question_in_simple_english": "Write a program for linear search.",
+      "topics": [
+        "linear"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3a",
+      "question_in_simple_english": "Find the sum of an array of numbers.",
+      "topics": [
+        "sum"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3b",
+      "question_in_simple_english": "Explain class instances in detail.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4a",
+      "question_in_simple_english": "Explain any five list functions with examples.",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4b",
+      "question_in_simple_english": "Write a program for binary search.",
+      "topics": [
+        "binary"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "5",
+      "question_in_simple_english": "Define inheritance and explain class hierarchies with examples.",
+      "topics": [
+        "inheritance"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "6a",
+      "question_in_simple_english": "Define a class and explain how to build one.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "6b",
+      "question_in_simple_english": "Show command line arguments with a program.",
+      "topics": [
+        "cli"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7a",
+      "question_in_simple_english": "Define exceptions and explain their support in Python.",
+      "topics": [
+        "exceptions"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7b",
+      "question_in_simple_english": "Explain Python tools for files and folders.",
+      "topics": [
+        "filetools"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8a",
+      "question_in_simple_english": "Short note on Python data types.",
+      "topics": [
+        "types"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8b",
+      "question_in_simple_english": "Short note on string functions.",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8c",
+      "question_in_simple_english": "Short note on Python modules.",
+      "topics": [
+        "modules"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "1a",
+      "question_in_simple_english": "Explain interpreter interactive mode and int float boolean string and list types.",
+      "topics": [
+        "intro",
+        "types"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "1b",
+      "question_in_simple_english": "Exchange two variables without a temporary variable.",
+      "topics": [
+        "swap"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "2a",
+      "question_in_simple_english": "Explain variables expressions statements tuple assignment and operator precedence.",
+      "topics": [
+        "operators"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "2b",
+      "question_in_simple_english": "Find distance between two points.",
+      "topics": [
+        "distance"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "3a",
+      "question_in_simple_english": "Explain if if else and if elif else with examples.",
+      "topics": [
+        "decisions"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "3b",
+      "question_in_simple_english": "Compute GCD of two numbers using a loop.",
+      "topics": [
+        "gcd"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "4a",
+      "question_in_simple_english": "Explain while for break continue and pass.",
+      "topics": [
+        "loops"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "4b",
+      "question_in_simple_english": "Perform binary search on a list.",
+      "topics": [
+        "binary"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "5a",
+      "question_in_simple_english": "Explain string slicing immutability and methods.",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "5b",
+      "question_in_simple_english": "Check whether a string is a palindrome.",
+      "topics": [
+        "palindrome"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "6a",
+      "question_in_simple_english": "Explain lists operations mutability aliasing and cloning.",
+      "topics": [
+        "lists",
+        "clone",
+        "mutable"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "6b",
+      "question_in_simple_english": "Discuss tuples and dictionaries with examples.",
+      "topics": [
+        "tuples",
+        "dictionary"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "7a",
+      "question_in_simple_english": "Explain classes objects and the usefulness of OOP.",
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "7b",
+      "question_in_simple_english": "Create a Student class with roll number name and a display method.",
+      "topics": [
+        "oop",
+        "student"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "8a",
+      "question_in_simple_english": "Explain file handling including reading and writing text files.",
+      "topics": [
+        "files"
+      ]
+    },
+    {
+      "paper": "D25",
+      "question": "8b",
+      "question_in_simple_english": "Count words in a text file and explain exception handling.",
+      "topics": [
+        "wordcount",
+        "exceptions"
+      ]
+    }
+  ],
+  "topics": {
+    "intro": [
+      1,
+      "Python features applications and interpreter"
+    ],
+    "types": [
+      1,
+      "Values and data types"
+    ],
+    "operators": [
+      1,
+      "Operators and expression evaluation"
+    ],
+    "swap": [
+      1,
+      "Swap two variables"
+    ],
+    "rotate": [
+      1,
+      "Circulate N variables"
+    ],
+    "distance": [
+      1,
+      "Distance between two points"
+    ],
+    "functions": [
+      1,
+      "Parameters arguments and fruitful functions"
+    ],
+    "scope": [
+      2,
+      "Local and global scope and lifetime"
+    ],
+    "decisions": [
+      2,
+      "Conditional statements and decision programs"
+    ],
+    "loops": [
+      2,
+      "Loops and control flow"
+    ],
+    "strings": [
+      2,
+      "Strings slicing and methods"
+    ],
+    "linear": [
+      2,
+      "Linear search"
+    ],
+    "binary": [
+      2,
+      "Binary search"
+    ],
+    "sum": [
+      2,
+      "Sum of numbers and average"
+    ],
+    "gcd": [
+      2,
+      "GCD using a loop"
+    ],
+    "palindrome": [
+      2,
+      "String palindrome"
+    ],
+    "largest": [
+      2,
+      "Largest of two or three numbers"
+    ],
+    "triangle": [
+      2,
+      "Triangle validity"
+    ],
+    "arrays": [
+      2,
+      "Lists as arrays and the array module"
+    ],
+    "lists": [
+      3,
+      "List operations and methods"
+    ],
+    "clone": [
+      3,
+      "List aliasing and cloning"
+    ],
+    "mutable": [
+      3,
+      "Mutable and immutable objects"
+    ],
+    "tuples": [
+      3,
+      "Tuples and list comparison"
+    ],
+    "dictionary": [
+      3,
+      "Dictionary operations and copying"
+    ],
+    "dictcopy": [
+      3,
+      "Dictionary copying"
+    ],
+    "comprehension": [
+      3,
+      "List comprehension"
+    ],
+    "selection": [
+      3,
+      "Selection sort and comparison count"
+    ],
+    "bubble": [
+      3,
+      "Bubble sort and passes"
+    ],
+    "insertion": [
+      3,
+      "Insertion sort"
+    ],
+    "oop": [
+      4,
+      "OOP classes objects and instances"
+    ],
+    "inheritance": [
+      4,
+      "Inheritance and class hierarchies"
+    ],
+    "methods": [
+      4,
+      "Instance class and static methods"
+    ],
+    "constructor": [
+      4,
+      "Constructor and destructor"
+    ],
+    "circle": [
+      4,
+      "Circle area using a class"
+    ],
+    "student": [
+      4,
+      "Student class program"
+    ],
+    "exceptions": [
+      5,
+      "Errors and exception handling"
+    ],
+    "files": [
+      5,
+      "Text files and file object operations"
+    ],
+    "modules": [
+      5,
+      "Modules and module namespaces"
+    ],
+    "namespace": [
+      5,
+      "Module namespaces"
+    ],
+    "packages": [
+      5,
+      "Creating a package"
+    ],
+    "cli": [
+      5,
+      "Command line arguments"
+    ],
+    "copyfile": [
+      5,
+      "Copy file program"
+    ],
+    "wordcount": [
+      5,
+      "Word count program"
+    ],
+    "filetools": [
+      5,
+      "Standard library tools for file operations"
+    ],
+    "format": [
+      5,
+      "Format operator"
+    ],
+    "external": [
+      5,
+      "NumPy and pandas historical extra"
+    ]
+  }
+}

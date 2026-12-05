@@ -1,0 +1,25 @@
+{
+  "name": "mca-notes-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCA semester 3 study notes in simple English",
+  "scripts": {
+    "start": "node scripts/build-search.mjs && docusaurus start",
+    "build": "node scripts/build-search.mjs && docusaurus build",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear",
+    "check": "node scripts/build-search.mjs && node scripts/check-content.mjs",
+    "test": "node tests/site.test.cjs"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@mdx-js/react": "3.1.1",
+    "prism-react-renderer": "2.4.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

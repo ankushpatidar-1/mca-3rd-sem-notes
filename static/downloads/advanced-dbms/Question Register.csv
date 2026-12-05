@@ -1,0 +1,35 @@
+Paper,Question,Question in easy English,Topic tags
+November 2023,1(a),Define object-oriented and object-relational databases. Give their main differences and common features.,models
+November 2023,1(b),Compare the architecture of object-oriented and object-relational databases. Give the good and weak points of each.,models
+November 2023,2(a),"Choose SQL3, Oracle XXI, or DB2. Explain how that system handles complex data and its meaning.",semantics; oracle
+November 2023,2(b),Define fragmentation and replication. Compare them and give uses and examples.,fragment
+November 2023,3(a),Explain distributed transactions and concurrency control. Compare them with single-site transactions. State the main problems.,disttxn
+November 2023,3(b),"Explain data partitioning in a distributed database. Show how it helps data storage and query speed, with examples.",partition
+November 2023,4(a),Explain savepoints. Show how they help keep data correct and recover during long transactions.,savepoint; long
+November 2023,4(b),Explain the problems and methods for long transactions. Compare their resource use and recovery with short transactions.,long
+November 2023,5(a),"Explain transaction workflows. Show how they help manage large business tasks, speed, and later changes.",workflow
+November 2023,5(b),Define SQL triggers. Explain their role and give a common use.,trigger
+November 2023,6(a),Explain the good points and problems of recursive queries in real-time databases. Give uses.,recursive
+November 2023,6(b),"Design a set of triggers for a real-time database example. State their events, actions, and effect on the database.",trigger
+November 2023,7(a),Explain problems in modeling and storing image and multimedia data. Compare them with normal text data.,multimedia
+November 2023,7(b),Explain spatial and topological links. Show how GIS uses them to search and study map data.,spatial; gis
+November 2023,8(a),Short-note choice: distributed deadlock.,deadlock
+November 2023,8(b),Short-note choice: k-d tree.,kdtree
+November 2023,8(c),Short-note choice: equality and object reference.,identity
+November 2023,8(d),Short-note choice: multilevel recovery.,multirecovery
+May 2024,1(a),Explain complex data meaning in object-relational database modeling.,semantics
+May 2024,1(b),"Explain objects, object identity, and how it is stored, with examples.",identity
+May 2024,2(a),Explain persistent programming languages and cache coherence.,persistent; cache
+May 2024,2(b),Give a GemStone case study for object-oriented and object-relational database modeling.,gemstone
+May 2024,3(a),Write a full note on Datalog and recursion in Advanced DBMS.,datalog
+May 2024,3(b),"Define parallel and distributed databases, with examples.",parallel
+May 2024,4(a),Define fragmentation and replication for distributed data storage.,fragment
+May 2024,4(b),Explain intra-operator parallelism with an example.,intra
+May 2024,5(a),Explain long duration transactions.,long
+May 2024,5(b),Explain transaction workflows with an example.,workflow
+May 2024,6(a),Write a full note on compensation and database recovery.,recovery
+May 2024,6(b),Explain query processing and concurrency control with an example.,querycontrol
+May 2024,7(a),Explain XML databases and XML web servers.,xml
+May 2024,7(b),Explain R-tree and k-d tree with examples.,rtree; kdtree
+May 2024,8(a),Explain spatial and topological relationships in image and multimedia databases.,spatial
+May 2024,8(b),Explain GIS with an example.,gis

@@ -1,0 +1,55 @@
+Paper,Question,Question in easy English,Topic groups
+N22,1a,Explain the scope and limits of machine learning.,intro
+N22,1b,Compare supervised and unsupervised learning with examples.,types
+N22,2a,Explain different machine learning model types.,models
+N22,2b,Explain any three activation functions.,activation
+N22,3a,Explain why gradient descent is used.,gradient
+N22,3b,Explain the learning type and uses of an autoencoder.,autoencoder
+N22,4a,Explain the use of Bellman equations.,bellman
+N22,4b,Explain transfer learning and one shot learning.,transfer; oneshot
+N22,5a,Give the steps for building a CNN with TensorFlow.,cnnimplementation
+N22,5b,Give the SARSA algorithm and explain its working.,sarsa
+N22,6a,Explain how an RNN works and its types.,rnn
+N22,6b,Explain Q learning.,qlearning
+N22,7a,Explain the SVM model and its advantages.,svm
+N22,7b,Explain uses of machine learning.,applications
+N22,8a,Write a short note on normalizing data sets.,normalization
+N22,8b,Write a short note on backpropagation.,backprop
+N22,8c,Write a short note on stride.,cnnoperations
+N22,8d,Write a short note on BLEU score.,bleu
+N23,1a,Explain the viewpoints and main issues of machine learning.,intro
+N23,1b,Explain hypothesis space and inductive bias.,hypothesis
+N23,2a,Give and explain the backpropagation algorithm.,backprop
+N23,2b,Explain gradient descent with an example.,gradient
+N23,3a,Use K means to divide 5 11 19 27 23 25 6 18 2 8 10 12 31 29 4 into three groups.,kmeans
+N23,3b,Explain subsampling.,cnnoperations
+N23,4a,Explain reinforcement learning and its main ideas.,rl
+N23,4b,Explain types of CNN layers.,cnnlayers
+N23,5a,Explain the goal of SVM and calculate its margin.,svm
+N23,5b,Explain Bayesian learning with an example.,bayes
+N23,6a,Compare supervised and unsupervised learning.,types
+N23,6b,Explain CNN implementation.,cnnimplementation
+N23,7a,Explain speech processing in machine learning.,speech; applications
+N23,7b,Explain data visualization with an example.,visualization
+N23,8a,Write a short note on pooling layers.,cnnoperations
+N23,8b,Write a short note on Bellman equations.,bellman
+N23,8c,Write a short note on ImageNet.,imagenet
+N23,8d,Write a short note on autoencoders.,autoencoder
+M24,1a,Define ML and give its good points and limits.,intro
+M24,1b,Explain data visualization with an example.,visualization
+M24,2a,Compare training and testing data.,traintest
+M24,2b,Explain weight initialization.,initialization
+M24,3a,Use K means to make two groups from the printed list using centres 2 and 4.,kmeans
+M24,3b,Explain an Inception network with a diagram.,inception
+M24,4a,Explain Q learning for fixed action results and rewards.,qlearning
+M24,4b,Explain the importance and difficulties of Bayesian learning.,bayes
+M24,5a,Define a CNN and explain its layers.,cnnlayers
+M24,5b,Explain dimension reduction.,dimension
+M24,6a,Explain an MDP.,mdp
+M24,6b,Define normalization and explain batch normalization with an example.,normalization; batchnorm
+M24,7a,Compare regression and classification.,regclassification
+M24,7b,Explain ML tasks and their benefits.,intro; applications
+M24,8a,Write a short note on sigmoid.,activation
+M24,8b,Write a short note on dropout.,dropout
+M24,8c,Write a short note on value iteration and policy iteration.,iterations
+M24,8d,Write a short note on the RL framework.,rl

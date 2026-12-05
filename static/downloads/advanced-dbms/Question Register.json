@@ -1,0 +1,465 @@
+{
+  "papers": {
+    "N23": {
+      "title": "November 2023",
+      "file": "mca-305-2-advanced-databases-nov-2023.pdf",
+      "physical_pdf_pages": 2,
+      "printed_pages": 4
+    },
+    "M24": {
+      "title": "May 2024",
+      "file": "mca-305-2-advanced-databases-may-2024.pdf",
+      "physical_pdf_pages": 2,
+      "printed_pages": 3
+    }
+  },
+  "topics": {
+    "semantics": {
+      "unit": 1,
+      "title": "Complex data meaning and links",
+      "section": "1.1",
+      "file": "Unit 1 Object Databases"
+    },
+    "identity": {
+      "unit": 1,
+      "title": "Objects, identity, equality, and references",
+      "section": "1.2",
+      "file": "Unit 1 Object Databases"
+    },
+    "models": {
+      "unit": 1,
+      "title": "Object and object-relational database models and architecture",
+      "section": "1.3",
+      "file": "Unit 1 Object Databases"
+    },
+    "persistent": {
+      "unit": 1,
+      "title": "Persistent programming languages",
+      "section": "1.4",
+      "file": "Unit 1 Object Databases"
+    },
+    "cache": {
+      "unit": 1,
+      "title": "Cache coherence",
+      "section": "1.4",
+      "file": "Unit 1 Object Databases"
+    },
+    "gemstone": {
+      "unit": 1,
+      "title": "GemStone case study",
+      "section": "1.5",
+      "file": "Unit 1 Object Databases"
+    },
+    "oracle": {
+      "unit": 1,
+      "title": "Oracle object-relational case study",
+      "section": "1.6",
+      "file": "Unit 1 Object Databases"
+    },
+    "datalog": {
+      "unit": 2,
+      "title": "Datalog and recursion",
+      "section": "2.1",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "parallel": {
+      "unit": 2,
+      "title": "Parallel and distributed databases",
+      "section": "2.2",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "fragment": {
+      "unit": 2,
+      "title": "Fragmentation and replication",
+      "section": "2.3",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "partition": {
+      "unit": 2,
+      "title": "Data partitioning",
+      "section": "2.3",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "intra": {
+      "unit": 2,
+      "title": "Intra-operator parallelism",
+      "section": "2.4",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "disttxn": {
+      "unit": 2,
+      "title": "Distributed transactions and concurrency control",
+      "section": "2.5",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "deadlock": {
+      "unit": 2,
+      "title": "Distributed deadlock",
+      "section": "2.6",
+      "file": "Unit 2 Deductive Parallel and Distributed Databases"
+    },
+    "savepoint": {
+      "unit": 3,
+      "title": "Savepoints",
+      "section": "3.1",
+      "file": "Unit 3 Advanced Transactions"
+    },
+    "long": {
+      "unit": 3,
+      "title": "Long duration transactions",
+      "section": "3.2",
+      "file": "Unit 3 Advanced Transactions"
+    },
+    "workflow": {
+      "unit": 3,
+      "title": "Transaction workflows",
+      "section": "3.3",
+      "file": "Unit 3 Advanced Transactions"
+    },
+    "trigger": {
+      "unit": 4,
+      "title": "SQL triggers and their application",
+      "section": "4.1",
+      "file": "Unit 4 Active and Real Time Databases"
+    },
+    "recursive": {
+      "unit": 4,
+      "title": "Recursive query processing",
+      "section": "4.2",
+      "file": "Unit 4 Active and Real Time Databases"
+    },
+    "recovery": {
+      "unit": 4,
+      "title": "Compensation and database recovery",
+      "section": "4.3",
+      "file": "Unit 4 Active and Real Time Databases"
+    },
+    "multirecovery": {
+      "unit": 4,
+      "title": "Multilevel recovery",
+      "section": "4.3",
+      "file": "Unit 4 Active and Real Time Databases"
+    },
+    "querycontrol": {
+      "unit": 4,
+      "title": "Query processing and concurrency control",
+      "section": "4.4",
+      "file": "Unit 4 Active and Real Time Databases"
+    },
+    "multimedia": {
+      "unit": 5,
+      "title": "Image and multimedia modeling and storage",
+      "section": "5.1",
+      "file": "Unit 5 Multimedia and Web Databases"
+    },
+    "rtree": {
+      "unit": 5,
+      "title": "R-tree",
+      "section": "5.2",
+      "file": "Unit 5 Multimedia and Web Databases"
+    },
+    "kdtree": {
+      "unit": 5,
+      "title": "k-d tree",
+      "section": "5.3",
+      "file": "Unit 5 Multimedia and Web Databases"
+    },
+    "spatial": {
+      "unit": 5,
+      "title": "Spatial and topological relationships",
+      "section": "5.4",
+      "file": "Unit 5 Multimedia and Web Databases"
+    },
+    "gis": {
+      "unit": 5,
+      "title": "Geographic Information Systems (GIS)",
+      "section": "5.5",
+      "file": "Unit 5 Multimedia and Web Databases"
+    },
+    "xml": {
+      "unit": 5,
+      "title": "XML databases and web servers",
+      "section": "5.6",
+      "file": "Unit 5 Multimedia and Web Databases"
+    }
+  },
+  "questions": [
+    {
+      "paper": "N23",
+      "question": "1(a)",
+      "question_in_easy_english": "Define object-oriented and object-relational databases. Give their main differences and common features.",
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1(b)",
+      "question_in_easy_english": "Compare the architecture of object-oriented and object-relational databases. Give the good and weak points of each.",
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2(a)",
+      "question_in_easy_english": "Choose SQL3, Oracle XXI, or DB2. Explain how that system handles complex data and its meaning.",
+      "topics": [
+        "semantics",
+        "oracle"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2(b)",
+      "question_in_easy_english": "Define fragmentation and replication. Compare them and give uses and examples.",
+      "topics": [
+        "fragment"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3(a)",
+      "question_in_easy_english": "Explain distributed transactions and concurrency control. Compare them with single-site transactions. State the main problems.",
+      "topics": [
+        "disttxn"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3(b)",
+      "question_in_easy_english": "Explain data partitioning in a distributed database. Show how it helps data storage and query speed, with examples.",
+      "topics": [
+        "partition"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4(a)",
+      "question_in_easy_english": "Explain savepoints. Show how they help keep data correct and recover during long transactions.",
+      "topics": [
+        "savepoint",
+        "long"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4(b)",
+      "question_in_easy_english": "Explain the problems and methods for long transactions. Compare their resource use and recovery with short transactions.",
+      "topics": [
+        "long"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5(a)",
+      "question_in_easy_english": "Explain transaction workflows. Show how they help manage large business tasks, speed, and later changes.",
+      "topics": [
+        "workflow"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5(b)",
+      "question_in_easy_english": "Define SQL triggers. Explain their role and give a common use.",
+      "topics": [
+        "trigger"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6(a)",
+      "question_in_easy_english": "Explain the good points and problems of recursive queries in real-time databases. Give uses.",
+      "topics": [
+        "recursive"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6(b)",
+      "question_in_easy_english": "Design a set of triggers for a real-time database example. State their events, actions, and effect on the database.",
+      "topics": [
+        "trigger"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7(a)",
+      "question_in_easy_english": "Explain problems in modeling and storing image and multimedia data. Compare them with normal text data.",
+      "topics": [
+        "multimedia"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7(b)",
+      "question_in_easy_english": "Explain spatial and topological links. Show how GIS uses them to search and study map data.",
+      "topics": [
+        "spatial",
+        "gis"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8(a)",
+      "question_in_easy_english": "Short-note choice: distributed deadlock.",
+      "topics": [
+        "deadlock"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8(b)",
+      "question_in_easy_english": "Short-note choice: k-d tree.",
+      "topics": [
+        "kdtree"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8(c)",
+      "question_in_easy_english": "Short-note choice: equality and object reference.",
+      "topics": [
+        "identity"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8(d)",
+      "question_in_easy_english": "Short-note choice: multilevel recovery.",
+      "topics": [
+        "multirecovery"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1(a)",
+      "question_in_easy_english": "Explain complex data meaning in object-relational database modeling.",
+      "topics": [
+        "semantics"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1(b)",
+      "question_in_easy_english": "Explain objects, object identity, and how it is stored, with examples.",
+      "topics": [
+        "identity"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2(a)",
+      "question_in_easy_english": "Explain persistent programming languages and cache coherence.",
+      "topics": [
+        "persistent",
+        "cache"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2(b)",
+      "question_in_easy_english": "Give a GemStone case study for object-oriented and object-relational database modeling.",
+      "topics": [
+        "gemstone"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3(a)",
+      "question_in_easy_english": "Write a full note on Datalog and recursion in Advanced DBMS.",
+      "topics": [
+        "datalog"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3(b)",
+      "question_in_easy_english": "Define parallel and distributed databases, with examples.",
+      "topics": [
+        "parallel"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4(a)",
+      "question_in_easy_english": "Define fragmentation and replication for distributed data storage.",
+      "topics": [
+        "fragment"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4(b)",
+      "question_in_easy_english": "Explain intra-operator parallelism with an example.",
+      "topics": [
+        "intra"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5(a)",
+      "question_in_easy_english": "Explain long duration transactions.",
+      "topics": [
+        "long"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5(b)",
+      "question_in_easy_english": "Explain transaction workflows with an example.",
+      "topics": [
+        "workflow"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6(a)",
+      "question_in_easy_english": "Write a full note on compensation and database recovery.",
+      "topics": [
+        "recovery"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6(b)",
+      "question_in_easy_english": "Explain query processing and concurrency control with an example.",
+      "topics": [
+        "querycontrol"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7(a)",
+      "question_in_easy_english": "Explain XML databases and XML web servers.",
+      "topics": [
+        "xml"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7(b)",
+      "question_in_easy_english": "Explain R-tree and k-d tree with examples.",
+      "topics": [
+        "rtree",
+        "kdtree"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8(a)",
+      "question_in_easy_english": "Explain spatial and topological relationships in image and multimedia databases.",
+      "topics": [
+        "spatial"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8(b)",
+      "question_in_easy_english": "Explain GIS with an example.",
+      "topics": [
+        "gis"
+      ]
+    }
+  ]
+}

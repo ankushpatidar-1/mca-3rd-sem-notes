@@ -1,0 +1,962 @@
+{
+  "papers": {
+    "N22": [
+      "November 2022",
+      "mca-302-artificialc-intelligence-nov-2022.pdf"
+    ],
+    "N23": [
+      "November 2023",
+      "mca-302-artificialc-intelligence-nov-2023.pdf"
+    ],
+    "M24": [
+      "May 2024",
+      "mca-302-artificial-intelligence-may-2024.pdf"
+    ],
+    "D24": [
+      "December 2024",
+      "mca-302-artificial-intelligence-dec-2024.pdf"
+    ],
+    "J25": [
+      "June 2025",
+      "mca-302-artificial-intelligence-jun-2025.pdf"
+    ]
+  },
+  "questions": [
+    {
+      "paper": "N22",
+      "question": "1a",
+      "question_in_easy_english": "Explain an AI technique and its uses.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "1b",
+      "question_in_easy_english": "Explain the role of LISP in AI.",
+      "topics": [
+        "lisp"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2a",
+      "question_in_easy_english": "Explain an inference engine and compare forward and backward chaining.",
+      "topics": [
+        "chaining"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2b",
+      "question_in_easy_english": "Write a short note on A* search.",
+      "topics": [
+        "astar"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3a",
+      "question_in_easy_english": "Explain the main parts of a semantic network.",
+      "topics": [
+        "semantic"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3b",
+      "question_in_easy_english": "Write a short note on learning networks.",
+      "topics": [
+        "learningnet"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4a",
+      "question_in_easy_english": "Explain parsing and compare top-down and bottom-up methods.",
+      "topics": [
+        "parsing"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4b",
+      "question_in_easy_english": "Explain goal stack planning with an example.",
+      "topics": [
+        "planning"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5",
+      "question_in_easy_english": "Explain an expert system and draw its main parts.",
+      "topics": [
+        "expert"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6a",
+      "question_in_easy_english": "Explain recursion with a LISP program.",
+      "topics": [
+        "lispprogram",
+        "recursion"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6b",
+      "question_in_easy_english": "Give the steps for an AND OR graph search.",
+      "topics": [
+        "ao"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7a",
+      "question_in_easy_english": "Compare problem solving and planning.",
+      "topics": [
+        "problem",
+        "planning"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7b",
+      "question_in_easy_english": "Explain the kinds of knowledge needed to build an expert system.",
+      "topics": [
+        "expertknowledge"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8a",
+      "question_in_easy_english": "Write a short note on context free grammar.",
+      "topics": [
+        "cfg"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8b",
+      "question_in_easy_english": "Explain the advantages of MYCIN.",
+      "topics": [
+        "mycin"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8c",
+      "question_in_easy_english": "Write a short note on depth first search.",
+      "topics": [
+        "bfsdfs"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1a",
+      "question_in_easy_english": "Explain problem solving in AI and its steps.",
+      "topics": [
+        "problem"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1b",
+      "question_in_easy_english": "Explain why LISP is used for AI and give its features.",
+      "topics": [
+        "lisp"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2a",
+      "question_in_easy_english": "Write a LISP function to check whether a list is a palindrome.",
+      "topics": [
+        "lispprogram",
+        "palindrome"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2b",
+      "question_in_easy_english": "Explain AO* search with an example.",
+      "topics": [
+        "ao"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3a",
+      "question_in_easy_english": "Explain Dijkstra search with an example.",
+      "topics": [
+        "dijkstra"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3b",
+      "question_in_easy_english": "Explain hill climbing problems and ways to deal with them.",
+      "topics": [
+        "hill"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4a",
+      "question_in_easy_english": "Explain the three levels used to describe a knowledge based agent.",
+      "topics": [
+        "agent"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4b",
+      "question_in_easy_english": "Explain first order logic and atomic and complex sentences.",
+      "topics": [
+        "fol"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5a",
+      "question_in_easy_english": "Explain Skolemization with an example.",
+      "topics": [
+        "skolem"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5b",
+      "question_in_easy_english": "Explain NLP and its uses.",
+      "topics": [
+        "nlp"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6a",
+      "question_in_easy_english": "Make a CFG for strings w c reverse(w), where w uses a and b.",
+      "topics": [
+        "cfg"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6b",
+      "question_in_easy_english": "Explain minimax with an example.",
+      "topics": [
+        "minimax"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7a",
+      "question_in_easy_english": "Explain why probability is needed when facts are uncertain.",
+      "topics": [
+        "probability"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7b",
+      "question_in_easy_english": "Explain an expert system and all its main parts.",
+      "topics": [
+        "expert"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8i",
+      "question_in_easy_english": "Write a short note on Horn clauses.",
+      "topics": [
+        "horn"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8ii",
+      "question_in_easy_english": "Write a short note on syntactic analysis.",
+      "topics": [
+        "parsing"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8iii",
+      "question_in_easy_english": "Write a short note on augmented transition nets.",
+      "topics": [
+        "atn"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8iv",
+      "question_in_easy_english": "Write a short note on probabilistic reasoning.",
+      "topics": [
+        "probability"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1a",
+      "question_in_easy_english": "Define AI and explain an AI technique.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1b",
+      "question_in_easy_english": "Explain basic LISP list functions.",
+      "topics": [
+        "lisplists"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2a",
+      "question_in_easy_english": "Explain heuristic search with an example and steps.",
+      "topics": [
+        "heuristic"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2b",
+      "question_in_easy_english": "Explain constraint satisfaction problems.",
+      "topics": [
+        "csp"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3a",
+      "question_in_easy_english": "Explain knowledge representation and basic first order logic rules.",
+      "topics": [
+        "kr",
+        "fol"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3b",
+      "question_in_easy_english": "Explain Horn clauses and semantic networks with examples.",
+      "topics": [
+        "horn",
+        "semantic"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4a",
+      "question_in_easy_english": "Explain game playing with minimax. The printed question also mentions neural networks.",
+      "topics": [
+        "minimax"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4b",
+      "question_in_easy_english": "Explain the role of NLP with an example.",
+      "topics": [
+        "nlp"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5a",
+      "question_in_easy_english": "Explain knowledge reasoning and learning with examples.",
+      "topics": [
+        "kr",
+        "learning"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5b",
+      "question_in_easy_english": "Explain the stages of data processing.",
+      "topics": [
+        "data"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6a",
+      "question_in_easy_english": "Explain four ways of describing AI with examples.",
+      "topics": [
+        "ai",
+        "categories"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6b",
+      "question_in_easy_english": "Explain frames and their use in knowledge representation.",
+      "topics": [
+        "frames"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7a",
+      "question_in_easy_english": "Explain a Bayes classifier and define the utility theorem.",
+      "topics": [
+        "bayes",
+        "utility"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7b",
+      "question_in_easy_english": "Explain the need and uses of image and face recognition.",
+      "topics": [
+        "vision"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8ai",
+      "question_in_easy_english": "Explain A* search.",
+      "topics": [
+        "astar"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8aii",
+      "question_in_easy_english": "Explain hill climbing.",
+      "topics": [
+        "hill"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8aiii",
+      "question_in_easy_english": "Explain artificial neural networks.",
+      "topics": [
+        "ann"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8aiv",
+      "question_in_easy_english": "Explain types of learning.",
+      "topics": [
+        "learning"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8b",
+      "question_in_easy_english": "Explain a production system with an example.",
+      "topics": [
+        "production"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1a",
+      "question_in_easy_english": "Explain four ways of describing AI with examples.",
+      "topics": [
+        "ai",
+        "categories"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "1b",
+      "question_in_easy_english": "Explain LISP program structure and features.",
+      "topics": [
+        "lisp"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2a",
+      "question_in_easy_english": "Write duplicate_entries in LISP to check for repeated list items.",
+      "topics": [
+        "lispprogram",
+        "duplicates"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "2b",
+      "question_in_easy_english": "Explain A* search with an example.",
+      "topics": [
+        "astar"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3a",
+      "question_in_easy_english": "Explain steepest ascent hill climbing with an example.",
+      "topics": [
+        "hill"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "3b",
+      "question_in_easy_english": "Explain forward and backward chaining.",
+      "topics": [
+        "chaining"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4a",
+      "question_in_easy_english": "Explain knowledge representation using production rules.",
+      "topics": [
+        "production",
+        "kr"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "4b",
+      "question_in_easy_english": "Explain first order logic inference rules for quantifiers.",
+      "topics": [
+        "fol"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5a",
+      "question_in_easy_english": "Explain frames and compare frame and production systems.",
+      "topics": [
+        "frames",
+        "production"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "5b",
+      "question_in_easy_english": "Explain NLP and its stages.",
+      "topics": [
+        "nlp"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6a",
+      "question_in_easy_english": "Make a CFG for a^n b^(2n), where n is at least one.",
+      "topics": [
+        "cfg"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "6b",
+      "question_in_easy_english": "Use 4 litre and 3 litre jugs to get 2 litres in the 4 litre jug. Give states.",
+      "topics": [
+        "problem",
+        "waterjug"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7a",
+      "question_in_easy_english": "Explain Bayes theorem and Bayesian networks.",
+      "topics": [
+        "bayes",
+        "bayesnet"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "7b",
+      "question_in_easy_english": "Explain expert systems their features and uses.",
+      "topics": [
+        "expert"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8i",
+      "question_in_easy_english": "Write a short note on semantic networks.",
+      "topics": [
+        "semantic"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8ii",
+      "question_in_easy_english": "Write a short note on lexical analysis.",
+      "topics": [
+        "nlp"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8iii",
+      "question_in_easy_english": "Write a short note on alpha beta cutoffs.",
+      "topics": [
+        "alphabeta"
+      ]
+    },
+    {
+      "paper": "D24",
+      "question": "8iv",
+      "question_in_easy_english": "Write a short note on fuzzy logic.",
+      "topics": [
+        "fuzzy"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1a",
+      "question_in_easy_english": "Explain why LISP is useful for AI problem solving.",
+      "topics": [
+        "lisp"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "1b",
+      "question_in_easy_english": "Write a LISP program to read three sides and give the triangle type.",
+      "topics": [
+        "lispprogram",
+        "triangle"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2a",
+      "question_in_easy_english": "Explain how low and high heuristic estimates affect A*.",
+      "topics": [
+        "astar"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "2b",
+      "question_in_easy_english": "Give steps for steepest ascent hill climbing.",
+      "topics": [
+        "hill"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3a",
+      "question_in_easy_english": "Explain methods and good properties of knowledge representation.",
+      "topics": [
+        "kr"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "3b",
+      "question_in_easy_english": "Explain why unification is useful.",
+      "topics": [
+        "unification"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4ai",
+      "question_in_easy_english": "Explain minimax with an example.",
+      "topics": [
+        "minimax"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4aii",
+      "question_in_easy_english": "Explain alpha beta pruning with an example.",
+      "topics": [
+        "alphabeta"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "4b",
+      "question_in_easy_english": "Explain NLP stages with an example for each.",
+      "topics": [
+        "nlp"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "5a",
+      "question_in_easy_english": "Draw and explain an expert system and give two uses.",
+      "topics": [
+        "expert"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "5b",
+      "question_in_easy_english": "Explain conditional probability and Bayes rule.",
+      "topics": [
+        "probability",
+        "bayes"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "6a",
+      "question_in_easy_english": "Solve CROSS + ROADS = DANGER using constraints.",
+      "topics": [
+        "csp",
+        "crypt"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "6b",
+      "question_in_easy_english": "Compare depth first and breadth first search.",
+      "topics": [
+        "bfsdfs"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7a",
+      "question_in_easy_english": "Make a partitioned semantic net for God helps those who help themselves.",
+      "topics": [
+        "semantic",
+        "partitioned"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "7b",
+      "question_in_easy_english": "Explain how problem features help choose an AI method.",
+      "topics": [
+        "traits"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8i",
+      "question_in_easy_english": "Write a short note on learning by induction.",
+      "topics": [
+        "learning"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8ii",
+      "question_in_easy_english": "Write a short note on AO*.",
+      "topics": [
+        "ao"
+      ]
+    },
+    {
+      "paper": "J25",
+      "question": "8iii",
+      "question_in_easy_english": "Write a short note on predicate logic models.",
+      "topics": [
+        "fol"
+      ]
+    }
+  ],
+  "topics": {
+    "ai": [
+      1,
+      "AI meaning techniques and uses"
+    ],
+    "categories": [
+      1,
+      "Four ways of describing AI"
+    ],
+    "traits": [
+      1,
+      "Problem features and choice of AI method"
+    ],
+    "lisp": [
+      1,
+      "LISP features structure and role in AI"
+    ],
+    "lisplists": [
+      1,
+      "LISP list functions"
+    ],
+    "lispprogram": [
+      1,
+      "LISP program questions as a group"
+    ],
+    "recursion": [
+      1,
+      "LISP recursion program"
+    ],
+    "palindrome": [
+      1,
+      "LISP palindrome program"
+    ],
+    "duplicates": [
+      1,
+      "LISP repeated item program"
+    ],
+    "triangle": [
+      1,
+      "LISP triangle program"
+    ],
+    "problem": [
+      2,
+      "Problem solving and state space"
+    ],
+    "waterjug": [
+      2,
+      "Water jug problem"
+    ],
+    "production": [
+      2,
+      "Production rules and systems"
+    ],
+    "chaining": [
+      2,
+      "Forward and backward chaining"
+    ],
+    "bfsdfs": [
+      2,
+      "Depth first and breadth first search"
+    ],
+    "heuristic": [
+      2,
+      "General heuristic search"
+    ],
+    "astar": [
+      2,
+      "A* search and heuristic estimates"
+    ],
+    "hill": [
+      2,
+      "Hill climbing and its problems"
+    ],
+    "ao": [
+      2,
+      "AND OR graphs and AO*"
+    ],
+    "csp": [
+      2,
+      "Constraint satisfaction problems"
+    ],
+    "crypt": [
+      2,
+      "CROSS plus ROADS puzzle"
+    ],
+    "kr": [
+      3,
+      "Knowledge representation and reasoning"
+    ],
+    "agent": [
+      3,
+      "Three levels of a knowledge based agent"
+    ],
+    "fol": [
+      3,
+      "First order logic rules and models"
+    ],
+    "horn": [
+      3,
+      "Horn clauses"
+    ],
+    "skolem": [
+      3,
+      "Skolemization"
+    ],
+    "unification": [
+      3,
+      "Unification"
+    ],
+    "semantic": [
+      3,
+      "Semantic networks"
+    ],
+    "partitioned": [
+      3,
+      "Partitioned semantic network"
+    ],
+    "frames": [
+      3,
+      "Frames and comparison with rules"
+    ],
+    "nlp": [
+      4,
+      "NLP uses and stages including lexical analysis"
+    ],
+    "parsing": [
+      4,
+      "Parsing and syntactic analysis"
+    ],
+    "cfg": [
+      4,
+      "Context free grammar and grammar problems"
+    ],
+    "atn": [
+      4,
+      "Augmented transition nets"
+    ],
+    "minimax": [
+      4,
+      "Minimax game search"
+    ],
+    "alphabeta": [
+      4,
+      "Alpha beta pruning"
+    ],
+    "planning": [
+      4,
+      "Planning and goal stack planning"
+    ],
+    "probability": [
+      5,
+      "Probability and uncertain reasoning"
+    ],
+    "bayes": [
+      5,
+      "Bayes theorem and classification"
+    ],
+    "bayesnet": [
+      5,
+      "Bayesian networks"
+    ],
+    "expert": [
+      5,
+      "Expert system parts features and uses"
+    ],
+    "expertknowledge": [
+      5,
+      "Knowledge needed for expert systems"
+    ],
+    "mycin": [
+      5,
+      "MYCIN"
+    ],
+    "learning": [
+      5,
+      "Learning methods and induction"
+    ],
+    "dijkstra": [
+      0,
+      "Dijkstra search"
+    ],
+    "learningnet": [
+      0,
+      "Learning networks unclear old paper term"
+    ],
+    "data": [
+      0,
+      "Stages of data processing"
+    ],
+    "utility": [
+      0,
+      "Utility theorem"
+    ],
+    "vision": [
+      0,
+      "Image and face recognition"
+    ],
+    "ann": [
+      0,
+      "Artificial neural networks"
+    ],
+    "fuzzy": [
+      0,
+      "Fuzzy logic"
+    ]
+  }
+}

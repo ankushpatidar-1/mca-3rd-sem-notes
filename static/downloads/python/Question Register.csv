@@ -1,0 +1,103 @@
+Paper,Question,Question in simple English,Topic groups
+N22,1a,Explain scope and lifetime of variables with an example.,scope
+N22,1b,Swap two numbers using a function.,swap
+N22,2a,Explain a function with parameters and a return value.,functions
+N22,2b,Find the bigger of two numbers using if else.,decisions; largest
+N22,3a,Explain different flow control statements with examples.,decisions; loops
+N22,3b,Read a list of numbers and display sum and average.,sum
+N22,4a,Define a tuple and show its immutability.,tuples; mutable
+N22,4b,Perform linear search and print success or failure.,linear
+N22,5a,Explain the list copy method with examples.,lists; clone
+N22,5b,Explain the list count method with examples.,lists
+N22,5c,Explain the list pop method with examples.,lists
+N22,5d,Explain the list sort method with examples.,lists
+N22,6a,Explain Python OOP concepts with an example.,oop
+N22,6b,Create a class and an object to calculate the area of a circle.,oop; circle
+N22,7a,Access data members and call methods using classes and objects.,oop
+N22,7b,Show pandas and NumPy modules with examples.,external
+N22,8a,Give syntax and a program for handling various exceptions.,exceptions
+N22,8b,Define a package and explain the steps to create one.,packages
+N23,1a,Explain key features and applications of Python.,intro
+N23,1b,Show the difference between parameters and arguments with examples.,functions
+N23,2a,Circulate the values of N variables.,rotate
+N23,2b,Explain different types of control flow statements.,decisions; loops
+N23,3a,Explain variable scope using functions with inputs.,scope
+N23,3b,Write a program for binary search on an array.,binary
+N23,4a,Explain mutable and immutable types.,mutable
+N23,4b,Find selection sort comparisons for 23 5 8 2 87 3 23 8 7 5.,selection
+N23,5a,Explain why parent and child class links are useful.,inheritance
+N23,5b,Explain different types of methods in a class.,methods
+N23,6a,Explain multiple inheritance with an example.,inheritance
+N23,6b,Describe file handling operations with examples.,files
+N23,7a,Explain the advantages of modules.,modules
+N23,7b,Explain how a module keeps its own names.,modules; namespace
+N23,8a,Short note on operator precedence.,operators
+N23,8b,Short note on string functions and methods.,strings
+N23,8c,Short note on command line arguments.,cli
+N23,8d,Short note on fruitful functions.,functions
+M24,1a,Discuss advantages and disadvantages of Python compared with other languages.,intro
+M24,1b,Explain the order Python uses to work out an expression.,operators
+M24,2a,Find the distance between two points.,distance
+M24,2b,Explain why a fruitful function returns a value.,functions
+M24,3a,Show the difference between string functions methods and the string module with examples.,strings
+M24,3b,Write a program for linear search on a one dimensional array.,linear
+M24,4a,Explain why list comprehension is useful with examples.,comprehension
+M24,4b,Give bubble sort algorithm and passes for 95 79 23 5 8 2 87 3 19 43 52 3.,bubble
+M24,5a,Explain built in dictionary functions and operations.,dictionary
+M24,5b,Explain the role of classes and objects in OOP.,oop
+M24,6a,Explain how to draw and check parent and child class links.,inheritance
+M24,6b,Explain the file object and its operations.,files
+M24,7a,Explain exception handling with an example.,exceptions
+M24,7b,Copy one file to another using command line arguments.,copyfile; cli
+M24,8a,Short note on the format operator.,format
+M24,8b,Short note on cloning lists.,clone
+M24,8c,Short note on local and global scope.,scope
+M24,8d,Short note on values and types.,types
+D24,1a,Explain Python data types.,types
+D24,1b,Explain any six arithmetic operators with examples.,operators
+D24,2a,Calculate the distance between two points.,distance
+D24,2b,Swap two numbers.,swap
+D24,3a,Explain purpose syntax and meaning of loop statements with examples.,loops
+D24,3b,Compare lists and arrays and explain the array module with programs.,arrays
+D24,4a,Check whether three sides can form a triangle.,decisions; triangle
+D24,4b,Find the largest of three numbers using a decision statement.,decisions; largest
+D24,5a,Store N numbers in a list and sort using insertion sort.,insertion
+D24,5b,Compare tuples and lists.,tuples; mutable
+D24,6a,Explain different ways to copy a dictionary.,dictionary; dictcopy
+D24,6b,Read numbers and display their sum and average.,sum
+D24,7a,Explain classes and objects with a program.,oop
+D24,7b,Explain constructor and destructor with a program.,constructor
+D24,8a,Explain exception handling and different exceptions.,exceptions
+D24,8b,Write a function to read rgvp.txt line by line and display it.,files
+J25,1a,Explain how Python works out an expression.,operators
+J25,1b,Swap two integer values.,swap
+J25,2a,Discuss selection control statements.,decisions
+J25,2b,Write a program for linear search.,linear
+J25,3a,Find the sum of an array of numbers.,sum
+J25,3b,Explain class instances in detail.,oop
+J25,4a,Explain any five list functions with examples.,lists
+J25,4b,Write a program for binary search.,binary
+J25,5,Define inheritance and explain class hierarchies with examples.,inheritance
+J25,6a,Define a class and explain how to build one.,oop
+J25,6b,Show command line arguments with a program.,cli
+J25,7a,Define exceptions and explain their support in Python.,exceptions
+J25,7b,Explain Python tools for files and folders.,filetools
+J25,8a,Short note on Python data types.,types
+J25,8b,Short note on string functions.,strings
+J25,8c,Short note on Python modules.,modules
+D25,1a,Explain interpreter interactive mode and int float boolean string and list types.,intro; types
+D25,1b,Exchange two variables without a temporary variable.,swap
+D25,2a,Explain variables expressions statements tuple assignment and operator precedence.,operators
+D25,2b,Find distance between two points.,distance
+D25,3a,Explain if if else and if elif else with examples.,decisions
+D25,3b,Compute GCD of two numbers using a loop.,gcd
+D25,4a,Explain while for break continue and pass.,loops
+D25,4b,Perform binary search on a list.,binary
+D25,5a,Explain string slicing immutability and methods.,strings
+D25,5b,Check whether a string is a palindrome.,palindrome
+D25,6a,Explain lists operations mutability aliasing and cloning.,lists; clone; mutable
+D25,6b,Discuss tuples and dictionaries with examples.,tuples; dictionary
+D25,7a,Explain classes objects and the usefulness of OOP.,oop
+D25,7b,Create a Student class with roll number name and a display method.,oop; student
+D25,8a,Explain file handling including reading and writing text files.,files
+D25,8b,Count words in a text file and explain exception handling.,wordcount; exceptions

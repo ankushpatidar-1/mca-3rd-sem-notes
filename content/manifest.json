@@ -1,0 +1,894 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "slug": "python",
+      "title": "Python",
+      "short": "PY",
+      "description": "Learn Python with short steps and worked programs.",
+      "documents": [
+        {
+          "id": "python/start-here",
+          "title": "Python exam notes in easy English",
+          "label": "Start here",
+          "file": "docs/python/start-here.md",
+          "source": "python/00 Start Here.md",
+          "order": 0
+        },
+        {
+          "id": "python/important-topics",
+          "title": "Python important topics and repeated questions",
+          "label": "Important topics and counts",
+          "file": "docs/python/important-topics.md",
+          "source": "python/01 Important Topics and Repeated Questions.md",
+          "order": 1
+        },
+        {
+          "id": "python/unit-1",
+          "title": "Unit 1 Introduction to Python",
+          "label": "Unit 1: Introduction to Python",
+          "file": "docs/python/unit-1.md",
+          "source": "python/Unit 1 Introduction to Python.md",
+          "order": 10
+        },
+        {
+          "id": "python/unit-2",
+          "title": "Unit 2 Control Flow and Functions",
+          "label": "Unit 2: Control Flow and Functions",
+          "file": "docs/python/unit-2.md",
+          "source": "python/Unit 2 Control Flow and Functions.md",
+          "order": 11
+        },
+        {
+          "id": "python/unit-3",
+          "title": "Unit 3 Lists Tuples and Dictionaries",
+          "label": "Unit 3: Lists Tuples and Dictionaries",
+          "file": "docs/python/unit-3.md",
+          "source": "python/Unit 3 Lists Tuples and Dictionaries.md",
+          "order": 12
+        },
+        {
+          "id": "python/unit-4",
+          "title": "Unit 4 Classes and Inheritance",
+          "label": "Unit 4: Classes and Inheritance",
+          "file": "docs/python/unit-4.md",
+          "source": "python/Unit 4 Classes and Inheritance.md",
+          "order": 13
+        },
+        {
+          "id": "python/unit-5",
+          "title": "Unit 5 Files Modules and Packages",
+          "label": "Unit 5: Files Modules and Packages",
+          "file": "docs/python/unit-5.md",
+          "source": "python/Unit 5 Files Modules and Packages.md",
+          "order": 14
+        },
+        {
+          "id": "python/syllabus",
+          "title": "Python syllabus and unit map",
+          "label": "Syllabus and unit map",
+          "file": "docs/python/syllabus.md",
+          "source": "python/02 Syllabus and Unit Map.md",
+          "order": 20
+        },
+        {
+          "id": "python/revision",
+          "title": "Python final revision checklist",
+          "label": "Revision checklist",
+          "file": "docs/python/revision.md",
+          "source": "python/03 Final Revision Checklist.md",
+          "order": 21
+        },
+        {
+          "id": "python/word-meanings",
+          "title": "Easy meanings of Python exam words",
+          "label": "Easy word meanings",
+          "file": "docs/python/word-meanings.md",
+          "source": "python/04 Easy Word Meanings.md",
+          "order": 22
+        },
+        {
+          "id": "python/question-register",
+          "title": "Python old paper question register",
+          "label": "All old-paper questions",
+          "file": "docs/python/question-register.md",
+          "source": "python/Question Register.md",
+          "order": 24
+        },
+        {
+          "id": "python/downloads",
+          "title": "Papers and downloads",
+          "label": "Papers and downloads",
+          "file": "docs/python/downloads.md",
+          "order": 25
+        },
+        {
+          "id": "python/programs",
+          "title": "Python practice programs",
+          "label": "Practice programs",
+          "file": "docs/python/programs.md",
+          "source": "python/Programs/README.md",
+          "order": 26
+        }
+      ],
+      "sourceMarkdownCount": 12,
+      "unitCount": 5,
+      "pdfCount": 7
+    },
+    {
+      "slug": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "short": "AI",
+      "description": "Study search, logic, planning, and intelligent systems.",
+      "documents": [
+        {
+          "id": "artificial-intelligence/start-here",
+          "title": "AI exam notes in easy English",
+          "label": "Start here",
+          "file": "docs/artificial-intelligence/start-here.md",
+          "source": "AI/00 Start Here.md",
+          "order": 0
+        },
+        {
+          "id": "artificial-intelligence/important-topics",
+          "title": "AI important topics and repeated questions",
+          "label": "Important topics and counts",
+          "file": "docs/artificial-intelligence/important-topics.md",
+          "source": "AI/01 Important Topics and Repeated Questions.md",
+          "order": 1
+        },
+        {
+          "id": "artificial-intelligence/unit-1",
+          "title": "Unit 1 AI Basics and LISP",
+          "label": "Unit 1: AI Basics and LISP",
+          "file": "docs/artificial-intelligence/unit-1.md",
+          "source": "AI/Unit 1 AI Basics and LISP.md",
+          "order": 10
+        },
+        {
+          "id": "artificial-intelligence/unit-2",
+          "title": "Unit 2 Problem Solving and Search",
+          "label": "Unit 2: Problem Solving and Search",
+          "file": "docs/artificial-intelligence/unit-2.md",
+          "source": "AI/Unit 2 Problem Solving and Search.md",
+          "order": 11
+        },
+        {
+          "id": "artificial-intelligence/unit-3",
+          "title": "Unit 3 Knowledge Representation",
+          "label": "Unit 3: Knowledge Representation",
+          "file": "docs/artificial-intelligence/unit-3.md",
+          "source": "AI/Unit 3 Knowledge Representation.md",
+          "order": 12
+        },
+        {
+          "id": "artificial-intelligence/unit-4",
+          "title": "Unit 4 Language Games and Planning",
+          "label": "Unit 4: Language Games and Planning",
+          "file": "docs/artificial-intelligence/unit-4.md",
+          "source": "AI/Unit 4 Language Games and Planning.md",
+          "order": 13
+        },
+        {
+          "id": "artificial-intelligence/unit-5",
+          "title": "Unit 5 Probability Expert Systems and Learning",
+          "label": "Unit 5: Probability Expert Systems and Learning",
+          "file": "docs/artificial-intelligence/unit-5.md",
+          "source": "AI/Unit 5 Probability Expert Systems and Learning.md",
+          "order": 14
+        },
+        {
+          "id": "artificial-intelligence/syllabus",
+          "title": "AI syllabus and unit map",
+          "label": "Syllabus and unit map",
+          "file": "docs/artificial-intelligence/syllabus.md",
+          "source": "AI/02 Syllabus and Unit Map.md",
+          "order": 20
+        },
+        {
+          "id": "artificial-intelligence/revision",
+          "title": "AI final revision checklist",
+          "label": "Revision checklist",
+          "file": "docs/artificial-intelligence/revision.md",
+          "source": "AI/03 Final Revision Checklist.md",
+          "order": 21
+        },
+        {
+          "id": "artificial-intelligence/word-meanings",
+          "title": "Easy meanings of AI exam words",
+          "label": "Easy word meanings",
+          "file": "docs/artificial-intelligence/word-meanings.md",
+          "source": "AI/04 Easy Word Meanings.md",
+          "order": 22
+        },
+        {
+          "id": "artificial-intelligence/extra-questions",
+          "title": "Extra AI questions from old papers",
+          "label": "Extra old-paper questions",
+          "file": "docs/artificial-intelligence/extra-questions.md",
+          "source": "AI/05 Extra Old Paper Questions.md",
+          "order": 23
+        },
+        {
+          "id": "artificial-intelligence/question-register",
+          "title": "AI old paper questions",
+          "label": "All old-paper questions",
+          "file": "docs/artificial-intelligence/question-register.md",
+          "source": "AI/Question Register.md",
+          "order": 24
+        },
+        {
+          "id": "artificial-intelligence/downloads",
+          "title": "Papers and downloads",
+          "label": "Papers and downloads",
+          "file": "docs/artificial-intelligence/downloads.md",
+          "order": 25
+        },
+        {
+          "id": "artificial-intelligence/programs",
+          "title": "LISP practice programs",
+          "label": "Practice programs",
+          "file": "docs/artificial-intelligence/programs.md",
+          "source": "AI/Programs/README.md",
+          "order": 26
+        }
+      ],
+      "sourceMarkdownCount": 13,
+      "unitCount": 5,
+      "pdfCount": 6
+    },
+    {
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "short": "ML",
+      "description": "Learn models, neural networks, and worked sums.",
+      "documents": [
+        {
+          "id": "machine-learning/start-here",
+          "title": "Machine learning exam notes in easy English",
+          "label": "Start here",
+          "file": "docs/machine-learning/start-here.md",
+          "source": "machine_learning/00 Start Here.md",
+          "order": 0
+        },
+        {
+          "id": "machine-learning/important-topics",
+          "title": "ML important topics and repeated questions",
+          "label": "Important topics and counts",
+          "file": "docs/machine-learning/important-topics.md",
+          "source": "machine_learning/01 Important Topics and Repeated Questions.md",
+          "order": 1
+        },
+        {
+          "id": "machine-learning/unit-1",
+          "title": "Unit 1 ML Basics and Data",
+          "label": "Unit 1: ML Basics and Data",
+          "file": "docs/machine-learning/unit-1.md",
+          "source": "machine_learning/Unit 1 ML Basics and Data.md",
+          "order": 10
+        },
+        {
+          "id": "machine-learning/unit-2",
+          "title": "Unit 2 Neural Networks and Training",
+          "label": "Unit 2: Neural Networks and Training",
+          "file": "docs/machine-learning/unit-2.md",
+          "source": "machine_learning/Unit 2 Neural Networks and Training.md",
+          "order": 11
+        },
+        {
+          "id": "machine-learning/unit-3",
+          "title": "Unit 3 CNN and Transfer Learning",
+          "label": "Unit 3: CNN and Transfer Learning",
+          "file": "docs/machine-learning/unit-3.md",
+          "source": "machine_learning/Unit 3 CNN and Transfer Learning.md",
+          "order": 12
+        },
+        {
+          "id": "machine-learning/unit-4",
+          "title": "Unit 4 RNN and Reinforcement Learning",
+          "label": "Unit 4: RNN and Reinforcement Learning",
+          "file": "docs/machine-learning/unit-4.md",
+          "source": "machine_learning/Unit 4 RNN and Reinforcement Learning.md",
+          "order": 13
+        },
+        {
+          "id": "machine-learning/unit-5",
+          "title": "Unit 5 SVM Bayesian Learning and Uses",
+          "label": "Unit 5: SVM Bayesian Learning and Uses",
+          "file": "docs/machine-learning/unit-5.md",
+          "source": "machine_learning/Unit 5 SVM Bayesian Learning and Uses.md",
+          "order": 14
+        },
+        {
+          "id": "machine-learning/syllabus",
+          "title": "ML syllabus and unit map",
+          "label": "Syllabus and unit map",
+          "file": "docs/machine-learning/syllabus.md",
+          "source": "machine_learning/02 Syllabus and Unit Map.md",
+          "order": 20
+        },
+        {
+          "id": "machine-learning/revision",
+          "title": "ML final revision checklist",
+          "label": "Revision checklist",
+          "file": "docs/machine-learning/revision.md",
+          "source": "machine_learning/03 Final Revision Checklist.md",
+          "order": 21
+        },
+        {
+          "id": "machine-learning/word-meanings",
+          "title": "Easy meanings of ML exam words",
+          "label": "Easy word meanings",
+          "file": "docs/machine-learning/word-meanings.md",
+          "source": "machine_learning/04 Easy Word Meanings.md",
+          "order": 22
+        },
+        {
+          "id": "machine-learning/question-register",
+          "title": "ML old paper questions",
+          "label": "All old-paper questions",
+          "file": "docs/machine-learning/question-register.md",
+          "source": "machine_learning/Question Register.md",
+          "order": 24
+        },
+        {
+          "id": "machine-learning/downloads",
+          "title": "Papers and downloads",
+          "label": "Papers and downloads",
+          "file": "docs/machine-learning/downloads.md",
+          "order": 25
+        },
+        {
+          "id": "machine-learning/programs",
+          "title": "ML practice programs",
+          "label": "Practice programs",
+          "file": "docs/machine-learning/programs.md",
+          "source": "machine_learning/Programs/README.md",
+          "order": 26
+        }
+      ],
+      "sourceMarkdownCount": 12,
+      "unitCount": 5,
+      "pdfCount": 4
+    },
+    {
+      "slug": "data-mining",
+      "title": "Data Mining",
+      "short": "DM",
+      "description": "Prepare mining methods, Apriori, and data analysis.",
+      "documents": [
+        {
+          "id": "data-mining/start-here",
+          "title": "Data mining exam notes in easy English",
+          "label": "Start here",
+          "file": "docs/data-mining/start-here.md",
+          "source": "data_mining/00 Start Here.md",
+          "order": 0
+        },
+        {
+          "id": "data-mining/important-topics",
+          "title": "Data mining important topics and repeated questions",
+          "label": "Important topics and counts",
+          "file": "docs/data-mining/important-topics.md",
+          "source": "data_mining/01 Important Topics and Repeated Questions.md",
+          "order": 1
+        },
+        {
+          "id": "data-mining/unit-1",
+          "title": "Unit 1 Data Mining Basics",
+          "label": "Unit 1: Data Mining Basics",
+          "file": "docs/data-mining/unit-1.md",
+          "source": "data_mining/Unit 1 Data Mining Basics.md",
+          "order": 10
+        },
+        {
+          "id": "data-mining/unit-2",
+          "title": "Unit 2 Warehouses and OLAP",
+          "label": "Unit 2: Warehouses and OLAP",
+          "file": "docs/data-mining/unit-2.md",
+          "source": "data_mining/Unit 2 Warehouses and OLAP.md",
+          "order": 11
+        },
+        {
+          "id": "data-mining/unit-3",
+          "title": "Unit 3 Data Preparation and Description",
+          "label": "Unit 3: Data Preparation and Description",
+          "file": "docs/data-mining/unit-3.md",
+          "source": "data_mining/Unit 3 Data Preparation and Description.md",
+          "order": 12
+        },
+        {
+          "id": "data-mining/unit-4",
+          "title": "Unit 4 Association Rules and Apriori",
+          "label": "Unit 4: Association Rules and Apriori",
+          "file": "docs/data-mining/unit-4.md",
+          "source": "data_mining/Unit 4 Association Rules and Apriori.md",
+          "order": 13
+        },
+        {
+          "id": "data-mining/unit-5",
+          "title": "Unit 5 Classification Clustering and Uses",
+          "label": "Unit 5: Classification Clustering and Uses",
+          "file": "docs/data-mining/unit-5.md",
+          "source": "data_mining/Unit 5 Classification Clustering and Uses.md",
+          "order": 14
+        },
+        {
+          "id": "data-mining/syllabus",
+          "title": "Data mining syllabus and unit map",
+          "label": "Syllabus and unit map",
+          "file": "docs/data-mining/syllabus.md",
+          "source": "data_mining/02 Syllabus and Unit Map.md",
+          "order": 20
+        },
+        {
+          "id": "data-mining/revision",
+          "title": "Data mining final revision checklist",
+          "label": "Revision checklist",
+          "file": "docs/data-mining/revision.md",
+          "source": "data_mining/03 Final Revision Checklist.md",
+          "order": 21
+        },
+        {
+          "id": "data-mining/word-meanings",
+          "title": "Easy meanings of data mining exam words",
+          "label": "Easy word meanings",
+          "file": "docs/data-mining/word-meanings.md",
+          "source": "data_mining/04 Easy Word Meanings.md",
+          "order": 22
+        },
+        {
+          "id": "data-mining/extra-questions",
+          "title": "Extra data mining questions from old papers",
+          "label": "Extra old-paper questions",
+          "file": "docs/data-mining/extra-questions.md",
+          "source": "data_mining/05 Extra Old Paper Questions.md",
+          "order": 23
+        },
+        {
+          "id": "data-mining/question-register",
+          "title": "Data mining old paper questions",
+          "label": "All old-paper questions",
+          "file": "docs/data-mining/question-register.md",
+          "source": "data_mining/Question Register.md",
+          "order": 24
+        },
+        {
+          "id": "data-mining/downloads",
+          "title": "Papers and downloads",
+          "label": "Papers and downloads",
+          "file": "docs/data-mining/downloads.md",
+          "order": 25
+        },
+        {
+          "id": "data-mining/programs",
+          "title": "Data mining practice program",
+          "label": "Practice programs",
+          "file": "docs/data-mining/programs.md",
+          "source": "data_mining/Programs/README.md",
+          "order": 26
+        }
+      ],
+      "sourceMarkdownCount": 13,
+      "unitCount": 5,
+      "pdfCount": 7
+    },
+    {
+      "slug": "advanced-dbms",
+      "title": "Advanced DBMS",
+      "short": "DB",
+      "description": "Study object databases, transactions, maps, and web data.",
+      "documents": [
+        {
+          "id": "advanced-dbms/start-here",
+          "title": "Advanced DBMS exam notes in easy English",
+          "label": "Start here",
+          "file": "docs/advanced-dbms/start-here.md",
+          "source": "advanced_DBMS/00 Start Here.md",
+          "order": 0
+        },
+        {
+          "id": "advanced-dbms/important-topics",
+          "title": "Important topics and repeated questions",
+          "label": "Important topics and counts",
+          "file": "docs/advanced-dbms/important-topics.md",
+          "source": "advanced_DBMS/01 Important Topics and Repeated Questions.md",
+          "order": 1
+        },
+        {
+          "id": "advanced-dbms/unit-1",
+          "title": "Unit 1: Object databases",
+          "label": "Unit 1: Object Databases",
+          "file": "docs/advanced-dbms/unit-1.md",
+          "source": "advanced_DBMS/Unit 1 Object Databases.md",
+          "order": 10
+        },
+        {
+          "id": "advanced-dbms/unit-2",
+          "title": "Unit 2: Deductive, parallel, and distributed databases",
+          "label": "Unit 2: Deductive Parallel and Distributed Databases",
+          "file": "docs/advanced-dbms/unit-2.md",
+          "source": "advanced_DBMS/Unit 2 Deductive Parallel and Distributed Databases.md",
+          "order": 11
+        },
+        {
+          "id": "advanced-dbms/unit-3",
+          "title": "Unit 3: Advanced transactions",
+          "label": "Unit 3: Advanced Transactions",
+          "file": "docs/advanced-dbms/unit-3.md",
+          "source": "advanced_DBMS/Unit 3 Advanced Transactions.md",
+          "order": 12
+        },
+        {
+          "id": "advanced-dbms/unit-4",
+          "title": "Unit 4: Active and real-time databases",
+          "label": "Unit 4: Active and Real Time Databases",
+          "file": "docs/advanced-dbms/unit-4.md",
+          "source": "advanced_DBMS/Unit 4 Active and Real Time Databases.md",
+          "order": 13
+        },
+        {
+          "id": "advanced-dbms/unit-5",
+          "title": "Unit 5: Multimedia, spatial, and web databases",
+          "label": "Unit 5: Multimedia and Web Databases",
+          "file": "docs/advanced-dbms/unit-5.md",
+          "source": "advanced_DBMS/Unit 5 Multimedia and Web Databases.md",
+          "order": 14
+        },
+        {
+          "id": "advanced-dbms/syllabus",
+          "title": "Syllabus and unit map",
+          "label": "Syllabus and unit map",
+          "file": "docs/advanced-dbms/syllabus.md",
+          "source": "advanced_DBMS/02 Syllabus and Unit Map.md",
+          "order": 20
+        },
+        {
+          "id": "advanced-dbms/revision",
+          "title": "Final revision checklist",
+          "label": "Revision checklist",
+          "file": "docs/advanced-dbms/revision.md",
+          "source": "advanced_DBMS/03 Final Revision Checklist.md",
+          "order": 21
+        },
+        {
+          "id": "advanced-dbms/word-meanings",
+          "title": "Easy meanings of exam words",
+          "label": "Easy word meanings",
+          "file": "docs/advanced-dbms/word-meanings.md",
+          "source": "advanced_DBMS/04 Easy Word Meanings.md",
+          "order": 22
+        },
+        {
+          "id": "advanced-dbms/question-register",
+          "title": "All old-paper questions",
+          "label": "All old-paper questions",
+          "file": "docs/advanced-dbms/question-register.md",
+          "source": "advanced_DBMS/Question Register.md",
+          "order": 24
+        },
+        {
+          "id": "advanced-dbms/downloads",
+          "title": "Papers and downloads",
+          "label": "Papers and downloads",
+          "file": "docs/advanced-dbms/downloads.md",
+          "order": 25
+        },
+        {
+          "id": "advanced-dbms/programs",
+          "title": "Small practice program",
+          "label": "Practice programs",
+          "file": "docs/advanced-dbms/programs.md",
+          "source": "advanced_DBMS/Programs/README.md",
+          "order": 26
+        },
+        {
+          "id": "advanced-dbms/source-info",
+          "title": "Papers and syllabus used",
+          "label": "About the source papers",
+          "file": "docs/advanced-dbms/source-info.md",
+          "source": "advanced_DBMS/Sources/README.md",
+          "order": 27
+        }
+      ],
+      "sourceMarkdownCount": 13,
+      "unitCount": 5,
+      "pdfCount": 3
+    }
+  ],
+  "assets": [
+    {
+      "path": "downloads/python/Programs/add_arguments.py",
+      "sha256": "9e79185ce1aff632ee0a7c99d60bd06c7320ba245c1e935f09ee49809a055283"
+    },
+    {
+      "path": "downloads/python/Programs/binary_search.py",
+      "sha256": "6296ce49241e0d735dc62847b3018e35a23a565425d72ab76057ce8f582ae395"
+    },
+    {
+      "path": "downloads/python/Programs/bubble_sort.py",
+      "sha256": "4495aed7ed820c4007a21cce79222098f9075eef224b96c84b4a16aa54e4af9c"
+    },
+    {
+      "path": "downloads/python/Programs/calculator.py",
+      "sha256": "bf752f2f16a1a07a91d7e97b9ec62f4975adeeef5cb3c1d251e02bf264faea48"
+    },
+    {
+      "path": "downloads/python/Programs/circle.py",
+      "sha256": "709bb28ff52d2991a729fcc85c69fc37e9ac030f4a6ecec522abd7c1b019dce1"
+    },
+    {
+      "path": "downloads/python/Programs/circulate_values.py",
+      "sha256": "b1c437449b9d86e3b48368df6e960e40c9ef54748e68c5e2c979f8164bd5880a"
+    },
+    {
+      "path": "downloads/python/Programs/copy_file.py",
+      "sha256": "f83ccad8b4807f645d87b9f913d72af54526c9ef712aa6bffa780631673db074"
+    },
+    {
+      "path": "downloads/python/Programs/distance.py",
+      "sha256": "326235f76533694d3d16742be70d46410043db917603aae02367958ce39b3725"
+    },
+    {
+      "path": "downloads/python/Programs/factorial.py",
+      "sha256": "66d2aa7ba58578e400f49c554c0a9518c5022b826e7b8c1b6aaf989114132518"
+    },
+    {
+      "path": "downloads/python/Programs/gcd.py",
+      "sha256": "b4cd4fde9d3518ec18b217edb19b951e01f5d7fd653ab94deb38dc733ffa0fb5"
+    },
+    {
+      "path": "downloads/python/Programs/insertion_sort.py",
+      "sha256": "72e3941751b4e0c47ba2f6d7a5ae49017673fe10a077572abb42a927647f3335"
+    },
+    {
+      "path": "downloads/python/Programs/largest_number.py",
+      "sha256": "05c7a90c0c3aca631eefdbe00ec4307a1b7e266c695cc3a641d64067b052be11"
+    },
+    {
+      "path": "downloads/python/Programs/linear_search.py",
+      "sha256": "dc301e2ad093bce15b6baad202bf4ee3bf1608097d1831cfb229d40c5524b26b"
+    },
+    {
+      "path": "downloads/python/Programs/main.py",
+      "sha256": "9b5ca7d5f1855cc901b2807ffec64c2a6b3cb1632654b08120a4595afd182e41"
+    },
+    {
+      "path": "downloads/python/Programs/mypackage/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "downloads/python/Programs/mypackage/arithmetic.py",
+      "sha256": "12141ca5171ea43624b961e04b6ef0e709db4d1b90d1c967bea2706afe4aad27"
+    },
+    {
+      "path": "downloads/python/Programs/palindrome.py",
+      "sha256": "0ddbe1abee4197b1ae96f34330399075060faaa08fb7af66a476597b1823866e"
+    },
+    {
+      "path": "downloads/python/Programs/selection_sort.py",
+      "sha256": "2214cfc0bf83cd78809288e9e1bd72fc61f36d3d5e8f16eec63f5b082e42e480"
+    },
+    {
+      "path": "downloads/python/Programs/source.txt",
+      "sha256": "2bc8407fb6c453cc70e167135142c718e51b5d27e61b5c8d1979c799e4607a38"
+    },
+    {
+      "path": "downloads/python/Programs/student.py",
+      "sha256": "02b97a3b40c6e601b27f811a86d13188f63f8f8cdd2325284ea20e04dd288567"
+    },
+    {
+      "path": "downloads/python/Programs/sum_and_average.py",
+      "sha256": "89805ee137d68a115fabf80c612a5ed9ed302bb789bfbfb0f06b2647cd788d20"
+    },
+    {
+      "path": "downloads/python/Programs/swap.py",
+      "sha256": "ff89290f49f5474574b5e8630a2905fae9af5d22350681d049ea114947597e63"
+    },
+    {
+      "path": "downloads/python/Programs/triangle.py",
+      "sha256": "20aafa7292294376602cea78171a7f4c5f91db13b663f682eee00f6ffedd19c6"
+    },
+    {
+      "path": "downloads/python/Programs/use_calculator.py",
+      "sha256": "c35a481ea5526c3384d10dbe30405fbdb3beeebd371e6eb5e6e5843dd92fc699"
+    },
+    {
+      "path": "downloads/python/Programs/word_count.py",
+      "sha256": "f9fb90055211ebf8744d6d5424fb4fa523849c56a371c7074b9b6f0587922866"
+    },
+    {
+      "path": "downloads/python/Programs/words.txt",
+      "sha256": "44525353b000515a68646f29ceff963454817d3e26c3cc47c236812de101a5f7"
+    },
+    {
+      "path": "downloads/python/Question Register.csv",
+      "sha256": "3a0b0977b779b626b076f5692d4fb2befcade63989599d12634727622a2937ef"
+    },
+    {
+      "path": "downloads/python/Question Register.json",
+      "sha256": "dd2edfb1088ee666fca86783e2b862ff48ae7eb222ee7368208fbc2f85ccec7f"
+    },
+    {
+      "path": "downloads/python/Sources/mca-303-1-python-programming-dec-2024.pdf",
+      "sha256": "817e7776f817b978a889e2736a2a84b37cff0588215238512142c8d0624fb8ec"
+    },
+    {
+      "path": "downloads/python/Sources/mca-303-1-python-programming-may-2024.pdf",
+      "sha256": "adb347271ee21a733085ed4290362fba562ac38a195b64be53829a7957d42415"
+    },
+    {
+      "path": "downloads/python/Sources/mca-303-1-python-programming-mca-303-nov-2022.pdf",
+      "sha256": "867a8c8adbf7874aec2ba2fe8a774317d966759eb93767fa71c470ae8f8597f0"
+    },
+    {
+      "path": "downloads/python/Sources/mca-303-1-python-programming-nov-2023.pdf",
+      "sha256": "965811c3d99be53c13f043ba413b31cdb9e62ad4b96dace634a05c3d51bd8aaa"
+    },
+    {
+      "path": "downloads/python/Sources/mca-303-elective-1-dec-2025.pdf",
+      "sha256": "9f484271c6f4ca0833426447c13bd2fa3fa2571d345ee5b66c2766922d736e3b"
+    },
+    {
+      "path": "downloads/python/Sources/mca-3031-python-programming-jun-2025.pdf",
+      "sha256": "cce2269ace58f6f6fa3ccbda6b3ee622f4dc12b92a608d0a0aac86f5920adfee"
+    },
+    {
+      "path": "downloads/python/Sources/mca-3rd-sem.pdf",
+      "sha256": "e93a3a72d89cb36e59d560c11fb69b230949ed1b99a680b7767167c72a516eb0"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Programs/duplicate_entries.lisp",
+      "sha256": "ecdf056eb9a7cf27d3b82ad14a2b2a89dff06bb22baad0e49204818b1132a824"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Programs/factorial.lisp",
+      "sha256": "4f76060162946c59c2012d4abf52007eacdec60b157e5a7c4a956898279af991"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Programs/list_examples.lisp",
+      "sha256": "1dd690fe4d405ba3d8e75266648a5de8197ef344df5da0ad923e728b7b7ece22"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Programs/palindrome.lisp",
+      "sha256": "d2cc92daa06d72fde2259fdd9cf30c4ba5b44d9c697a54c48aba033836aca702"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Programs/triangle_type.lisp",
+      "sha256": "d36f38cbf74bc0035a851e220ae5c9d19386f83081d6e5c23987da640e1ae517"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Question Register.csv",
+      "sha256": "1f54311caf4e11126631525c6a06708cd01b024f3215746ebbda02516b8c03e4"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Question Register.json",
+      "sha256": "ce7073a9e0f16cce2b5144611e51189e0bae0be2babcf5cb747b26f88852b6c0"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-302-artificial-intelligence-dec-2024.pdf",
+      "sha256": "4db170962d349b87b917344ef607ffa17535f6896434be3d97cb1c594df33c73"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-302-artificial-intelligence-jun-2025.pdf",
+      "sha256": "835b3aead471f332c01187261e055a6862bd451668ae96639f7e37e4a2e6dda7"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-302-artificial-intelligence-may-2024.pdf",
+      "sha256": "384d881514422d908f6b364c3af6eb37d6e8ff2745ebdfc0d845ef7bcc62a072"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-302-artificialc-intelligence-nov-2022.pdf",
+      "sha256": "811e66e09739acf0c9e2793626b07e6de01e1606571cd3441535b1ffc3b14467"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-302-artificialc-intelligence-nov-2023.pdf",
+      "sha256": "38819f433b66bd47d88d5e9edcbcf228dfed8c5c30be5243d6b4cde1c16f695f"
+    },
+    {
+      "path": "downloads/artificial-intelligence/Sources/mca-3rd-sem.pdf",
+      "sha256": "e93a3a72d89cb36e59d560c11fb69b230949ed1b99a680b7767167c72a516eb0"
+    },
+    {
+      "path": "downloads/machine-learning/Programs/cnn_example.py",
+      "sha256": "d9598ee38bb9ffd209a6417441db47ae103c0efe36df3f65268359f2508d4c22"
+    },
+    {
+      "path": "downloads/machine-learning/Programs/worked_examples.py",
+      "sha256": "ed302b57e4af64579d233577f9b146f7836cb5cf586cc3fb7c9ed18c60ebc9ce"
+    },
+    {
+      "path": "downloads/machine-learning/Question Register.csv",
+      "sha256": "6ac58b31584e71dd879c1079422b5df9dcd0c933728c98e77b90950c65852d6a"
+    },
+    {
+      "path": "downloads/machine-learning/Question Register.json",
+      "sha256": "2e9912bedb3508d67972dda095f6c1f92b8c43135f7650db9de6029a602d84da"
+    },
+    {
+      "path": "downloads/machine-learning/Sources/mca-304-1-machine-learning-may-2024.pdf",
+      "sha256": "ad6498aa945423f3280dcdf156194e50e27c261d78d357f5183681f4e5d33e48"
+    },
+    {
+      "path": "downloads/machine-learning/Sources/mca-304-1-machine-learning-nov-2022.pdf",
+      "sha256": "368468de30bac5608c72ac8797031ad91673266164090d44acdb2a8471e512ef"
+    },
+    {
+      "path": "downloads/machine-learning/Sources/mca-304-1-machine-learning-nov-2023.pdf",
+      "sha256": "81ba7dcfbe30b6da2f3bd2e5be81d5cec1a2699b25168f87c4c28c0bc6b4c074"
+    },
+    {
+      "path": "downloads/machine-learning/Sources/mca-3rd-sem.pdf",
+      "sha256": "e93a3a72d89cb36e59d560c11fb69b230949ed1b99a680b7767167c72a516eb0"
+    },
+    {
+      "path": "downloads/data-mining/Programs/apriori_practice.py",
+      "sha256": "fd6c68c199f0de4d2463f32558670f6ed1009c19b05b1a88c3d1e5438cd85c24"
+    },
+    {
+      "path": "downloads/data-mining/Question Register.csv",
+      "sha256": "bb459ed0f5fcd88a4573b3e682c09ea38b2e3130db882e9c597b5bcc76b8f4ff"
+    },
+    {
+      "path": "downloads/data-mining/Question Register.json",
+      "sha256": "ee976c42bd9cb44fd6184b94c50a2181e9b90089627035e03103e8d4a3170ccb"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-ming-jun-2025.pdf",
+      "sha256": "bf3c5e5b5a43d336fec1d78b87b879739914b07940148a4d02317d0cac1b8fbd"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-mining-dec-2024.pdf",
+      "sha256": "4591668466edfa5bb968d912e851d5f38e27484806fd2cf143cc8c801074ddac"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-mining-dec-2025.pdf",
+      "sha256": "edbfded7c3f30c3ee738728c63ef541aeb9def6060b3912ae959fdfbb4760a6f"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-mining-may-2024.pdf",
+      "sha256": "520373cb26a1cfed823cf071870af664ba62b19d2a8b2a224e1e0b448a5fedec"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-mining-nov-2022.pdf",
+      "sha256": "492960866f02a1173d0eca468c41b1314890c7ad36c4dcc82f8b1dd8c6c30f11"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-301-data-mining-nov-2023.pdf",
+      "sha256": "674b9f874182e2fc837d5f15b6efbafe8dc0708c2a94dcfc80b30f846cefa377"
+    },
+    {
+      "path": "downloads/data-mining/Sources/mca-3rd-sem.pdf",
+      "sha256": "e93a3a72d89cb36e59d560c11fb69b230949ed1b99a680b7767167c72a516eb0"
+    },
+    {
+      "path": "downloads/data-mining/Worked Apriori Data.json",
+      "sha256": "be4472cdef01321916a4e99d5aa2b2ad243e4169e8b7c792ed63c959ba559657"
+    },
+    {
+      "path": "downloads/advanced-dbms/Programs/practice.py",
+      "sha256": "dfb4649ec91b6315e63ddcf54eb0eedee11cf925c4a40478a3062075e1d541be"
+    },
+    {
+      "path": "downloads/advanced-dbms/Question Register.csv",
+      "sha256": "ea40af05d5c96e6d4411c2af1ff1c703def72d01d327fa5418a6ade071f26132"
+    },
+    {
+      "path": "downloads/advanced-dbms/Question Register.json",
+      "sha256": "5327ba1af22d60c40238f228aba2c70d49e0486f4c1ada56014ebbf7af7f3f1d"
+    },
+    {
+      "path": "downloads/advanced-dbms/Sources/mca-305-2-advanced-databases-may-2024.pdf",
+      "sha256": "f0180c589cfcca43c66fd1a02b762050edea3bc5b16e8b88b1f5eb680c4894a9"
+    },
+    {
+      "path": "downloads/advanced-dbms/Sources/mca-305-2-advanced-databases-nov-2023.pdf",
+      "sha256": "6cd794bb1f7b6d463b794eb96fdf922a68ee18743a8c4b0ec300f9f86e86ee9e"
+    },
+    {
+      "path": "downloads/advanced-dbms/Sources/mca-3rd-sem.pdf",
+      "sha256": "e93a3a72d89cb36e59d560c11fb69b230949ed1b99a680b7767167c72a516eb0"
+    }
+  ],
+  "wikiLinksConverted": 229
+}

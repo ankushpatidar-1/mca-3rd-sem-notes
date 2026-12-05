@@ -1,0 +1,600 @@
+{
+  "papers": {
+    "N22": [
+      "November 2022",
+      "mca-304-1-machine-learning-nov-2022.pdf"
+    ],
+    "N23": [
+      "November 2023",
+      "mca-304-1-machine-learning-nov-2023.pdf"
+    ],
+    "M24": [
+      "May 2024",
+      "mca-304-1-machine-learning-may-2024.pdf"
+    ]
+  },
+  "questions": [
+    {
+      "paper": "N22",
+      "question": "1a",
+      "question_in_easy_english": "Explain the scope and limits of machine learning.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "1b",
+      "question_in_easy_english": "Compare supervised and unsupervised learning with examples.",
+      "topics": [
+        "types"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2a",
+      "question_in_easy_english": "Explain different machine learning model types.",
+      "topics": [
+        "models"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "2b",
+      "question_in_easy_english": "Explain any three activation functions.",
+      "topics": [
+        "activation"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3a",
+      "question_in_easy_english": "Explain why gradient descent is used.",
+      "topics": [
+        "gradient"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "3b",
+      "question_in_easy_english": "Explain the learning type and uses of an autoencoder.",
+      "topics": [
+        "autoencoder"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4a",
+      "question_in_easy_english": "Explain the use of Bellman equations.",
+      "topics": [
+        "bellman"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "4b",
+      "question_in_easy_english": "Explain transfer learning and one shot learning.",
+      "topics": [
+        "transfer",
+        "oneshot"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5a",
+      "question_in_easy_english": "Give the steps for building a CNN with TensorFlow.",
+      "topics": [
+        "cnnimplementation"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "5b",
+      "question_in_easy_english": "Give the SARSA algorithm and explain its working.",
+      "topics": [
+        "sarsa"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6a",
+      "question_in_easy_english": "Explain how an RNN works and its types.",
+      "topics": [
+        "rnn"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "6b",
+      "question_in_easy_english": "Explain Q learning.",
+      "topics": [
+        "qlearning"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7a",
+      "question_in_easy_english": "Explain the SVM model and its advantages.",
+      "topics": [
+        "svm"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "7b",
+      "question_in_easy_english": "Explain uses of machine learning.",
+      "topics": [
+        "applications"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8a",
+      "question_in_easy_english": "Write a short note on normalizing data sets.",
+      "topics": [
+        "normalization"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8b",
+      "question_in_easy_english": "Write a short note on backpropagation.",
+      "topics": [
+        "backprop"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8c",
+      "question_in_easy_english": "Write a short note on stride.",
+      "topics": [
+        "cnnoperations"
+      ]
+    },
+    {
+      "paper": "N22",
+      "question": "8d",
+      "question_in_easy_english": "Write a short note on BLEU score.",
+      "topics": [
+        "bleu"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1a",
+      "question_in_easy_english": "Explain the viewpoints and main issues of machine learning.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "1b",
+      "question_in_easy_english": "Explain hypothesis space and inductive bias.",
+      "topics": [
+        "hypothesis"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2a",
+      "question_in_easy_english": "Give and explain the backpropagation algorithm.",
+      "topics": [
+        "backprop"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "2b",
+      "question_in_easy_english": "Explain gradient descent with an example.",
+      "topics": [
+        "gradient"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3a",
+      "question_in_easy_english": "Use K means to divide 5 11 19 27 23 25 6 18 2 8 10 12 31 29 4 into three groups.",
+      "topics": [
+        "kmeans"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "3b",
+      "question_in_easy_english": "Explain subsampling.",
+      "topics": [
+        "cnnoperations"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4a",
+      "question_in_easy_english": "Explain reinforcement learning and its main ideas.",
+      "topics": [
+        "rl"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "4b",
+      "question_in_easy_english": "Explain types of CNN layers.",
+      "topics": [
+        "cnnlayers"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5a",
+      "question_in_easy_english": "Explain the goal of SVM and calculate its margin.",
+      "topics": [
+        "svm"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "5b",
+      "question_in_easy_english": "Explain Bayesian learning with an example.",
+      "topics": [
+        "bayes"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6a",
+      "question_in_easy_english": "Compare supervised and unsupervised learning.",
+      "topics": [
+        "types"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "6b",
+      "question_in_easy_english": "Explain CNN implementation.",
+      "topics": [
+        "cnnimplementation"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7a",
+      "question_in_easy_english": "Explain speech processing in machine learning.",
+      "topics": [
+        "speech",
+        "applications"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "7b",
+      "question_in_easy_english": "Explain data visualization with an example.",
+      "topics": [
+        "visualization"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8a",
+      "question_in_easy_english": "Write a short note on pooling layers.",
+      "topics": [
+        "cnnoperations"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8b",
+      "question_in_easy_english": "Write a short note on Bellman equations.",
+      "topics": [
+        "bellman"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8c",
+      "question_in_easy_english": "Write a short note on ImageNet.",
+      "topics": [
+        "imagenet"
+      ]
+    },
+    {
+      "paper": "N23",
+      "question": "8d",
+      "question_in_easy_english": "Write a short note on autoencoders.",
+      "topics": [
+        "autoencoder"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1a",
+      "question_in_easy_english": "Define ML and give its good points and limits.",
+      "topics": [
+        "intro"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "1b",
+      "question_in_easy_english": "Explain data visualization with an example.",
+      "topics": [
+        "visualization"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2a",
+      "question_in_easy_english": "Compare training and testing data.",
+      "topics": [
+        "traintest"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "2b",
+      "question_in_easy_english": "Explain weight initialization.",
+      "topics": [
+        "initialization"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3a",
+      "question_in_easy_english": "Use K means to make two groups from the printed list using centres 2 and 4.",
+      "topics": [
+        "kmeans"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "3b",
+      "question_in_easy_english": "Explain an Inception network with a diagram.",
+      "topics": [
+        "inception"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4a",
+      "question_in_easy_english": "Explain Q learning for fixed action results and rewards.",
+      "topics": [
+        "qlearning"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "4b",
+      "question_in_easy_english": "Explain the importance and difficulties of Bayesian learning.",
+      "topics": [
+        "bayes"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5a",
+      "question_in_easy_english": "Define a CNN and explain its layers.",
+      "topics": [
+        "cnnlayers"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "5b",
+      "question_in_easy_english": "Explain dimension reduction.",
+      "topics": [
+        "dimension"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6a",
+      "question_in_easy_english": "Explain an MDP.",
+      "topics": [
+        "mdp"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "6b",
+      "question_in_easy_english": "Define normalization and explain batch normalization with an example.",
+      "topics": [
+        "normalization",
+        "batchnorm"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7a",
+      "question_in_easy_english": "Compare regression and classification.",
+      "topics": [
+        "regclassification"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "7b",
+      "question_in_easy_english": "Explain ML tasks and their benefits.",
+      "topics": [
+        "intro",
+        "applications"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8a",
+      "question_in_easy_english": "Write a short note on sigmoid.",
+      "topics": [
+        "activation"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8b",
+      "question_in_easy_english": "Write a short note on dropout.",
+      "topics": [
+        "dropout"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8c",
+      "question_in_easy_english": "Write a short note on value iteration and policy iteration.",
+      "topics": [
+        "iterations"
+      ]
+    },
+    {
+      "paper": "M24",
+      "question": "8d",
+      "question_in_easy_english": "Write a short note on the RL framework.",
+      "topics": [
+        "rl"
+      ]
+    }
+  ],
+  "topics": {
+    "intro": [
+      1,
+      "ML meaning scope benefits and issues"
+    ],
+    "types": [
+      1,
+      "Supervised and unsupervised learning"
+    ],
+    "models": [
+      1,
+      "ML model types"
+    ],
+    "hypothesis": [
+      1,
+      "Hypothesis space and inductive bias"
+    ],
+    "normalization": [
+      1,
+      "Data normalization"
+    ],
+    "traintest": [
+      1,
+      "Training and testing data"
+    ],
+    "visualization": [
+      1,
+      "Data visualization"
+    ],
+    "kmeans": [
+      1,
+      "K means clustering"
+    ],
+    "regclassification": [
+      1,
+      "Regression and classification"
+    ],
+    "activation": [
+      2,
+      "Activation functions including sigmoid"
+    ],
+    "gradient": [
+      2,
+      "Gradient descent"
+    ],
+    "backprop": [
+      2,
+      "Backpropagation"
+    ],
+    "autoencoder": [
+      2,
+      "Autoencoders"
+    ],
+    "initialization": [
+      2,
+      "Weight initialization"
+    ],
+    "batchnorm": [
+      2,
+      "Batch normalization"
+    ],
+    "dropout": [
+      2,
+      "Dropout"
+    ],
+    "cnnimplementation": [
+      3,
+      "CNN implementation with TensorFlow or Keras"
+    ],
+    "cnnlayers": [
+      3,
+      "CNN meaning and layers"
+    ],
+    "cnnoperations": [
+      3,
+      "Stride subsampling and pooling"
+    ],
+    "inception": [
+      3,
+      "Inception network"
+    ],
+    "transfer": [
+      3,
+      "Transfer learning"
+    ],
+    "oneshot": [
+      3,
+      "One shot learning"
+    ],
+    "dimension": [
+      3,
+      "Dimension reduction"
+    ],
+    "rnn": [
+      4,
+      "RNN working and types"
+    ],
+    "bleu": [
+      4,
+      "BLEU score"
+    ],
+    "rl": [
+      4,
+      "Reinforcement learning framework"
+    ],
+    "mdp": [
+      4,
+      "Markov decision process"
+    ],
+    "bellman": [
+      4,
+      "Bellman equations"
+    ],
+    "qlearning": [
+      4,
+      "Q learning"
+    ],
+    "sarsa": [
+      4,
+      "SARSA"
+    ],
+    "iterations": [
+      4,
+      "Value iteration and policy iteration"
+    ],
+    "svm": [
+      5,
+      "SVM and margin"
+    ],
+    "bayes": [
+      5,
+      "Bayesian learning"
+    ],
+    "applications": [
+      5,
+      "ML tasks uses and benefits"
+    ],
+    "speech": [
+      5,
+      "Speech processing"
+    ],
+    "imagenet": [
+      5,
+      "ImageNet competition"
+    ]
+  }
+}

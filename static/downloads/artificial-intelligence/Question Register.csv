@@ -1,0 +1,90 @@
+Paper,Question,Question in easy English,Topic groups
+N22,1a,Explain an AI technique and its uses.,ai
+N22,1b,Explain the role of LISP in AI.,lisp
+N22,2a,Explain an inference engine and compare forward and backward chaining.,chaining
+N22,2b,Write a short note on A* search.,astar
+N22,3a,Explain the main parts of a semantic network.,semantic
+N22,3b,Write a short note on learning networks.,learningnet
+N22,4a,Explain parsing and compare top-down and bottom-up methods.,parsing
+N22,4b,Explain goal stack planning with an example.,planning
+N22,5,Explain an expert system and draw its main parts.,expert
+N22,6a,Explain recursion with a LISP program.,lispprogram; recursion
+N22,6b,Give the steps for an AND OR graph search.,ao
+N22,7a,Compare problem solving and planning.,problem; planning
+N22,7b,Explain the kinds of knowledge needed to build an expert system.,expertknowledge
+N22,8a,Write a short note on context free grammar.,cfg
+N22,8b,Explain the advantages of MYCIN.,mycin
+N22,8c,Write a short note on depth first search.,bfsdfs
+N23,1a,Explain problem solving in AI and its steps.,problem
+N23,1b,Explain why LISP is used for AI and give its features.,lisp
+N23,2a,Write a LISP function to check whether a list is a palindrome.,lispprogram; palindrome
+N23,2b,Explain AO* search with an example.,ao
+N23,3a,Explain Dijkstra search with an example.,dijkstra
+N23,3b,Explain hill climbing problems and ways to deal with them.,hill
+N23,4a,Explain the three levels used to describe a knowledge based agent.,agent
+N23,4b,Explain first order logic and atomic and complex sentences.,fol
+N23,5a,Explain Skolemization with an example.,skolem
+N23,5b,Explain NLP and its uses.,nlp
+N23,6a,"Make a CFG for strings w c reverse(w), where w uses a and b.",cfg
+N23,6b,Explain minimax with an example.,minimax
+N23,7a,Explain why probability is needed when facts are uncertain.,probability
+N23,7b,Explain an expert system and all its main parts.,expert
+N23,8i,Write a short note on Horn clauses.,horn
+N23,8ii,Write a short note on syntactic analysis.,parsing
+N23,8iii,Write a short note on augmented transition nets.,atn
+N23,8iv,Write a short note on probabilistic reasoning.,probability
+M24,1a,Define AI and explain an AI technique.,ai
+M24,1b,Explain basic LISP list functions.,lisplists
+M24,2a,Explain heuristic search with an example and steps.,heuristic
+M24,2b,Explain constraint satisfaction problems.,csp
+M24,3a,Explain knowledge representation and basic first order logic rules.,kr; fol
+M24,3b,Explain Horn clauses and semantic networks with examples.,horn; semantic
+M24,4a,Explain game playing with minimax. The printed question also mentions neural networks.,minimax
+M24,4b,Explain the role of NLP with an example.,nlp
+M24,5a,Explain knowledge reasoning and learning with examples.,kr; learning
+M24,5b,Explain the stages of data processing.,data
+M24,6a,Explain four ways of describing AI with examples.,ai; categories
+M24,6b,Explain frames and their use in knowledge representation.,frames
+M24,7a,Explain a Bayes classifier and define the utility theorem.,bayes; utility
+M24,7b,Explain the need and uses of image and face recognition.,vision
+M24,8ai,Explain A* search.,astar
+M24,8aii,Explain hill climbing.,hill
+M24,8aiii,Explain artificial neural networks.,ann
+M24,8aiv,Explain types of learning.,learning
+M24,8b,Explain a production system with an example.,production
+D24,1a,Explain four ways of describing AI with examples.,ai; categories
+D24,1b,Explain LISP program structure and features.,lisp
+D24,2a,Write duplicate_entries in LISP to check for repeated list items.,lispprogram; duplicates
+D24,2b,Explain A* search with an example.,astar
+D24,3a,Explain steepest ascent hill climbing with an example.,hill
+D24,3b,Explain forward and backward chaining.,chaining
+D24,4a,Explain knowledge representation using production rules.,production; kr
+D24,4b,Explain first order logic inference rules for quantifiers.,fol
+D24,5a,Explain frames and compare frame and production systems.,frames; production
+D24,5b,Explain NLP and its stages.,nlp
+D24,6a,"Make a CFG for a^n b^(2n), where n is at least one.",cfg
+D24,6b,Use 4 litre and 3 litre jugs to get 2 litres in the 4 litre jug. Give states.,problem; waterjug
+D24,7a,Explain Bayes theorem and Bayesian networks.,bayes; bayesnet
+D24,7b,Explain expert systems their features and uses.,expert
+D24,8i,Write a short note on semantic networks.,semantic
+D24,8ii,Write a short note on lexical analysis.,nlp
+D24,8iii,Write a short note on alpha beta cutoffs.,alphabeta
+D24,8iv,Write a short note on fuzzy logic.,fuzzy
+J25,1a,Explain why LISP is useful for AI problem solving.,lisp
+J25,1b,Write a LISP program to read three sides and give the triangle type.,lispprogram; triangle
+J25,2a,Explain how low and high heuristic estimates affect A*.,astar
+J25,2b,Give steps for steepest ascent hill climbing.,hill
+J25,3a,Explain methods and good properties of knowledge representation.,kr
+J25,3b,Explain why unification is useful.,unification
+J25,4ai,Explain minimax with an example.,minimax
+J25,4aii,Explain alpha beta pruning with an example.,alphabeta
+J25,4b,Explain NLP stages with an example for each.,nlp
+J25,5a,Draw and explain an expert system and give two uses.,expert
+J25,5b,Explain conditional probability and Bayes rule.,probability; bayes
+J25,6a,Solve CROSS + ROADS = DANGER using constraints.,csp; crypt
+J25,6b,Compare depth first and breadth first search.,bfsdfs
+J25,7a,Make a partitioned semantic net for God helps those who help themselves.,semantic; partitioned
+J25,7b,Explain how problem features help choose an AI method.,traits
+J25,8i,Write a short note on learning by induction.,learning
+J25,8ii,Write a short note on AO*.,ao
+J25,8iii,Write a short note on predicate logic models.,fol

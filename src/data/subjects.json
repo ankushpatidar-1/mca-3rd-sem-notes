@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "python",
+    "title": "Python",
+    "short": "PY",
+    "description": "Learn Python with short steps and worked programs.",
+    "unitCount": 5,
+    "pdfCount": 7
+  },
+  {
+    "slug": "artificial-intelligence",
+    "title": "Artificial Intelligence",
+    "short": "AI",
+    "description": "Study search, logic, planning, and intelligent systems.",
+    "unitCount": 5,
+    "pdfCount": 6
+  },
+  {
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "short": "ML",
+    "description": "Learn models, neural networks, and worked sums.",
+    "unitCount": 5,
+    "pdfCount": 4
+  },
+  {
+    "slug": "data-mining",
+    "title": "Data Mining",
+    "short": "DM",
+    "description": "Prepare mining methods, Apriori, and data analysis.",
+    "unitCount": 5,
+    "pdfCount": 7
+  },
+  {
+    "slug": "advanced-dbms",
+    "title": "Advanced DBMS",
+    "short": "DB",
+    "description": "Study object databases, transactions, maps, and web data.",
+    "unitCount": 5,
+    "pdfCount": 3
+  }
+]
