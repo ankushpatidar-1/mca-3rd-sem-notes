@@ -15,11 +15,13 @@ The counts are in [01 Important Topics and Repeated Questions](./important-topic
 
 ### Meaning {#meaning}
 
-Natural Language Processing, or **NLP**, is work that helps computers use human language. Natural language means languages such as English and Hindi.
+**Natural Language Processing**, or **NLP**, helps computers work with human language, including Hindi and English.
 
-An NLP task may read text, find its meaning, answer a question, or produce text. Speech tasks may first turn sound into words.
+Input may be text or words obtained from speech. Tasks include translation, answering questions, checking spelling, and identifying opinions.
 
-Human language is difficult because one word can have several meanings. Context helps choose the intended meaning. Context means the words and situation around an expression.
+The same word can have different meanings. Nearby words and the situation, called **context**, help choose the intended meaning. NLP can still make mistakes.
+
+Source: [eStudyHindi: Natural language processing](https://estudyhindi.com/2022/07/22/nlp-hindi/).
 
 ### Uses {#uses}
 
@@ -27,15 +29,17 @@ NLP is used in translation, search, chat tools, text summaries, spelling tools, 
 
 ### Traditional stages {#traditional-stages}
 
-These are common teaching stages. Real systems may combine them rather than run five fully separate programs.
+These stages explain different kinds of language work. A real system may combine them.
 
-| Stage | Easy meaning | Example |
+| Stage | Simple meaning | Example |
 | --- | --- | --- |
-| Lexical or word analysis | Split text and study words | Split “Asha reads books” into words |
-| Syntactic analysis | Check sentence structure | Find subject and verb |
-| Semantic analysis | Work out meaning | Asha is the reader; books are read |
-| Discourse analysis | Connect sentences | In “Asha has a book. She reads it,” link she and it |
-| Pragmatic analysis | Use the situation and intended purpose | “Can you open the door?” is often a request |
+| Lexical analysis | Split text and study words | Find the words in “Ravi opens a box” |
+| Syntactic analysis | Study sentence structure | Find subject and verb |
+| Semantic analysis | Work out meaning | Ravi does the opening |
+| Discourse integration | Link sentences | “He” may mean Ravi in the next sentence |
+| Pragmatic analysis | Use the situation and speaker's aim | “Can you open it?” may request an action |
+
+Source: [eStudyHindi: Natural language processing](https://estudyhindi.com/2022/07/22/nlp-hindi/).
 
 ### Word analysis {#word-analysis}
 

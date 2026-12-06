@@ -13,13 +13,15 @@ Start with the meaning of data mining. Then learn its tasks, issues, data types,
 
 ### Meaning {#meaning}
 
-Data mining finds useful patterns and models in data. A pattern is a useful relation or repeated structure. A model is a rule or calculation that describes data or predicts an answer.
+**Data mining** looks through data to find useful patterns and models. A **pattern** is a repeated structure or relation. A **model** describes a pattern or predicts an answer.
 
-For example, a shop studies many bills and finds items often bought together. It can use the pattern to plan stock or study offers.
+A shop may study bills to find items often bought together. The result can help plan stock.
 
-**Knowledge Discovery in Databases**, or **KDD**, is the wider process of finding useful knowledge. Data mining is one part of that process.
+**Knowledge Discovery in Databases**, or **KDD**, is the wider process: prepare data, mine it, check results, and present useful knowledge. Data mining is one step within it.
 
-Saving data is not enough. We must prepare it, find patterns, check them, and present useful results.
+Finding a small set of records is not enough. The aim is a pattern that helps answer a real question.
+
+Source: [eStudyHindi: Data mining](https://estudyhindi.com/2015/10/04/data-mining-in-hindi/).
 
 ### Why it became important {#why-it-became-important}
 
@@ -160,11 +162,17 @@ The grouping should help explain what data the system handles and what work it p
 
 ### Issues in mining methods {#issues-in-mining-methods}
 
-The system must find useful patterns rather than every possible pattern. It may need several types of knowledge and more than one level of detail.
+A mining system must find patterns useful for the user's task.
 
-It must handle uncertainty, noisy data, and changing patterns. Background knowledge can help guide the search.
+- **Poor data:** missing, wrong, or repeated entries can spoil results.
+- **Many fields:** many features can make searching harder.
+- **Changing data:** old patterns may not fit new records.
+- **Background knowledge:** knowledge of the field guides the search.
+- **Large data:** the method must handle growth without too much time or memory.
 
-A pattern that fits one data set may fail elsewhere. Evaluation must use a suitable method and avoid simply reporting the best-looking accidental result.
+Results also need suitable checks. A pattern that looks good in one data set may fail elsewhere.
+
+Source: [eStudyHindi: Data mining issues](https://estudyhindi.com/2017/04/24/data-mining-issues-problems-hindi/).
 
 ### User interaction {#user-interaction}
 

@@ -49,9 +49,17 @@ Texture describes patterns such as smooth cloth or rough stone. Shape features d
 
 ### Formats and delivery {#formats-and-delivery}
 
-JPEG and PNG are image formats. WAV is a common audio container. MP4 is a container that can hold video and audio streams. The codec is the method used to encode a stream. The container and codec are different ideas.
+Common media formats include:
 
-Video delivery needs enough transfer rate. Seeking needs time-based access points. Search features need indexes. Private media needs access control.
+- **Images:** JPEG, PNG, GIF, and TIFF.
+- **Audio:** WAV, MP3, and AAC.
+- **Video:** MP4, MOV, and AVI.
+
+A **container** holds streams and related details. A **codec** encodes a stream. MP4 is a container.
+
+Delivery needs enough data transfer capacity. Seeking needs time-based access points. Search needs indexes. Private media needs access control.
+
+Source: [eStudyHindi: Image, audio and video file formats](https://estudyhindi.com/2016/05/20/image-audio-video-file-formats-in-hindi/).
 
 ### Main challenges {#main-challenges}
 

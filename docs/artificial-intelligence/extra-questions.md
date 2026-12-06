@@ -135,17 +135,16 @@ Collect → prepare → input → process → output → store
 
 ### Stages {#stages}
 
-**Collection:** get the needed data. For marks, collect each student's subject scores. Choose a reliable source.
+1. **Collection:** get records needed for the task.
+2. **Preparation:** check mistakes, repeated records, and missing values.
+3. **Input:** load prepared records into the system.
+4. **Processing:** apply calculations or rules.
+5. **Output:** show a useful table, message, or report.
+6. **Storage:** save records and results for later.
 
-**Preparation:** check and clean the data. Remove accidental duplicate records. Check that marks are in the allowed range. Decide what to do with missing values.
+For an exam result, the steps go from collecting marks to saving a checked result sheet. An error may send us back to an earlier step.
 
-**Input:** put the prepared data into the system in the required form. This may mean typing records or reading a file.
-
-**Processing:** apply calculations or rules. Add subject marks, calculate averages, and apply the grade rules.
-
-**Output:** show results in a useful form, such as a table, message, or report.
-
-**Storage:** save data and results so they can be checked or used later.
+Source: [eStudyHindi: Data processing](https://estudyhindi.com/2023/04/14/data-processing-kya-hai-hindi/).
 
 ### Worked example {#worked-example}
 

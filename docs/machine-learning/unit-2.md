@@ -32,7 +32,9 @@ The input layer receives features. Hidden layers calculate intermediate features
 Inputs → hidden layer → another hidden layer → output
 ```
 
-A network with only linear operations still acts like one linear map, even with several layers. Nonlinear activations let the network learn more complex patterns.
+Suitable activation functions help hidden layers learn **nonlinear** patterns: patterns a simple straight-line rule cannot express. A network with only linear operations still behaves like a single linear map. More layers alone do not guarantee a better answer.
+
+Source: [eStudyHindi: Neural networks: nonlinear relationships](https://estudyhindi.com/2019/02/23/advantage-neural-networks-hindi/).
 
 ### Sigmoid {#sigmoid}
 

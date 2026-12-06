@@ -3,6 +3,7 @@ module.exports = {
   notes: [
     'study-guide',
     'youtube-guide',
+    'content-sources',
     ...manifest.subjects.map(s => ({
       type: 'category',
       label: s.title,

@@ -13,9 +13,13 @@ Read these after the main five units. Each was asked once. Their exact topic nam
 
 ### Meaning {#meaning}
 
-Data processing changes raw data into useful information. Raw data is the collected material. Information is the organised result used to answer a question.
+**Data processing** turns collected records into useful information. It includes checking, organising, calculating, and showing results.
 
-For example, individual student marks are data. A result sheet with totals and averages is processed information.
+Daily fee payments are raw records. A checked monthly total is useful information.
+
+People may process data by hand, or software may carry out the steps. Either way, wrong input can lead to a wrong result.
+
+Source: [eStudyHindi: Data processing](https://estudyhindi.com/2023/04/14/data-processing-kya-hai-hindi/).
 
 ### Why needed {#why-needed}
 

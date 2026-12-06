@@ -15,11 +15,15 @@ Counts and paper numbers are in [01 Important Topics and Repeated Questions](./i
 
 ### Meaning {#meaning}
 
-AI means **Artificial Intelligence**. It is the study of making computers do tasks that need intelligent choices. These tasks include learning, solving problems, understanding language, and choosing actions.
+**Artificial Intelligence**, or **AI**, is a part of computer science. It builds systems for tasks such as learning, reasoning, understanding language, and choosing actions.
 
-AI does not mean a computer knows everything. A system may be good at one task and poor at another.
+**Artificial** means made by people. Here, **intelligence** means the ability to use information to solve a task. A system may use stored rules, search, or patterns learned from examples.
 
-An **AI technique** is a way to use knowledge and search to solve a problem. Knowledge means facts and rules. Search means checking possible choices to find a useful answer.
+AI does not have to think exactly like a person. A route finder can compare roads and choose a route using costs.
+
+The method must fit the task. Results need checking because wrong data or rules can lead to wrong answers.
+
+Source: [eStudyHindi: Artificial intelligence](https://estudyhindi.com/2026/04/29/artificial-intelligence-kya-hai-types-hindi/).
 
 ### Example {#example}
 

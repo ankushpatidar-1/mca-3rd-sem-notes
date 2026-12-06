@@ -79,11 +79,15 @@ Datalog fits family links, travel routes, and rules about access. Rules are ofte
 
 ### Meaning {#meaning-1}
 
-A parallel database uses several workers to do database work at the same time. The aim is to finish queries sooner or handle more work in a given time.
+A **parallel database** shares database work among several processors or workers at the same time. It aims to finish sooner or handle more work.
 
-A distributed database stores related data at different network sites. It aims to support work across those sites while offering a useful shared database view. Sites may be far apart and may fail separately.
+A **distributed database** keeps related data at different network sites. A distributed DBMS helps these sites work as one logical database.
 
-The ideas can overlap. One system can be both parallel and distributed. The main difference is the focus: shared work for speed, and data spread across sites.
+Bank branches may hold local data while supporting queries across branches.
+
+The ideas can overlap. A system may spread data across sites and run query parts in parallel. Network delays and separate failures need attention.
+
+Source: [eStudyHindi: Parallel databases and architectures](https://estudyhindi.com/2018/08/08/parallel-database-hindi-architecture/); [eStudyHindi: Distributed databases](https://estudyhindi.com/2018/12/25/distributed-database-kya-hai-hindi/).
 
 ### Examples {#examples}
 
@@ -93,11 +97,15 @@ A bank keeps branch data in Bhopal and Indore. A transfer touches both branches.
 
 ### Three parallel architectures {#three-parallel-architectures}
 
-| Type | What is shared? | Main good point | Main cost |
+| Type | Memory and storage | Benefit | Cost |
 | --- | --- | --- | --- |
-| Shared memory | Workers share memory and disks | Fast access to common memory | Workers may compete for memory access |
-| Shared disk | Each worker has private memory; disks are shared | Workers can reach the same stored data | Locks and cache copies need coordination |
-| Shared nothing | Each worker owns memory and disks | Can add workers with their own resources | Data may need network transfer |
+| Shared memory | Common memory and disks | Easy common access | Competition for resources |
+| Shared disk | Private memory; common disks | Access to common stored data | Locks and cached copies need coordination |
+| Shared nothing | Private memory and disks | Can add workers and storage | Moving data needs network messages |
+
+Choose according to data size, query work, and sharing costs.
+
+Source: [eStudyHindi: Parallel databases and architectures](https://estudyhindi.com/2018/08/08/parallel-database-hindi-architecture/).
 
 ```text
 Shared memory:  CPU1 ---\

@@ -10,7 +10,7 @@ const build = path.join(root, 'build');
 const {url, baseUrl} = getDeployment();
 assert(fs.existsSync(path.join(build, 'index.html')), 'Run npm run build first.');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'content/manifest.json')));
-const ids = ['study-guide', 'youtube-guide', 'about', ...manifest.subjects.flatMap(s => s.documents.map(d => d.id))];
+const ids = ['study-guide', 'youtube-guide', 'content-sources', 'about', ...manifest.subjects.flatMap(s => s.documents.map(d => d.id))];
 for (const id of ids) assert(fs.existsSync(path.join(build, 'docs', id, 'index.html')), `Missing built page: ${id}`);
 assert(fs.existsSync(path.join(build, 'search/index.html')), 'Search page was not built.');
 assert(fs.existsSync(path.join(build, 'search-index.json')), 'Search data was not copied.');

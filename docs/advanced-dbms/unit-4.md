@@ -11,7 +11,11 @@ An active database can react to an event using rules. A real-time database also 
 
 ### Meaning {#meaning}
 
-A trigger is a stored rule that runs automatically for a stated database event. Common events are INSERT, UPDATE, and DELETE. A trigger can check data, keep an audit record, or update related data.
+A **trigger** is stored database code that runs automatically for an event, such as inserting, updating, or deleting table rows.
+
+It may record a change or check a condition. We do not call it like an ordinary procedure; the database fires it when the chosen event occurs.
+
+Source: [eStudyHindi: PL/SQL triggers](https://estudyhindi.com/2016/01/09/plsql-trigger-in-hindi/).
 
 An ECA rule has three parts:
 
@@ -25,9 +29,13 @@ ECA normally means **Event–Condition–Action**. The syllabus prints “Event 
 
 ### Trigger kinds {#trigger-kinds}
 
-BEFORE runs before the change. AFTER runs after it. INSTEAD OF replaces an operation, often on a view. Products differ in support. A row trigger runs for each affected row. A statement trigger runs once for a whole statement. SQLite supports row triggers; the example uses them.
+A **row trigger** runs for each affected row. A **statement trigger** runs once for the statement.
 
-`NEW` means the new row values. `OLD` means the old row values. INSERT has NEW. DELETE has OLD. UPDATE has both. [SQLite trigger guide](https://www.sqlite.org/lang_createtrigger.html)
+Timing is separate: BEFORE runs before an operation, AFTER runs after it, and INSTEAD OF replaces it. Support differs by product. SQLite supports row triggers; the example uses them.
+
+`NEW` gives new row values; `OLD` gives old values. INSERT has NEW; DELETE has OLD; UPDATE has both. See the [SQLite trigger guide](https://www.sqlite.org/lang_createtrigger.html).
+
+Source: [eStudyHindi: PL/SQL triggers](https://estudyhindi.com/2016/01/09/plsql-trigger-in-hindi/).
 
 ### Design a set of triggers {#design-a-set-of-triggers}
 
@@ -147,9 +155,15 @@ One query can handle many link levels. It avoids writing a different query for e
 
 ### Recovery meaning {#recovery-meaning}
 
-Recovery brings the database back to a valid state after a failure. A transaction may fail, a process may crash, or a disk may be lost. These cases need different tools. A rollback handles failed work. A backup plus logs may be needed after losing stored files.
+**Database recovery** restores a valid state after failure. Failed transactions, crashes, and lost storage need different steps.
 
-A log records changes and transaction decisions. **UNDO** removes the effects of work that must be rolled back. **REDO** reapplies recorded work when it is missing from stored pages. A checkpoint records recovery progress so the system need not always start from the beginning of the log.
+A **backup** is a saved copy. A **log** records changes and transaction decisions. Restoring a backup and applying suitable logs can recover later work.
+
+**UNDO** removes changes that must be rolled back. **REDO** reapplies changes missing from stored pages. A **checkpoint** records recovery progress and helps limit recovery work; it is not simply a full backup.
+
+Extra copies can help keep a service running, but do not replace a recovery plan.
+
+Source: [eStudyHindi: Database recovery](https://estudyhindi.com/2024/07/12/database-recovery-hindi-techniques/).
 
 ### Write-ahead logging {#write-ahead-logging}
 

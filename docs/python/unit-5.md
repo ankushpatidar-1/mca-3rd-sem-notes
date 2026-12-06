@@ -23,18 +23,20 @@ The `with` statement closes the file when its block ends. It also closes the fil
 
 ### File modes {#file-modes}
 
-A mode tells Python what we want to do.
+A **mode** chooses the work.
 
-| Mode | Work | Important point |
+| Mode | Work | Remember |
 | --- | --- | --- |
-| `r` | Read | The file must exist |
-| `w` | Write | Creates a file or clears its old contents |
-| `a` | Add at the end | Keeps old contents; creates the file if needed |
-| `x` | Create a new file | Gives an error if the name already exists |
-| `b` | Use binary data | Add to another mode, such as `rb` |
-| `+` | Allow both reading and writing | Add to another mode, such as `r+` |
+| `r` | Read | File must exist |
+| `w` | Write | Clears old contents; creates a missing file |
+| `a` | Add at the end | Keeps old contents; creates a missing file |
+| `x` | Create only | Fails if file exists |
+| `b` | Use bytes | Combine with a mode, such as `rb` |
+| `+` | Read and write | Combine with a mode, such as `r+` |
 
-Text mode is the default. `encoding="utf-8"` tells Python how text is stored as bytes. A byte is a small unit of computer data. Do not give an encoding in binary mode.
+Text is the default. Use `encoding="utf-8"` for text, not binary data.
+
+Source: [eStudyHindi: Python file handling](https://estudyhindi.com/2026/04/24/file-handling-python-hindi-2/).
 
 ### Write add and read {#write-add-and-read}
 
@@ -66,20 +68,20 @@ The first block writes two lines. The second adds a third line. The last reads t
 
 ### Useful methods {#useful-methods}
 
-| Code | Work |
+| Tool | Work |
 | --- | --- |
-| `file.read()` | Read all text still left |
-| `file.read(n)` | Read up to N characters in text mode |
-| `file.readline()` | Read one line |
-| `file.readlines()` | Read remaining lines into a list |
-| `for line in file` | Read lines one at a time |
-| `file.write(text)` | Write the given text |
-| `file.writelines(lines)` | Write given strings without extra newlines |
-| `file.tell()` | Get a marker for the current position |
-| `file.seek(0)` | Go back to the beginning |
-| `file.close()` | Close the file |
+| `read()` | Read remaining text |
+| `readline()` | Read one line |
+| `readlines()` | List remaining lines |
+| `write(text)` | Write text |
+| `writelines(items)` | Write strings without adding line breaks |
+| `tell()` | Get a position marker |
+| `seek(0)` | Return to the start |
+| `close()` | Close the file |
 
-In a text file, do not always treat the marker from `tell()` as a simple character count.
+Use `for line in file` for line-by-line reading. In text mode, the position marker is not always a character count.
+
+Source: [eStudyHindi: Python file handling](https://estudyhindi.com/2026/04/24/file-handling-python-hindi-2/).
 
 ### Read the old paper's file line by line {#read-the-old-paper-s-file-line-by-line}
 
@@ -110,13 +112,15 @@ The function takes a filename. The loop gets one line at a time. This avoids kee
 
 ### Types of problems {#types-of-problems}
 
-A **syntax error** means the code breaks a Python writing rule. For example, a missing colon after `if` is a syntax error.
+A **syntax error** means the code breaks Python's grammar, such as a missing colon. Fix it before that code can run.
 
-A **logical error** means the program runs but gives a wrong answer. For example, dividing by the wrong count gives a wrong average.
+An **exception** interrupts work while a program is running. Examples include dividing by zero, opening a missing file, or using a missing dictionary key.
 
-An **exception** is a problem raised while the program runs. It changes the normal order of work. For example, dividing by zero raises `ZeroDivisionError`.
+A **logic error** gives a wrong answer even though the program runs. Exception handling cannot fix a wrong formula.
 
-**Exception handling** means writing code that responds to such a problem. We can show a useful message or take another action.
+Use `try` for work that may fail and `except` for a matching error. `else` runs after a successful `try`; `finally` handles work needed when leaving the structure during normal execution.
+
+Source: [eStudyHindi: Python exception handling](https://estudyhindi.com/2026/04/22/exception-handling-python-hindi-2/).
 
 ### Common exceptions {#common-exceptions}
 

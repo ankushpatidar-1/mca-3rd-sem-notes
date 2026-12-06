@@ -1,0 +1,2645 @@
+{
+  "reviewDate": "2026-12-06",
+  "method": "Original simple-English explanations informed by matched eStudyHindi articles. No full article translations.",
+  "preserved": [
+    "Unit order and heading IDs",
+    "Question wording and repetition counts",
+    "Existing fenced programs and diagrams",
+    "Worked paper calculations",
+    "Answer mark guides",
+    "Unmatched answers",
+    "Video guide"
+  ],
+  "sourceIndexes": [
+    "https://estudyhindi.com/2025/01/18/python-notes-hindi/",
+    "https://estudyhindi.com/2022/07/10/artificial-intelligence-notes-hindi/",
+    "https://estudyhindi.com/2021/02/11/data-mining-warehousing-notes-hindi/",
+    "https://estudyhindi.com/2020/12/01/dbms-notes-in-hindi/"
+  ],
+  "limits": [
+    "A listed title does not prove that its article covers an exam answer.",
+    "Some old links failed. Current pages or readable search article text were used where available.",
+    "Only the visible portion of a search excerpt was used.",
+    "Kept does not claim a topic is absent everywhere on eStudyHindi.",
+    "Shared-source word totals include all replacement text across all five subjects, with a 200-word maximum per article.",
+    "Misleading source statements about Python scope/dictionaries, AI, regression, warehouses and recovery were corrected."
+  ],
+  "sources": {
+    "python": {
+      "title": "Python: meaning and features",
+      "url": "https://estudyhindi.com/2026/04/21/python-kya-hai-hindi/",
+      "readAs": "article",
+      "replacementWords": 172,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "variable": {
+      "title": "Python variables",
+      "url": "https://estudyhindi.com/2026/04/26/python-variable-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 158,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "operators": {
+      "title": "Python operators",
+      "url": "https://estudyhindi.com/2018/07/17/python-operators-hindi/",
+      "readAs": "article",
+      "replacementWords": 91,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "function": {
+      "title": "Python functions",
+      "url": "https://estudyhindi.com/2026/04/22/function-hindi-python/",
+      "readAs": "search article text",
+      "replacementWords": 79,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "control": {
+      "title": "Python control statements",
+      "url": "https://estudyhindi.com/2026/05/07/python-control-statements-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 131,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "string": {
+      "title": "Python strings",
+      "url": "https://estudyhindi.com/2026/04/23/string-python-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 77,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "search": {
+      "title": "Searching in a Python list",
+      "url": "https://estudyhindi.com/2025/01/19/list-searching-python-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 83,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "recursion": {
+      "title": "Python recursion",
+      "url": "https://estudyhindi.com/2025/01/18/recursion-python-hindi/",
+      "readAs": "article",
+      "replacementWords": 99,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "syntax": {
+      "title": "Python basic syntax",
+      "url": "https://estudyhindi.com/2025/01/17/python-syntax-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 66,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "tuple": {
+      "title": "Python tuple methods",
+      "url": "https://estudyhindi.com/2025/01/19/tuple-methods-python-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 84,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "dictionary": {
+      "title": "Python dictionaries",
+      "url": "https://estudyhindi.com/2026/04/24/dictionary-python-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 89,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "file": {
+      "title": "Python file handling",
+      "url": "https://estudyhindi.com/2026/04/24/file-handling-python-hindi-2/",
+      "readAs": "search article text",
+      "replacementWords": 198,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "exception": {
+      "title": "Python exception handling",
+      "url": "https://estudyhindi.com/2026/04/22/exception-handling-python-hindi-2/",
+      "readAs": "search article text",
+      "replacementWords": 94,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "ai": {
+      "title": "Artificial intelligence",
+      "url": "https://estudyhindi.com/2026/04/29/artificial-intelligence-kya-hai-types-hindi/",
+      "readAs": "article",
+      "replacementWords": 94,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "nlp": {
+      "title": "Natural language processing",
+      "url": "https://estudyhindi.com/2022/07/22/nlp-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 194,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "expert": {
+      "title": "Expert systems",
+      "url": "https://estudyhindi.com/2022/07/30/expert-system-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 155,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "ml": {
+      "title": "Machine learning and its types",
+      "url": "https://estudyhindi.com/2026/04/23/machine-learning-kya-hai-hindi/",
+      "readAs": "article",
+      "replacementWords": 161,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "regression": {
+      "title": "Regression in machine learning",
+      "url": "https://estudyhindi.com/2022/08/17/regression-machine-learning-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 108,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "neural": {
+      "title": "Neural networks: nonlinear relationships",
+      "url": "https://estudyhindi.com/2019/02/23/advantage-neural-networks-hindi/",
+      "readAs": "search article excerpt",
+      "replacementWords": 38,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "processing": {
+      "title": "Data processing",
+      "url": "https://estudyhindi.com/2023/04/14/data-processing-kya-hai-hindi/",
+      "readAs": "article",
+      "replacementWords": 126,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "mining": {
+      "title": "Data mining",
+      "url": "https://estudyhindi.com/2015/10/04/data-mining-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 92,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "warehouse": {
+      "title": "Data warehousing",
+      "url": "https://estudyhindi.com/2015/10/04/data-warehousing-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 129,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "olap": {
+      "title": "OLTP and OLAP",
+      "url": "https://estudyhindi.com/2016/01/27/oltp-olap-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 110,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "issues": {
+      "title": "Data mining issues",
+      "url": "https://estudyhindi.com/2017/04/24/data-mining-issues-problems-hindi/",
+      "readAs": "article",
+      "replacementWords": 82,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "preparation": {
+      "title": "Data preprocessing",
+      "url": "https://estudyhindi.com/2019/07/30/data-preprocessing-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 147,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "architecture": {
+      "title": "Data mining architecture",
+      "url": "https://estudyhindi.com/2019/02/19/data-mining-architecture-hindi/",
+      "readAs": "search article text",
+      "replacementWords": 69,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "parallel": {
+      "title": "Parallel databases and architectures",
+      "url": "https://estudyhindi.com/2018/08/08/parallel-database-hindi-architecture/",
+      "readAs": "article",
+      "replacementWords": 170,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "distributed": {
+      "title": "Distributed databases",
+      "url": "https://estudyhindi.com/2018/12/25/distributed-database-kya-hai-hindi/",
+      "readAs": "article",
+      "replacementWords": 80,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "trigger": {
+      "title": "PL/SQL triggers",
+      "url": "https://estudyhindi.com/2016/01/09/plsql-trigger-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 115,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "recovery": {
+      "title": "Database recovery",
+      "url": "https://estudyhindi.com/2024/07/12/database-recovery-hindi-techniques/",
+      "readAs": "article",
+      "replacementWords": 88,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    },
+    "media": {
+      "title": "Image, audio and video file formats",
+      "url": "https://estudyhindi.com/2016/05/20/image-audio-video-file-formats-in-hindi/",
+      "readAs": "article",
+      "replacementWords": 58,
+      "scope": "Only the linked replacement explanations; retained notes and examples remain separate."
+    }
+  },
+  "changes": [
+    {
+      "page": "python/unit-1",
+      "answer": "Answer 1 Python features applications and interpreter",
+      "answerAnchor": "answer-1-python-features-applications-and-interpreter",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "python"
+      ],
+      "replacementWords": 92,
+      "beforeSha256": "d6e577872e47324471c536d60f32a58c21776f2f88e8f2b876cdf98d57bcdc8c",
+      "afterSha256": "7e6171eb8554e6b95c4a3700ebb2fc316f52ec4c7b040b908f79fc0e04c08a09"
+    },
+    {
+      "page": "python/unit-1",
+      "answer": "Answer 1 Python features applications and interpreter",
+      "answerAnchor": "answer-1-python-features-applications-and-interpreter",
+      "section": "Main features",
+      "sectionAnchor": "main-features",
+      "sourceIds": [
+        "python"
+      ],
+      "replacementWords": 80,
+      "beforeSha256": "34b647fcebc167a7359cc069baa16379602e64bf8120ed3ac41dee66de0d4f0e",
+      "afterSha256": "379fff90c8d5c819ea13f063d3acab136126a3b6ffa14dbe60a52c9fbe859db6"
+    },
+    {
+      "page": "python/unit-1",
+      "answer": "Answer 2 Values variables and data types",
+      "answerAnchor": "answer-2-values-variables-and-data-types",
+      "section": "Rules for names",
+      "sectionAnchor": "rules-for-names",
+      "sourceIds": [
+        "variable"
+      ],
+      "replacementWords": 74,
+      "beforeSha256": "739768f57ad6950eaab3ccab0f8f41de17f7b683cb10376db2bad1943ee71efb",
+      "afterSha256": "ab45b2d149f715d09dce31641532a4fd96aa844b80e6c8e592b6fe1e3975920f"
+    },
+    {
+      "page": "python/unit-1",
+      "answer": "Answer 3 Operators expressions statements and evaluation",
+      "answerAnchor": "answer-3-operators-expressions-statements-and-evaluation",
+      "section": "Other operators",
+      "sectionAnchor": "other-operators",
+      "sourceIds": [
+        "operators"
+      ],
+      "replacementWords": 91,
+      "beforeSha256": "2882762700fdd409721f66eefee449a631dc8faad3d211d7b039c58667ede3f7",
+      "afterSha256": "dc70af5d83db99069e4aca642b045e0a6b56d7b01e8fdfec3d1fec76949d5af2"
+    },
+    {
+      "page": "python/unit-1",
+      "answer": "Answer 4 Functions parameters arguments and return values",
+      "answerAnchor": "answer-4-functions-parameters-arguments-and-return-values",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-2",
+      "sourceIds": [
+        "function"
+      ],
+      "replacementWords": 79,
+      "beforeSha256": "52b8c3eb1d44ea27474735054bb053475f15d0cb0dd7d8803ec32c8c5802459d",
+      "afterSha256": "e6d656b058b2da19440f4cb7a99e7e1f4c0704804abb8f532728ed233efaf03f"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Answer 1 Conditional statements and decision programs",
+      "answerAnchor": "answer-1-conditional-statements-and-decision-programs",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "control"
+      ],
+      "replacementWords": 55,
+      "beforeSha256": "29ac081f997f20da6a5f8b09aa730850b3d2db08bf9342213ce271206f45fb70",
+      "afterSha256": "50d28710cd7213cb0a54c95c829afc0507436ebe618564cbe870d75eb20bd1a0"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Answer 2 Iteration loops break continue and pass",
+      "answerAnchor": "answer-2-iteration-loops-break-continue-and-pass",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-1",
+      "sourceIds": [
+        "control"
+      ],
+      "replacementWords": 76,
+      "beforeSha256": "0d725d9596d50f605ef5b7ed9c85712c3748564496fee0110b81209b1c880ef1",
+      "afterSha256": "3759c20314e0d1631aaa253e47155f054ea6595a74f7f0e75e201c165de7acd7"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Answer 3 Local and global scope and variable lifetime",
+      "answerAnchor": "answer-3-local-and-global-scope-and-variable-lifetime",
+      "section": "Meanings",
+      "sectionAnchor": "meanings",
+      "sourceIds": [
+        "variable"
+      ],
+      "replacementWords": 84,
+      "beforeSha256": "54edd9c75c6954063d562e1fe5b34662861508707b1ece8163b1af6db446daa3",
+      "afterSha256": "1a2b3b0bff7d16dd611eb70b9c68b4c6377a0135b6e36101130a238691734729"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Answer 4 Strings slicing immutability and methods",
+      "answerAnchor": "answer-4-strings-slicing-immutability-and-methods",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-2",
+      "sourceIds": [
+        "string"
+      ],
+      "replacementWords": 77,
+      "beforeSha256": "d01e1dccd9afb5a78d9ad2c1c57d90b975a6f6b833401dc7bc2a3c4519543616",
+      "afterSha256": "b44a5cc0e69a785ce8ec33f8714ebf241f158a795ead622e9cde5fccccb8252f"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Answer 5 Linear search",
+      "answerAnchor": "answer-5-linear-search",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-3",
+      "sourceIds": [
+        "search"
+      ],
+      "replacementWords": 83,
+      "beforeSha256": "5aa1ccc84bda1c145addc02a2ff25df273fb21e36a5dca6d33fd68bdc1935d84",
+      "afterSha256": "e6fcc74445eb0ed6c715c2662e68569c212f10a27c59f1adfb7cd84c36954d52"
+    },
+    {
+      "page": "python/unit-2",
+      "answer": "Optional syllabus answer Recursion and function composition",
+      "answerAnchor": "optional-syllabus-answer-recursion-and-function-composition",
+      "section": "Recursion means calling the same function again",
+      "sectionAnchor": "recursion-means-calling-the-same-function-again",
+      "sourceIds": [
+        "recursion"
+      ],
+      "replacementWords": 99,
+      "beforeSha256": "f6a845f2bb60753e6c3f1b26e1b32b705c5e730aa9b771d20cee14e5d02fab53",
+      "afterSha256": "e9e6b493914a8c96aae5336001ebfad60f118db089a8c4e15aa41f0e9beb3765"
+    },
+    {
+      "page": "python/unit-3",
+      "answer": "Answer 1 Lists operations methods aliasing and cloning",
+      "answerAnchor": "answer-1-lists-operations-methods-aliasing-and-cloning",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "syntax"
+      ],
+      "replacementWords": 66,
+      "beforeSha256": "915b699b6261acf9bee01ab4b0f33112500c250f7465c0f44616b8e2a417b60b",
+      "afterSha256": "0be95e4ce1ee2b5bc55044c86303733665ee3b161cc8f0140070716779597909"
+    },
+    {
+      "page": "python/unit-3",
+      "answer": "Answer 2 Tuples mutability and list comparison",
+      "answerAnchor": "answer-2-tuples-mutability-and-list-comparison",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-1",
+      "sourceIds": [
+        "tuple"
+      ],
+      "replacementWords": 84,
+      "beforeSha256": "280f78741c2eb3dbcd677250a6279d85c49dbbb77f2968282f31783fde8612e9",
+      "afterSha256": "6c4e301eb9bbfeeeb4265d5c641cbfb9ff4d2ac894886c8ec8b70045cf136484"
+    },
+    {
+      "page": "python/unit-3",
+      "answer": "Answer 3 Dictionaries operations methods and copying",
+      "answerAnchor": "answer-3-dictionaries-operations-methods-and-copying",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-2",
+      "sourceIds": [
+        "dictionary"
+      ],
+      "replacementWords": 89,
+      "beforeSha256": "aac15e81c0f87bf025077a92b8c029a6dda7d8757f7c4e7700f55291e78b7cdb",
+      "afterSha256": "2e4d043439efd384ec23040f18172720ef9253bf92f654fc042bd7c53b79631b"
+    },
+    {
+      "page": "python/unit-5",
+      "answer": "Answer 1 Text files and file object operations",
+      "answerAnchor": "answer-1-text-files-and-file-object-operations",
+      "section": "File modes",
+      "sectionAnchor": "file-modes",
+      "sourceIds": [
+        "file"
+      ],
+      "replacementWords": 108,
+      "beforeSha256": "7689f9bed5c0bedc9a9b5bc7e98540298d4ec86b950a4316d813b25b2554bb77",
+      "afterSha256": "5873b658bf74a21b846208cb1a0b2526dce597b73a83b3625d3ead4bc4e2ff4d"
+    },
+    {
+      "page": "python/unit-5",
+      "answer": "Answer 1 Text files and file object operations",
+      "answerAnchor": "answer-1-text-files-and-file-object-operations",
+      "section": "Useful methods",
+      "sectionAnchor": "useful-methods",
+      "sourceIds": [
+        "file"
+      ],
+      "replacementWords": 90,
+      "beforeSha256": "0c5756e1f708ea2ae20dd41ea5387e4f0fc909da1e513ff000b5b33f0d2e5d33",
+      "afterSha256": "f963d19f323fbba9d0b12671a92abf1c9f5d7537e404e7f8b20ff87affa0adf9"
+    },
+    {
+      "page": "python/unit-5",
+      "answer": "Answer 2 Errors and exception handling",
+      "answerAnchor": "answer-2-errors-and-exception-handling",
+      "section": "Types of problems",
+      "sectionAnchor": "types-of-problems",
+      "sourceIds": [
+        "exception"
+      ],
+      "replacementWords": 94,
+      "beforeSha256": "f69ff87f37367dc78d22fb427234110137277c85843831b24ce8c532b2e2c6c2",
+      "afterSha256": "e9484ec01bca9423b2348f2fe60d3052be52ed367c8c53ac9ebf591a17d4086b"
+    },
+    {
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 1 AI meaning techniques and uses",
+      "answerAnchor": "answer-1-ai-meaning-techniques-and-uses",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "ai"
+      ],
+      "replacementWords": 94,
+      "beforeSha256": "957b95a6d36acc2270555d9372be1a284339551b34825d7649487e64002f1bbd",
+      "afterSha256": "51ae7de4c678735874e232594d9822b753f250bd69a2a976d8589c3e82972d98"
+    },
+    {
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 1 Natural language processing and its stages",
+      "answerAnchor": "answer-1-natural-language-processing-and-its-stages",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "nlp"
+      ],
+      "replacementWords": 58,
+      "beforeSha256": "d3534d193a9547bc684bd6f77fecb339caf39bc8397e78f953d84a158fc797d7",
+      "afterSha256": "68e3347c392bf7dbeec3c70b7251fcf2b70e2533316f150603c58fa2ebefca11"
+    },
+    {
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 1 Natural language processing and its stages",
+      "answerAnchor": "answer-1-natural-language-processing-and-its-stages",
+      "section": "Traditional stages",
+      "sectionAnchor": "traditional-stages",
+      "sourceIds": [
+        "nlp"
+      ],
+      "replacementWords": 110,
+      "beforeSha256": "08f2800db803a3c4bc9c084de60c0e585031bfe4b26c44f870b5d964f7f40006",
+      "afterSha256": "e0498e2590e9783f373627258311290f32e0e7c1e8ffd93e698538ce7dfb1644"
+    },
+    {
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 3 Expert system structure features and uses",
+      "answerAnchor": "answer-3-expert-system-structure-features-and-uses",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-2",
+      "sourceIds": [
+        "expert"
+      ],
+      "replacementWords": 75,
+      "beforeSha256": "6e8a84706059740212aa739e06eed369cb0e3c8d36f2746559697ce8b9777459",
+      "afterSha256": "a84f384ba620d000341b9e66933f555eb015f1b754848c10617283edecd782c7"
+    },
+    {
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 3 Expert system structure features and uses",
+      "answerAnchor": "answer-3-expert-system-structure-features-and-uses",
+      "section": "Parts",
+      "sectionAnchor": "parts",
+      "sourceIds": [
+        "expert"
+      ],
+      "replacementWords": 80,
+      "beforeSha256": "c452e525ce95cd50f1c171603c054a2fd71aacf76a5097e2e3124d39a75f50cb",
+      "afterSha256": "09b78190e45c30e1897eea8648c2d84bab1718c020d5f473447082b3bad23482"
+    },
+    {
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 5 Learning methods and learning by induction",
+      "answerAnchor": "answer-5-learning-methods-and-learning-by-induction",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-3",
+      "sourceIds": [
+        "ml"
+      ],
+      "replacementWords": 42,
+      "beforeSha256": "0693cc3278ff9b1e2146a0b0dfd596bb6afaac72d713bee896b7de3b69617bec",
+      "afterSha256": "8ac1cb113ebd1fca968b3a083fff21e861be4fe47b48599fe54d560b1e830383"
+    },
+    {
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 3 Stages of data processing",
+      "answerAnchor": "answer-3-stages-of-data-processing",
+      "section": "Stages",
+      "sectionAnchor": "stages",
+      "sourceIds": [
+        "processing"
+      ],
+      "replacementWords": 74,
+      "beforeSha256": "e432695a7d2261524ae00403ff33d177bc1b84a15489c8517c102e3414838f1a",
+      "afterSha256": "38ab1914099aca04eb57296e0b1705dfa9fa1ffdcb3b38119914bc1ec4700abf"
+    },
+    {
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 1 ML meaning scope benefits and issues",
+      "answerAnchor": "answer-1-ml-meaning-scope-benefits-and-issues",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "ml"
+      ],
+      "replacementWords": 56,
+      "beforeSha256": "b03b7ca66334d741140f8f2a2082ad45e1aa8354c4ff81097bcfe340de1a2f4b",
+      "afterSha256": "41b51d63846290613f4db824b47f8fd986733e8df5e773cc328e912522df3459"
+    },
+    {
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 2 Learning types models regression and classification",
+      "answerAnchor": "answer-2-learning-types-models-regression-and-classification",
+      "section": "Supervised learning",
+      "sectionAnchor": "supervised-learning",
+      "sourceIds": [
+        "ml"
+      ],
+      "replacementWords": 31,
+      "beforeSha256": "74e42b26041d1bd64aa20aae16ae97e39597cb3e66c5662fba2096fa4d1a56b2",
+      "afterSha256": "44c67113b3816a7476df0cca00ae26577878ed92bd658f90e683ae306ba73b15"
+    },
+    {
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 2 Learning types models regression and classification",
+      "answerAnchor": "answer-2-learning-types-models-regression-and-classification",
+      "section": "Unsupervised learning",
+      "sectionAnchor": "unsupervised-learning",
+      "sourceIds": [
+        "ml"
+      ],
+      "replacementWords": 32,
+      "beforeSha256": "b89dfa0d9737474d816bd6d515cbe295532434341b98e19498e0a3b47f9a7990",
+      "afterSha256": "267d0e6bef333f61493808aec253b6239e81bc605a920d03aabc0938cae683a0"
+    },
+    {
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 2 Learning types models regression and classification",
+      "answerAnchor": "answer-2-learning-types-models-regression-and-classification",
+      "section": "Regression and classification",
+      "sectionAnchor": "regression-and-classification",
+      "sourceIds": [
+        "regression"
+      ],
+      "replacementWords": 108,
+      "beforeSha256": "0103e47552382cd1768e09d3bcbc4b542a76f5e9fba2cfcadb926e3525b34547",
+      "afterSha256": "dd65bb9375a5aebf130a32b4e006e153043d4ffd78a1ff424039ea7fdda5ace1"
+    },
+    {
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 4 Data preparation normalization and data splits",
+      "answerAnchor": "answer-4-data-preparation-normalization-and-data-splits",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-2",
+      "sourceIds": [
+        "preparation"
+      ],
+      "replacementWords": 44,
+      "beforeSha256": "b29f5b25b648782a439235d0ef14816666bf6aa8045d22c8b8440ff3e9fa431a",
+      "afterSha256": "7303596835eeeedea9384919b71a3230a867e9ed0a51886e05d9b62c5ac3be56"
+    },
+    {
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 1 Layers weights bias and activation functions",
+      "answerAnchor": "answer-1-layers-weights-bias-and-activation-functions",
+      "section": "Layers",
+      "sectionAnchor": "layers",
+      "sourceIds": [
+        "neural"
+      ],
+      "replacementWords": 38,
+      "beforeSha256": "0fb522ab58cf4a8b93d5023140df10c66c06e09006ae7d93dc5c3cd723a90307",
+      "afterSha256": "7f5791eb82080b050e43a4ca3702b35dbafb2903954d27369dfa57c0ac919d57"
+    },
+    {
+      "page": "machine-learning/unit-5",
+      "answer": "Answer 3 ML uses in vision speech and language",
+      "answerAnchor": "answer-3-ml-uses-in-vision-speech-and-language",
+      "section": "Natural language processing",
+      "sectionAnchor": "natural-language-processing",
+      "sourceIds": [
+        "nlp"
+      ],
+      "replacementWords": 26,
+      "beforeSha256": "29867768f05abc2dd91cadfcd5bd9427f6c1946791dc4623288ceef0c8e70581",
+      "afterSha256": "6fa08abdc4bc4e2e59eaa8e3531b3d750add7820b65f45fee529e2cb3c475337"
+    },
+    {
+      "page": "data-mining/unit-1",
+      "answer": "Answer 1 Data mining knowledge discovery and its need",
+      "answerAnchor": "answer-1-data-mining-knowledge-discovery-and-its-need",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "mining"
+      ],
+      "replacementWords": 92,
+      "beforeSha256": "33ae9f3fd9e5ca44033e5f74ee5cc7e16239e7aee68d4a28df066eaaa395d07d",
+      "afterSha256": "81c74ee7d3347b5589aee106e071720f3cd5db87d82e945b6edd3e133ec1a232"
+    },
+    {
+      "page": "data-mining/unit-1",
+      "answer": "Answer 3 Classification of mining systems and major issues",
+      "answerAnchor": "answer-3-classification-of-mining-systems-and-major-issues",
+      "section": "Issues in mining methods",
+      "sectionAnchor": "issues-in-mining-methods",
+      "sourceIds": [
+        "issues"
+      ],
+      "replacementWords": 82,
+      "beforeSha256": "15953acc358735aec5ba97b08684d5bb8b9ac1f0b7e13f9d6a2c26a067ace9fd",
+      "afterSha256": "1a80a6bbff2a1680fc886a738ad0f7f13893205b37a2e8d02cd7395abb7022a7"
+    },
+    {
+      "page": "data-mining/unit-2",
+      "answer": "Answer 1 Data warehouse operational databases and data marts",
+      "answerAnchor": "answer-1-data-warehouse-operational-databases-and-data-marts",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "warehouse"
+      ],
+      "replacementWords": 60,
+      "beforeSha256": "a574a4ad160b102a5988b8687a600ccf011d046c01d0523dd99103816f8f8077",
+      "afterSha256": "fe9a6fc86ada44a325f51b7c951a7627cc8eab23ef402569b1fd1cd5a3b73e1d"
+    },
+    {
+      "page": "data-mining/unit-2",
+      "answer": "Answer 1 Data warehouse operational databases and data marts",
+      "answerAnchor": "answer-1-data-warehouse-operational-databases-and-data-marts",
+      "section": "Four common features",
+      "sectionAnchor": "four-common-features",
+      "sourceIds": [
+        "warehouse"
+      ],
+      "replacementWords": 69,
+      "beforeSha256": "7550262183b565437991fe861c5709bf7989b98e96624372084b3e585817924c",
+      "afterSha256": "f4511d5f99a0eecf26ff1fa0536285868ea194711b5c8eba56823032f99d6cc9"
+    },
+    {
+      "page": "data-mining/unit-2",
+      "answer": "Answer 1 Data warehouse operational databases and data marts",
+      "answerAnchor": "answer-1-data-warehouse-operational-databases-and-data-marts",
+      "section": "OLTP and OLAP",
+      "sectionAnchor": "oltp-and-olap",
+      "sourceIds": [
+        "olap"
+      ],
+      "replacementWords": 110,
+      "beforeSha256": "297ec6fe2d17efccd09278781d510df8fe091f075482cfd2898ed43c76ad2e75",
+      "afterSha256": "eb4d823b9508ba3349b26c98c7915fbb6c1949a93750d223f9b72398127b68c5"
+    },
+    {
+      "page": "data-mining/unit-3",
+      "answer": "Answer 1 Data cleaning and missing values",
+      "answerAnchor": "answer-1-data-cleaning-and-missing-values",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "preparation"
+      ],
+      "replacementWords": 57,
+      "beforeSha256": "c50e60a93dadf09a5c99b13b72e69bfa45f334a22e0ceeb26d65eea978eedddc",
+      "afterSha256": "64f79c49d6d456ecf77ec9d1c2978c22f759da10fa23a1a67ec7077509cbec54"
+    },
+    {
+      "page": "data-mining/unit-3",
+      "answer": "Answer 2 Integration transformation and normalization",
+      "answerAnchor": "answer-2-integration-transformation-and-normalization",
+      "section": "Transformation",
+      "sectionAnchor": "transformation",
+      "sourceIds": [
+        "preparation"
+      ],
+      "replacementWords": 46,
+      "beforeSha256": "e08e329a0e680572d4de08450686139c8052f6a97f89376f6b564c33a595d40f",
+      "afterSha256": "9b31b410e416c1a89575b11d52868acf81b84b220890f9069cd4bddc1e446091"
+    },
+    {
+      "page": "data-mining/unit-3",
+      "answer": "Answer 4 Mining primitives languages and system architecture",
+      "answerAnchor": "answer-4-mining-primitives-languages-and-system-architecture",
+      "section": "Typical architecture",
+      "sectionAnchor": "typical-architecture",
+      "sourceIds": [
+        "architecture"
+      ],
+      "replacementWords": 69,
+      "beforeSha256": "ceb7683cc36cdefbc8be0cc61edc62655ed04d85e095da93b15b76671915681e",
+      "afterSha256": "d4bbd69c2ea9ce26b3a4d860e3f29786aa615e52fd95582536d473f0364f9a86"
+    },
+    {
+      "page": "data-mining/extra-questions",
+      "answer": "Answer 1 Data processing need and forms",
+      "answerAnchor": "answer-1-data-processing-need-and-forms",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "processing"
+      ],
+      "replacementWords": 52,
+      "beforeSha256": "3acf09cc4065db7e9a06162dfa6c36c3e651ab2880915a7742357c81d35d409f",
+      "afterSha256": "c7f975efe65eb8fe29f2c4c858f08a623f14928f4c7bf64af61985867b091417"
+    },
+    {
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.2 Parallel and distributed databases with architectures",
+      "answerAnchor": "answer-2-2-parallel-and-distributed-databases-with-architectures",
+      "section": "Meaning",
+      "sectionAnchor": "meaning-1",
+      "sourceIds": [
+        "parallel",
+        "distributed"
+      ],
+      "replacementWords": 80,
+      "beforeSha256": "ece060b0c052c2959f24a3b6798f52e38c828281485135ba46ac437011154459",
+      "afterSha256": "6fd65e4e5e44d6464ee15b26f7982fa56f2edf59bc962fc529cba3f6985079be"
+    },
+    {
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.2 Parallel and distributed databases with architectures",
+      "answerAnchor": "answer-2-2-parallel-and-distributed-databases-with-architectures",
+      "section": "Three parallel architectures",
+      "sectionAnchor": "three-parallel-architectures",
+      "sourceIds": [
+        "parallel"
+      ],
+      "replacementWords": 90,
+      "beforeSha256": "25e47285611c31e343246b3512a2985a1a3c6db4025a26975d2f28520d444665",
+      "afterSha256": "80464bf8feae4f13dea9ec4af2c112e08fd22b59aeaf1cd54b5390f10941c12e"
+    },
+    {
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.1 SQL triggers, ECA rules, and a sensor example",
+      "answerAnchor": "answer-4-1-sql-triggers-eca-rules-and-a-sensor-example",
+      "section": "Meaning",
+      "sectionAnchor": "meaning",
+      "sourceIds": [
+        "trigger"
+      ],
+      "replacementWords": 47,
+      "beforeSha256": "b54490cb7e8fb312bf560a6f7385e7b8a8eaea7ec2766ef22a69c41953a9d7f8",
+      "afterSha256": "ad11f0f4b07e64414f86242ad37d16d4d0fd51fd45807d9f9f5b8b1cb06efe65"
+    },
+    {
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.1 SQL triggers, ECA rules, and a sensor example",
+      "answerAnchor": "answer-4-1-sql-triggers-eca-rules-and-a-sensor-example",
+      "section": "Trigger kinds",
+      "sectionAnchor": "trigger-kinds",
+      "sourceIds": [
+        "trigger"
+      ],
+      "replacementWords": 68,
+      "beforeSha256": "50fafed910b33d5f72b1af6afa957fdc9375bef1df3c0495c5d29ab9aecaeb55",
+      "afterSha256": "9c13ef29b156592e33136c9691d66def47a141b38141bbce8c04a3dd682971c9"
+    },
+    {
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.3 Compensation, database recovery, and multilevel recovery",
+      "answerAnchor": "answer-4-3-compensation-database-recovery-and-multilevel-recovery",
+      "section": "Recovery meaning",
+      "sectionAnchor": "recovery-meaning",
+      "sourceIds": [
+        "recovery"
+      ],
+      "replacementWords": 88,
+      "beforeSha256": "ff4a848f0771673a8de12b64fe608a97b5136d09d42f6186114881e7c7446cd3",
+      "afterSha256": "9b95faa8748a99dca1417d998b504caae45eede79eeeb9db4980b47602b53142"
+    },
+    {
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.1 Modeling and storing images and multimedia",
+      "answerAnchor": "answer-5-1-modeling-and-storing-images-and-multimedia",
+      "section": "Formats and delivery",
+      "sectionAnchor": "formats-and-delivery",
+      "sourceIds": [
+        "media"
+      ],
+      "replacementWords": 58,
+      "beforeSha256": "072d76a388f1803a4cb6ff961158c130f075ab3982b40ff1c262987cbc792193",
+      "afterSha256": "e78dec76095a7b448cfbc2c94034236a3cabacdefdcb1368d4fad2e29855111e"
+    }
+  ],
+  "answers": [
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 1 Python features applications and interpreter",
+      "anchor": "answer-1-python-features-applications-and-interpreter",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning",
+        "main-features"
+      ],
+      "sourceIds": [
+        "python"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "f5db3370ec2d0a9f8c935f28912b59361b8f232b5da1cf66d9baf6a8a17753fc"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 2 Values variables and data types",
+      "anchor": "answer-2-values-variables-and-data-types",
+      "status": "partly-updated",
+      "changedSections": [
+        "rules-for-names"
+      ],
+      "sourceIds": [
+        "variable"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "9e7363ea1c00e12112b69a2bc17145578f951c9d23d9fa28044d532aced90188"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 3 Operators expressions statements and evaluation",
+      "anchor": "answer-3-operators-expressions-statements-and-evaluation",
+      "status": "partly-updated",
+      "changedSections": [
+        "other-operators"
+      ],
+      "sourceIds": [
+        "operators"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "bf27efaa6795d5a7e45280a8d56295fd2cbef36f52bff1c52792583bacd694ad"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 4 Functions parameters arguments and return values",
+      "anchor": "answer-4-functions-parameters-arguments-and-return-values",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-2"
+      ],
+      "sourceIds": [
+        "function"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "b4b82ba9eab2d8d4a2ce5d8d0c37095cdf45a3f5010df1f33ffd79b9e4421e6b"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 5 Swapping and circulating values",
+      "anchor": "answer-5-swapping-and-circulating-values",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "9184ade99680effdc0779c8fe57f3c510e88ce017e160d2421b22452139924c6"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-1",
+      "answer": "Answer 6 Distance between two points",
+      "anchor": "answer-6-distance-between-two-points",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "75e95770e30856b5ba359f6b9d68a3dab55e85069469f7d0e022f1d2b08b6aff"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 1 Conditional statements and decision programs",
+      "anchor": "answer-1-conditional-statements-and-decision-programs",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "control"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "d02604255572284adf6df1178bb16291c95cd65f2ebd2e5d45cab08d2141473d"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 2 Iteration loops break continue and pass",
+      "anchor": "answer-2-iteration-loops-break-continue-and-pass",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-1"
+      ],
+      "sourceIds": [
+        "control"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "ddcd0d84e9d4b1ca54dbdbf67539185079fc6a75cf525d379927816162991174"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 3 Local and global scope and variable lifetime",
+      "anchor": "answer-3-local-and-global-scope-and-variable-lifetime",
+      "status": "partly-updated",
+      "changedSections": [
+        "meanings"
+      ],
+      "sourceIds": [
+        "variable"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "78616ae620c6c062172b2b18ed0abab58fa8cca7a1195a08737a7b7f5ee3f35b"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 4 Strings slicing immutability and methods",
+      "anchor": "answer-4-strings-slicing-immutability-and-methods",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-2"
+      ],
+      "sourceIds": [
+        "string"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "06a158fe69e0f91406517cb8b09262a908a252c12b86613f539f6d17260d3c65"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 5 Linear search",
+      "anchor": "answer-5-linear-search",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-3"
+      ],
+      "sourceIds": [
+        "search"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "b9fecf1975666bd426dfc45e64ed119d490adacb127f578df38c5459b345e425"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 6 Binary search",
+      "anchor": "answer-6-binary-search",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d8a5ec325e9805f8960b9b59cbc0f7d9c95a38de2039886d24dfb1a5c33bd332"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 7 Lists as arrays sum and average",
+      "anchor": "answer-7-lists-as-arrays-sum-and-average",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "062e77aa122c9454ec43a9bc617863eef63ba34f74adc24c665d60346cb26810"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Answer 8 Greatest common divisor using a loop",
+      "anchor": "answer-8-greatest-common-divisor-using-a-loop",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "0de4ec1ef4293dcd7b3beceb937b395c247087187a38b71152c1c597e686d6ec"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-2",
+      "answer": "Optional syllabus answer Recursion and function composition",
+      "anchor": "optional-syllabus-answer-recursion-and-function-composition",
+      "status": "partly-updated",
+      "changedSections": [
+        "recursion-means-calling-the-same-function-again"
+      ],
+      "sourceIds": [
+        "recursion"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "ff1090e1bab7101e0cae267999b5e6ce9106ee33f39ad5a0b3ba7f589a22453d"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 1 Lists operations methods aliasing and cloning",
+      "anchor": "answer-1-lists-operations-methods-aliasing-and-cloning",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "syntax"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "c8b606b1fa39fc326c07ff711ad60dbac372958a4be6a0633019dc9eee81e2da"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 2 Tuples mutability and list comparison",
+      "anchor": "answer-2-tuples-mutability-and-list-comparison",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-1"
+      ],
+      "sourceIds": [
+        "tuple"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "606b1f9c2ab4144d155d0be477995b71ec19c2cbbc96e3808745106059f92d20"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 3 Dictionaries operations methods and copying",
+      "anchor": "answer-3-dictionaries-operations-methods-and-copying",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-2"
+      ],
+      "sourceIds": [
+        "dictionary"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "22e92f3629b06cc6f14bfbd0497520f58c2c80022ee6a548071b95d1f638f758"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 4 List comprehension",
+      "anchor": "answer-4-list-comprehension",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "44a3fc56250beb03472bc796aacd4fcc60a17ed518c7b2fd9273d4642d7e4bf1"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 5 Selection sort and comparison count",
+      "anchor": "answer-5-selection-sort-and-comparison-count",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "52187f50bf6815fc0f25ef79f2ffd1a7d7b2a85c50a12a39bb71d3294c7246a1"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 6 Bubble sort and passes",
+      "anchor": "answer-6-bubble-sort-and-passes",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d9220f1b10143f7079d9f6db7273c24616937769a59fe37051f06046aca757d6"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-3",
+      "answer": "Answer 7 Insertion sort",
+      "anchor": "answer-7-insertion-sort",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "74ebf7913850f80bec6599dc5cf3863052c8a700c7f1b3dd4be48f42013d1035"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-4",
+      "answer": "Answer 1 Object oriented programming classes and objects",
+      "anchor": "answer-1-object-oriented-programming-classes-and-objects",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "80cbf900a78709e5af3823b32453d67a86629de0360b3dcedfc107710a8ca226"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-4",
+      "answer": "Answer 2 Inheritance class hierarchies and inherited methods",
+      "anchor": "answer-2-inheritance-class-hierarchies-and-inherited-methods",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "64d78bc770d6232ee9a2a13c8a0a49b6f91bf90d638c7811fe316ab10f9d392e"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-4",
+      "answer": "Answer 3 Multiple inheritance and method resolution",
+      "anchor": "answer-3-multiple-inheritance-and-method-resolution",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "4c33aa3b032fda4ece3d6d8cd214b8e3362fb9e2e66d185ef18d404c709c498a"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-4",
+      "answer": "Answer 4 Instance class and static methods",
+      "anchor": "answer-4-instance-class-and-static-methods",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "426cd84faa54be70c33538f0dd590aca0578fb2b0cf3aa171e7c7fbb7fee50f8"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-4",
+      "answer": "Answer 5 Initialisation constructor and destructor",
+      "anchor": "answer-5-initialisation-constructor-and-destructor",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "01212c562fd6d6d435edaef4d9b367bcb947f67e7a3d82954f2f9d1d8ec8f8e7"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 1 Text files and file object operations",
+      "anchor": "answer-1-text-files-and-file-object-operations",
+      "status": "partly-updated",
+      "changedSections": [
+        "file-modes",
+        "useful-methods"
+      ],
+      "sourceIds": [
+        "file"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "a71ca5a8bca2c47907cd7660032bf5cb727d031dffae3222aecefc2304389c58"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 2 Errors and exception handling",
+      "anchor": "answer-2-errors-and-exception-handling",
+      "status": "partly-updated",
+      "changedSections": [
+        "types-of-problems"
+      ],
+      "sourceIds": [
+        "exception"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "de41023c0aadbe383fc42cf4a085cdbf4694cf44c163128c110dfb7e905a7113"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 3 Modules namespaces and packages",
+      "anchor": "answer-3-modules-namespaces-and-packages",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "31eef0587620b0357b3d0eb6a95abc8e6c67a8763b7132d4274aab89520c1b6e"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 4 Command line arguments and copying a file",
+      "anchor": "answer-4-command-line-arguments-and-copying-a-file",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "5e22748896ef4e1b265152c3e1304baa91e223a2d4cfeb734c25a79b51a8f676"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 5 Word count in a text file",
+      "anchor": "answer-5-word-count-in-a-text-file",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "4b6477a7de06d275b3cd2a3d90802d975e9559206b84ebb3b660941551d0b4b0"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 6 Standard library tools for file operations",
+      "anchor": "answer-6-standard-library-tools-for-file-operations",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "228edb326374ef601c78b17ee61189459b09b426ec08e68715e22cb1f67d19f1"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Answer 7 Format operator and formatted output",
+      "anchor": "answer-7-format-operator-and-formatted-output",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "2ba1f1c56f0983510f2e4e697eafdf7fb1a92e15407484a44c7d409ec55ae2c9"
+    },
+    {
+      "subject": "python",
+      "page": "python/unit-5",
+      "answer": "Optional historical answer NumPy and pandas",
+      "anchor": "optional-historical-answer-numpy-and-pandas",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "aceace037adf044b3119f2bfecb5842d78598708b46fe7aebef73bd01275d8c8"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 1 AI meaning techniques and uses",
+      "anchor": "answer-1-ai-meaning-techniques-and-uses",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "ai"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "e3ff41cbc6cb2ba4d6d65ffedddb99a741684c929df7b1e1d7e16cd639e7e749"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 2 Four ways of describing AI",
+      "anchor": "answer-2-four-ways-of-describing-ai",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "a08dce8e295836c63ccc68ce9790570fdae6a55e1f2d844341b03a47239cf666"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 3 Problem features and choice of AI method",
+      "anchor": "answer-3-problem-features-and-choice-of-ai-method",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "209d93153cd6c14b7bea22e5d98f882c22d2d17ac001539ffe80f60cc89ef27d"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 4 LISP features structure and list functions",
+      "anchor": "answer-4-lisp-features-structure-and-list-functions",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "4094571569af2e55c5017b807ade6a27593ccd3b99f1e98caeb42ca56bf47660"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-1",
+      "answer": "Answer 5 Important LISP programs",
+      "anchor": "answer-5-important-lisp-programs",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "3b264126ee9d0a1da55cf5791985152e563d2ad9fb3592affcbfc36c1b0b0c9d"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 1 Problem solving state space and water jugs",
+      "anchor": "answer-1-problem-solving-state-space-and-water-jugs",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "efe45e5d9c44f74f52db5051934874f7207fb8aab37a0d07129e9f6d970eb0a1"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 2 Production systems and forward and backward chaining",
+      "anchor": "answer-2-production-systems-and-forward-and-backward-chaining",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "9209f8a44b4bc762a08df6ebcddbb02b2d569569cf200d397d330d4f7fb16043"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 3 Depth first and breadth first search",
+      "anchor": "answer-3-depth-first-and-breadth-first-search",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "4fd959ebe13293719ff4848bd380d916ea30903fd55d7934b32c771bcdbefcb7"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 4 Heuristic search best first search and A star",
+      "anchor": "answer-4-heuristic-search-best-first-search-and-a-star",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "71a4a7da4c595976ab684d7f72edcecdf27ed83d6cdd8f892443d038578cc945"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 5 Hill climbing and its problems",
+      "anchor": "answer-5-hill-climbing-and-its-problems",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "12673ca47c3616acbdb9cd2442ac6cdbf60cabf877e513e2f4a4e0ace54e591b"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 6 AND OR graphs and AO star",
+      "anchor": "answer-6-and-or-graphs-and-ao-star",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "5248527cef52a919fbf0e6cc0707c2e851565f15ff36cee2e92e83b17c5c395d"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-2",
+      "answer": "Answer 7 Constraint satisfaction and CROSS plus ROADS",
+      "anchor": "answer-7-constraint-satisfaction-and-cross-plus-roads",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "97d7af3e9e53a7f27b73eebfde8de03d7727de1afbe510be31d42fc7ce4a6314"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 1 Knowledge representation and knowledge based agents",
+      "anchor": "answer-1-knowledge-representation-and-knowledge-based-agents",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "4fae78a5e0c46e72a2ea990fb2ac2602c78b0b47c58db79e5cc22e16da082e73"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 2 First order logic quantifiers Horn clauses and models",
+      "anchor": "answer-2-first-order-logic-quantifiers-horn-clauses-and-models",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "e62d3816227d27780e79c1612c1e532e8a8abc4505e55d35e1733c362de9f47b"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 3 Skolemization",
+      "anchor": "answer-3-skolemization",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "cc4c7597f29b15d668a4a35992bed2019c0801d99b926283a5455ec3b88606ce"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 4 Unification and resolution",
+      "anchor": "answer-4-unification-and-resolution",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "f06d670e2b7d29f1879087b3e2364d6d972afe9dd55d1c7de2414ee1d382f9ba"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 5 Semantic networks and partitioned semantic nets",
+      "anchor": "answer-5-semantic-networks-and-partitioned-semantic-nets",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "06b66b5a6dca123d7f3e7ad69e69caca91a07ba7c486f9b59fb2ec711bd84247"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-3",
+      "answer": "Answer 6 Frames value inheritance and comparison with rules",
+      "anchor": "answer-6-frames-value-inheritance-and-comparison-with-rules",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d7192d792c4db716ee9def1531c20fd252455d8874665b5a681070fec0d021bc"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 1 Natural language processing and its stages",
+      "anchor": "answer-1-natural-language-processing-and-its-stages",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning",
+        "traditional-stages"
+      ],
+      "sourceIds": [
+        "nlp"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "5db315ee7f54e8b8d50d36fbc972c1cb62b7157a145775012607e73386c410a8"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 2 Context free grammar and parsing",
+      "anchor": "answer-2-context-free-grammar-and-parsing",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "59a5e78022373afa05dde5326b53b713f84792a4bbeffbdebda1bb19caf0ea67"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 3 Recursive and augmented transition nets",
+      "anchor": "answer-3-recursive-and-augmented-transition-nets",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "e82ac3e0788f60cc554de81683c471dd994e315406b474755a8ceb28ed5ec3e8"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 4 Minimax and alpha beta pruning",
+      "anchor": "answer-4-minimax-and-alpha-beta-pruning",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "ae6d2051e2717249b9ad15d0fd2ce008253185e0068cd4b6e8273964426165f3"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-4",
+      "answer": "Answer 5 Planning goal stacks and the blocks world",
+      "anchor": "answer-5-planning-goal-stacks-and-the-blocks-world",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "7f43a5963a005419313222dedeb138558558dadbcc00ed13ceac5bc3f5300087"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 1 Probability conditional probability and Bayes rule",
+      "anchor": "answer-1-probability-conditional-probability-and-bayes-rule",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "fdf84a6a2a63763baf532db591dc3104f5dd838e808a6bab3c1ba18ee2536e88"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 2 Bayesian networks",
+      "anchor": "answer-2-bayesian-networks",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "ad2a25642f9891c3d0fa070b475402d014b7a3d847fef6ab3ce590a470df8e56"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 3 Expert system structure features and uses",
+      "anchor": "answer-3-expert-system-structure-features-and-uses",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-2",
+        "parts"
+      ],
+      "sourceIds": [
+        "expert"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "7b2af3eeaf0f52eb6a20887fd721143210e2b519badef7ca727fa76b1ae27e30"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 4 Expert knowledge collection and MYCIN",
+      "anchor": "answer-4-expert-knowledge-collection-and-mycin",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "8935d6a2d0e1b75f868faf348cde142c914a1e72789d949d4d7cadbaf7d0a33f"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Answer 5 Learning methods and learning by induction",
+      "anchor": "answer-5-learning-methods-and-learning-by-induction",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-3"
+      ],
+      "sourceIds": [
+        "ml"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "6147d862e51b35aae3b57a72de6962cb24be277239defb96685a70e272a1bd7d"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/unit-5",
+      "answer": "Extra syllabus answer Certainty factors and uncertain knowledge",
+      "anchor": "extra-syllabus-answer-certainty-factors-and-uncertain-knowledge",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "73d7317aa2889e244fb38d37511dfff37c11efd601f3c39d80080e3eda6c70bd"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 1 Dijkstra search",
+      "anchor": "answer-1-dijkstra-search",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "68509b4b1f69141a563b1098ae5c9744fc338e53b612d2b1ec075a45c3db9bf7"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 2 Artificial neural networks and the learning networks question",
+      "anchor": "answer-2-artificial-neural-networks-and-the-learning-networks-question",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "358eba9108d331ba89ef73c656fb2fc89c22b49fd34cc7e7eacffe6c35ecd67e"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 3 Stages of data processing",
+      "anchor": "answer-3-stages-of-data-processing",
+      "status": "partly-updated",
+      "changedSections": [
+        "stages"
+      ],
+      "sourceIds": [
+        "processing"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "cf14ed86e1641ca39ada71cd6f937c11479e5fcf9b17f9fe48f8057ddcbd1f83"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 4 Expected utility and the utility theorem question",
+      "anchor": "answer-4-expected-utility-and-the-utility-theorem-question",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "3a2728f9c93cebfde759651a101f92b0caf9f919f5578539aa0eb5053f687f2d"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 5 Image and face recognition",
+      "anchor": "answer-5-image-and-face-recognition",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "33427ee7fa1266abe8f961064a8ea199f1c9dd1d8367952e53713e22553c6ff5"
+    },
+    {
+      "subject": "artificial-intelligence",
+      "page": "artificial-intelligence/extra-questions",
+      "answer": "Answer 6 Fuzzy logic",
+      "anchor": "answer-6-fuzzy-logic",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "9863beabb19fa8ea3ec59718047bbddf67aa1186bc367f54fa9954378cd33dd2"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 1 ML meaning scope benefits and issues",
+      "anchor": "answer-1-ml-meaning-scope-benefits-and-issues",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "ml"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "24e17949bb4213d7b03ffbe4e98e72bb119591be126ecbd04b94f15bba7e95c1"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 2 Learning types models regression and classification",
+      "anchor": "answer-2-learning-types-models-regression-and-classification",
+      "status": "partly-updated",
+      "changedSections": [
+        "supervised-learning",
+        "unsupervised-learning",
+        "regression-and-classification"
+      ],
+      "sourceIds": [
+        "ml",
+        "regression"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "b02b6c9297d2f86152ae32f6e5f40b0eb996e86dd3bd2fd629f4906d0207fc49"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 3 Hypothesis function hypothesis space and inductive bias",
+      "anchor": "answer-3-hypothesis-function-hypothesis-space-and-inductive-bias",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "3584371c38ff156aa4f823a28e844584dc5e33264269fb5dc7aa21e679f2cd4c"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 4 Data preparation normalization and data splits",
+      "anchor": "answer-4-data-preparation-normalization-and-data-splits",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-2"
+      ],
+      "sourceIds": [
+        "preparation"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "3d5ed1dddd217b89bd030bce412d5dce96f1e18d6e8d437134e2500a363f5d19"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 5 Data visualization",
+      "anchor": "answer-5-data-visualization",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "05afd764c82c8d4626f4058e3fcd0b7c3da0a22da5b98194b88b0728d878d86f"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-1",
+      "answer": "Answer 6 K means with both old paper problems",
+      "anchor": "answer-6-k-means-with-both-old-paper-problems",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "79d0e321c2e6616f7d9e65440e4a549fed69dd264b25d4de0114fe33e07da0ee"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 1 Layers weights bias and activation functions",
+      "anchor": "answer-1-layers-weights-bias-and-activation-functions",
+      "status": "partly-updated",
+      "changedSections": [
+        "layers"
+      ],
+      "sourceIds": [
+        "neural"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "70b8861453e719f24b52d2691cc68fefe5c5fcda64406918d443fe8580d9eaab"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 2 Loss gradient descent and backpropagation",
+      "anchor": "answer-2-loss-gradient-descent-and-backpropagation",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "aec64d39352eee1badf87bbb428c6fd483a75e6b5f047dafaefbb21506cf74cb"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 3 Autoencoders and their uses",
+      "anchor": "answer-3-autoencoders-and-their-uses",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "a548a7cc2b43dc537b0dc8f9c9e71705577d1fc64a2b6a1cff3df56a0760d890"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 4 Weight initialization",
+      "anchor": "answer-4-weight-initialization",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "5feb9f86b2740e842bc36ff1a6cbdea7a20b53dfa2c7e83064d85594676a0f62"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-2",
+      "answer": "Answer 5 Batch normalization dropout and regularization",
+      "anchor": "answer-5-batch-normalization-dropout-and-regularization",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "870251a191cf7e9c7c9da880bdf3419d6b1163a4906d3c77231f756ac210ea9c"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-3",
+      "answer": "Answer 1 CNN layers stride padding and pooling",
+      "anchor": "answer-1-cnn-layers-stride-padding-and-pooling",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "8f073bb90362d011a3a6f2be1b7407c2886b992c8483f837ad4573476e46cf93"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-3",
+      "answer": "Answer 2 Building a CNN with TensorFlow and Keras",
+      "anchor": "answer-2-building-a-cnn-with-tensorflow-and-keras",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "05216d54f9b025184c3f2d4b813fa90a4f0c2a7ca31ec9410542950b1b3c9877"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-3",
+      "answer": "Answer 3 Inception network and one by one convolution",
+      "anchor": "answer-3-inception-network-and-one-by-one-convolution",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "c5440b07d4decd39542f971a93f8deee452ffd9ae734a277d3bb09397ae87ff3"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-3",
+      "answer": "Answer 4 Transfer learning and one shot learning",
+      "anchor": "answer-4-transfer-learning-and-one-shot-learning",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "85e431c103e50d7d66bcecee4cb0571c613efd75978299a97b182c2f8f3b71d3"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-3",
+      "answer": "Answer 5 Dimension reduction",
+      "anchor": "answer-5-dimension-reduction",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "df09fbb9a1fd463ddd83b24af596b3f87ce7e12ee7722f7053a495279a23d465"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-4",
+      "answer": "Answer 1 Recurrent neural networks LSTM and GRU",
+      "anchor": "answer-1-recurrent-neural-networks-lstm-and-gru",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "df70952afd833b3f268d89ecbbae6bda5f4b39f5eb300794e9d5711560480ff4"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-4",
+      "answer": "Answer 2 Translation beam search attention and BLEU",
+      "anchor": "answer-2-translation-beam-search-attention-and-bleu",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "726d68a24e4d484d670b06e2323d14520026f016b3f6c8b93db444bae12d3aa4"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-4",
+      "answer": "Answer 3 Reinforcement learning framework and MDP",
+      "anchor": "answer-3-reinforcement-learning-framework-and-mdp",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "b94e3081af68b774f7e259769016234f11bf44296b182d2f5a63e42c00d5adbd"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-4",
+      "answer": "Answer 4 Bellman equations value iteration and policy iteration",
+      "anchor": "answer-4-bellman-equations-value-iteration-and-policy-iteration",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "a7ffd061933222e4604fe970d0ad8bde72c21c60dc357691dfb33476bd611e93"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-4",
+      "answer": "Answer 5 Q learning SARSA and actor critic",
+      "anchor": "answer-5-q-learning-sarsa-and-actor-critic",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "15e4aeecb87b706f847605c83dc4951ad05ff773bc87be47e2c2925449aa2781"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-5",
+      "answer": "Answer 1 Support vector machine and margin",
+      "anchor": "answer-1-support-vector-machine-and-margin",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "b0474de9e8918727e7e0b25f1084918cc65cc233cf53214b128faf2be3acab78"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-5",
+      "answer": "Answer 2 Bayesian learning importance and difficulties",
+      "anchor": "answer-2-bayesian-learning-importance-and-difficulties",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "5322fb3af0634abacc1247c779cddce362a8acfe2775be2dca8658a67bfadad5"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-5",
+      "answer": "Answer 3 ML uses in vision speech and language",
+      "anchor": "answer-3-ml-uses-in-vision-speech-and-language",
+      "status": "partly-updated",
+      "changedSections": [
+        "natural-language-processing"
+      ],
+      "sourceIds": [
+        "nlp"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "b2760a511e3b95e272c2b46844e5b477d70dff8418369793411fe5345ba341dc"
+    },
+    {
+      "subject": "machine-learning",
+      "page": "machine-learning/unit-5",
+      "answer": "Answer 4 ImageNet competition case study",
+      "anchor": "answer-4-imagenet-competition-case-study",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "587763cdd77751a5ec02706f72a367fbdeb47a18c50258d2b7bb2ffd9d5cd237"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-1",
+      "answer": "Answer 1 Data mining knowledge discovery and its need",
+      "anchor": "answer-1-data-mining-knowledge-discovery-and-its-need",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "mining"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "deefa6d5bb3baf75ab13c9090d4ecc5db2d58ef217b84e94d1ece0e279c3e87f"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-1",
+      "answer": "Answer 2 Data mining tasks or functionalities",
+      "anchor": "answer-2-data-mining-tasks-or-functionalities",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "a37346ce3497469b711ef2fe72657566aa70c9754815a63b07202103e319a5f6"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-1",
+      "answer": "Answer 3 Classification of mining systems and major issues",
+      "anchor": "answer-3-classification-of-mining-systems-and-major-issues",
+      "status": "partly-updated",
+      "changedSections": [
+        "issues-in-mining-methods"
+      ],
+      "sourceIds": [
+        "issues"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "550ef090a92d9e91eeea2652c38ff3addc4ddd1cae30da5622451c4bf107a54e"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-1",
+      "answer": "Answer 4 Types of data used for mining",
+      "anchor": "answer-4-types-of-data-used-for-mining",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "674470a92de950ba6347de3bc04751661f4c02ddab13aa16a699639a9aa9e813"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-1",
+      "answer": "Answer 5 Outlier analysis",
+      "anchor": "answer-5-outlier-analysis",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "fac755617fee6f540bd660d63fde237f2803edfd05f3644b8a0494bffe9beaea"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-2",
+      "answer": "Answer 1 Data warehouse operational databases and data marts",
+      "anchor": "answer-1-data-warehouse-operational-databases-and-data-marts",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning",
+        "four-common-features",
+        "oltp-and-olap"
+      ],
+      "sourceIds": [
+        "olap",
+        "warehouse"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "51dbb29b5bdf853d50a124be6101981b54aea8a1b536fc2181fb6efe794b5bdd"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-2",
+      "answer": "Answer 2 Three tier warehouse architecture and implementation",
+      "anchor": "answer-2-three-tier-warehouse-architecture-and-implementation",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "3a34ee13d683b57c5bb67cb0ac2d8b6bd003dabab9c4533c25a353f0edfc44bc"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-2",
+      "answer": "Answer 3 Multidimensional models data cubes and OLAP operations",
+      "anchor": "answer-3-multidimensional-models-data-cubes-and-olap-operations",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "f78ecbc7d0316de3d5ffb89a0cdd17170984947eb8a9e56b21effb4dc7f786ce"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-2",
+      "answer": "Answer 4 Star snowflake and fact constellation schemas",
+      "anchor": "answer-4-star-snowflake-and-fact-constellation-schemas",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "c1a3cf43457422bbb7af190d2fc77ae15cedbf201f8670543f41b544ca66cbeb"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-2",
+      "answer": "Answer 5 Cube computation and OLAP server types",
+      "anchor": "answer-5-cube-computation-and-olap-server-types",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "cdab03effe3d852d312a507fe348e45058d4a17a028a196179e7f31d469b212e"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-3",
+      "answer": "Answer 1 Data cleaning and missing values",
+      "anchor": "answer-1-data-cleaning-and-missing-values",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "preparation"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "ab762948b6b7fbb30d3268737fbae869d98d7b0802f4dec15b0a957485a7c03e"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-3",
+      "answer": "Answer 2 Integration transformation and normalization",
+      "anchor": "answer-2-integration-transformation-and-normalization",
+      "status": "partly-updated",
+      "changedSections": [
+        "transformation"
+      ],
+      "sourceIds": [
+        "preparation"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "4095cf5ea86ace4cf275a3730343590477392cf5e19edac1c9558a761462fcfe"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-3",
+      "answer": "Answer 3 Reduction discretization and concept hierarchies",
+      "anchor": "answer-3-reduction-discretization-and-concept-hierarchies",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "b34266f12dfde8fae1ff29dfbdc7aa6024d0439d4773ae4251af3317e12a3c39"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-3",
+      "answer": "Answer 4 Mining primitives languages and system architecture",
+      "anchor": "answer-4-mining-primitives-languages-and-system-architecture",
+      "status": "partly-updated",
+      "changedSections": [
+        "typical-architecture"
+      ],
+      "sourceIds": [
+        "architecture"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "07c59390ce7cccfee4e26e4eed50d62338cd2c26cdad6a39315f5221cfe9d036"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-3",
+      "answer": "Answer 5 Concept description characterization and comparison",
+      "anchor": "answer-5-concept-description-characterization-and-comparison",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "b7896a89d31b2287773a8486696435287884450f14044cd4cbfe4f1bfbd33a72"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-4",
+      "answer": "Answer 1 Association rules market baskets support and confidence",
+      "anchor": "answer-1-association-rules-market-baskets-support-and-confidence",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d0b38ab8c806b7122e40b2d57fcab315568a8868a763e99c8fcc113483418639"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-4",
+      "answer": "Answer 2 Apriori algorithm and rule generation",
+      "anchor": "answer-2-apriori-algorithm-and-rule-generation",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "c08cf28033bfffe1da52ebe5f4933e06494638cc0d09e0dd4c2573ad6f6b2ca4"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-4",
+      "answer": "Answer 3 All worked Apriori problems from the papers",
+      "anchor": "answer-3-all-worked-apriori-problems-from-the-papers",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "1b32a578c5591d95291a63d01694038ec6566703098be6cabcefb6674fa26f4e"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-4",
+      "answer": "Answer 4 Improving Apriori and other frequent pattern methods",
+      "anchor": "answer-4-improving-apriori-and-other-frequent-pattern-methods",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "6b244da71b6ceb8981ab36a85ea2b23f964286f70bf3da78dbb0f21524040399"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-4",
+      "answer": "Answer 5 Multilevel multidimensional and constrained rules",
+      "anchor": "answer-5-multilevel-multidimensional-and-constrained-rules",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "31de4b603974903ef2994098ebac3f6796beeccd2925e131e5b2309b7d70354a"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 1 Classification prediction and evaluation",
+      "anchor": "answer-1-classification-prediction-and-evaluation",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "5496d7821bf73efc315d9dd34319e7cdc051fd31ddb339ee1b0fa2347200ccd8"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 2 Decision trees and Gini index",
+      "anchor": "answer-2-decision-trees-and-gini-index",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "54141db475471f8a68b5a78d55b5d36d3a5408a3820058edb7576ffdd0b2ab94"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 3 Naive Bayes classification",
+      "anchor": "answer-3-naive-bayes-classification",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "1f8b972ed41eb18fc05d9e2fc4d75586a5a727b2efbbfa8a3720aa13da94292d"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 4 K nearest neighbour classification",
+      "anchor": "answer-4-k-nearest-neighbour-classification",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "63375dba0f4815bf36136dd234e56d664e6b61f75ec9fb3dc501ded02b8c2dcd"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 5 Cluster analysis major methods and K means",
+      "anchor": "answer-5-cluster-analysis-major-methods-and-k-means",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "287cb4a7ed3fd0655620c726b4148dbe7b7deedb8f82894b127478e79f72c92d"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 6 Hierarchical clustering",
+      "anchor": "answer-6-hierarchical-clustering",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "cdaccad1a532f2aadf3ad21abf42fda768d1fdcdb8240f35fe2086e9738c4b0f"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/unit-5",
+      "answer": "Answer 7 Applications tools and data mining trends",
+      "anchor": "answer-7-applications-tools-and-data-mining-trends",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "523db5c4fae60c658cd3565bbc92aa194a9f4b2b163f28f8ce53e96c8cc5ddf3"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/extra-questions",
+      "answer": "Answer 1 Data processing need and forms",
+      "anchor": "answer-1-data-processing-need-and-forms",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning"
+      ],
+      "sourceIds": [
+        "processing"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "3c541882a071e186a7427146867e8b2ed97e448ac4295f6ca76fd31801459620"
+    },
+    {
+      "subject": "data-mining",
+      "page": "data-mining/extra-questions",
+      "answer": "Answer 2 Information retrieval systems",
+      "anchor": "answer-2-information-retrieval-systems",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "e6443fc127532aedd8ffb313dfdf49d6156fa6ba7f2029f906068b39e0242561"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.1 Complex data meaning and links",
+      "anchor": "answer-1-1-complex-data-meaning-and-links",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "ebf478b2d7d48a57a962087259a7ae8bb23b66ac3b55c860686cbaa9042c232f"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.2 Objects, object identity, equality, and references",
+      "anchor": "answer-1-2-objects-object-identity-equality-and-references",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "dfd90a49410a3ab2d2e06f3f211dd3c816b286a19d0d7b09e3d54cde14946826"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.3 Object-oriented and object-relational databases",
+      "anchor": "answer-1-3-object-oriented-and-object-relational-databases",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "66274cc9160aca95faecd89ceac9ca0251375f0bf3dbc4a52fb3d0a54b480a93"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.4 Persistent programming languages and cache coherence",
+      "anchor": "answer-1-4-persistent-programming-languages-and-cache-coherence",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "0aea6ddb7b60e2e4909ae9d2158488c4c873a419dc634321317dbe12ac7a6a60"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.5 GemStone case study",
+      "anchor": "answer-1-5-gemstone-case-study",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "cfe65fa8d559af4660228a68900b945716d5a3368620db4d4ae0962f720fa7b2"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-1",
+      "answer": "Answer 1.6 Oracle object-relational case study",
+      "anchor": "answer-1-6-oracle-object-relational-case-study",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "9083322ca390a639772c62f6168d4757602baf98f3ec1307bec8fe365cded456"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.1 Datalog, recursion, and evaluation",
+      "anchor": "answer-2-1-datalog-recursion-and-evaluation",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "524ac15cd5b0bcf1c14fe4a9b1637cf935cf697ccbe85c031ab0644c5f18823a"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.2 Parallel and distributed databases with architectures",
+      "anchor": "answer-2-2-parallel-and-distributed-databases-with-architectures",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning-1",
+        "three-parallel-architectures"
+      ],
+      "sourceIds": [
+        "distributed",
+        "parallel"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "c7bf936bcc7bc745059d54a928920e8ad29aa5c1442f07ad690adc24e709ccc7"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.3 Fragmentation, replication, partitioning, and transparency",
+      "anchor": "answer-2-3-fragmentation-replication-partitioning-and-transparency",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "985923c544ee5a2b1dd4c6b487c96a2385fa752b0f6e5917341520fe6521bba7"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.4 Intra-operator parallelism and pipelining",
+      "anchor": "answer-2-4-intra-operator-parallelism-and-pipelining",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "8726d2e8dfd24bf00b11ccbb17fee10c49bb258aed452f9e15695f6ced97e7f1"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.5 Distributed transactions, concurrency, and commit",
+      "anchor": "answer-2-5-distributed-transactions-concurrency-and-commit",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d0e0dcfc9c11571519371a1b90e1bdf9b3258fe57ae32a8327cf350e546bb7da"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-2",
+      "answer": "Answer 2.6 Distributed deadlock",
+      "anchor": "answer-2-6-distributed-deadlock",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "15da2417400afff77670eb5f48b1c27577b955c3b436d2612d26d420fb09b058"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-3",
+      "answer": "Answer 3.1 Savepoints, nested transactions, and multilevel transactions",
+      "anchor": "answer-3-1-savepoints-nested-transactions-and-multilevel-transactions",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "d53b1b2ec3874ed22d2e8cc0e4be93dda3ad42ec9b1444d1b75e5a28fae877b2"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-3",
+      "answer": "Answer 3.2 Long duration transactions, sagas, and weak consistency",
+      "anchor": "answer-3-2-long-duration-transactions-sagas-and-weak-consistency",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "2f54048ea68cf996088323d8e4680dba9d80928831964ec1e0a4cbcdd666bfeb"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-3",
+      "answer": "Answer 3.3 Transaction workflows and transaction processing monitors",
+      "anchor": "answer-3-3-transaction-workflows-and-transaction-processing-monitors",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "65348473381ad75ffd49b29c5d818eb699ffbcb24ba7a2b8e77274c29f5ff65e"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.1 SQL triggers, ECA rules, and a sensor example",
+      "anchor": "answer-4-1-sql-triggers-eca-rules-and-a-sensor-example",
+      "status": "partly-updated",
+      "changedSections": [
+        "meaning",
+        "trigger-kinds"
+      ],
+      "sourceIds": [
+        "trigger"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "a009f92f2795f51c9fdec6aec33f561924118335fc58f9ffdebee1d6d16f1a90"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.2 Recursive query processing in real-time databases",
+      "anchor": "answer-4-2-recursive-query-processing-in-real-time-databases",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "e7f8678a73d057c60aa623a4ad5d2512d3f6f91daaae0c12718696cad1ce87e5"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.3 Compensation, database recovery, and multilevel recovery",
+      "anchor": "answer-4-3-compensation-database-recovery-and-multilevel-recovery",
+      "status": "partly-updated",
+      "changedSections": [
+        "recovery-meaning"
+      ],
+      "sourceIds": [
+        "recovery"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "d0ab1852294da5f1df54637b7a2aed29f39555b3a533d5184173857011e6929a"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-4",
+      "answer": "Answer 4.4 Query processing and concurrency control in real-time databases",
+      "anchor": "answer-4-4-query-processing-and-concurrency-control-in-real-time-databases",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "1fed53c87443ef0e15c87cc9eb8cd2a1993e89e40b41068e7f7d489830f7b5e3"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.1 Modeling and storing images and multimedia",
+      "anchor": "answer-5-1-modeling-and-storing-images-and-multimedia",
+      "status": "partly-updated",
+      "changedSections": [
+        "formats-and-delivery"
+      ],
+      "sourceIds": [
+        "media"
+      ],
+      "reason": "Matching explanations rewritten; remaining exam material retained.",
+      "originalSha256": "68f54545d27ff9f0698b51bcc9691e12dbbe4873141bfd46a6b6ad1e2b628935"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.2 R-tree with a worked spatial search",
+      "anchor": "answer-5-2-r-tree-with-a-worked-spatial-search",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "aa2d06bb30ae3f33e81c342cd68c000ec5feba24fffebdc09ce74396e7ba299a"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.3 k-d tree with insertion and range search",
+      "anchor": "answer-5-3-k-d-tree-with-insertion-and-range-search",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "af6b9aa19c68a6444be4e2531b6be943a833036ce06b90ab12f8cf10d6046f89"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.4 Spatial and topological relationships",
+      "anchor": "answer-5-4-spatial-and-topological-relationships",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "6c4b60fcb94cf73984504d712a5d1a717cde30dfaddb38ede3e51d118e4ea183"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.5 Geographic Information Systems (GIS)",
+      "anchor": "answer-5-5-geographic-information-systems-gis",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "da31086145c1f4cc8d4f4e73e93930299467d6c8f64a47579db477abe5135c3a"
+    },
+    {
+      "subject": "advanced-dbms",
+      "page": "advanced-dbms/unit-5",
+      "answer": "Answer 5.6 XML databases and database access through the web",
+      "anchor": "answer-5-6-xml-databases-and-database-access-through-the-web",
+      "status": "kept",
+      "changedSections": [],
+      "sourceIds": [],
+      "reason": "No close readable source selected in this review; existing answer retained.",
+      "originalSha256": "e311b0542fd3b00d3458c0b21914465894b15d5e59709922c7c3c7d3eec69230"
+    }
+  ]
+}

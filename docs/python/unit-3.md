@@ -15,11 +15,13 @@ The counts are in [01 Important Topics and Repeated Questions](./important-topic
 
 ### Meaning {#meaning}
 
-A list keeps items in an order. We write it with square brackets, such as `[10, 20, 30]`.
+A **list** keeps items in order. Write it with square brackets, such as `marks = [61, 74, 83]`.
 
-A list can have repeated values. It can also have different types of values. For example, `[101, "Asha", 75]` has numbers and text.
+The first item is at position zero. A list may hold numbers, text, or other objects. We can add items, remove them, or replace an item. Changing the same list is called **mutability**.
 
-Lists are **mutable**. This means we can change the same list. `marks[0] = 70` changes its first item.
+Use a list when the collection may change, such as when adding another student's marks.
+
+Source: [eStudyHindi: Python basic syntax](https://estudyhindi.com/2025/01/17/python-syntax-hindi/).
 
 ### Main list operations {#main-list-operations}
 
@@ -122,9 +124,15 @@ A function can change a passed list using `append` or item assignment. The main 
 
 ### Meaning {#meaning-1}
 
-A tuple keeps items in an order. We cannot replace, add, or remove its items in the same tuple. This is why it is called **immutable**.
+A **tuple** keeps items in order, but its own item slots cannot be changed. The word for this is **immutable**.
 
-We often write a tuple with parentheses, such as `(10, 20)`. It can have repeated values. It allows indexing and slicing, just like a list.
+It can still be read and searched. `values.count(x)` counts occurrences of x. `values.index(x)` gives its first position and raises `ValueError` if x is missing.
+
+`len(values)` counts all items. Unlike `count()` and `index()`, `len()` is a built-in function, not a tuple method.
+
+Parentheses are common in tuple notation. For a one-item tuple, the comma is needed: `(5,)`. Read the example before comparing tuples with lists.
+
+Source: [eStudyHindi: Python tuple methods](https://estudyhindi.com/2025/01/19/tuple-methods-python-hindi/).
 
 ```python
 point = (3, 4)
@@ -213,11 +221,15 @@ Output:
 
 ### Meaning {#meaning-2}
 
-A dictionary keeps **keys** and **values** together. A key is a name or label used to find a value.
+A **dictionary** stores pairs: a **key** and its **value**. The key finds the value. In `{"course": "MCA"}`, `"course"` is the key.
 
-For example, in `{"name": "Asha"}`, `"name"` is the key and `"Asha"` is the value. A student dictionary can keep a roll number, name, and marks.
+Each key has one current value. Assigning to that key again replaces its value. We can add or remove pairs, so a dictionary is mutable.
 
-Keys must be unique. This means a dictionary cannot keep two separate entries with the same key. Keys must also be hashable, as explained in Answer 2. Strings and numbers are common keys.
+Keys must be **hashable**: Python must be able to use them reliably for lookup. Strings and numbers are common choices.
+
+Modern Python dictionaries keep insertion order. Look up a value by its key, rather than by an item position as in a list.
+
+Source: [eStudyHindi: Python dictionaries](https://estudyhindi.com/2026/04/24/dictionary-python-hindi/).
 
 ```python
 student = {"roll": 101, "name": "Asha", "marks": 75}

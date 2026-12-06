@@ -5,7 +5,7 @@ A Docusaurus website made from the five subjects in the MCA-3rd-sem Obsidian fol
 The project includes:
 
 - Python, Artificial Intelligence, Machine Learning, Data Mining, and Advanced DBMS.
-- 25 unit files and 70 reading pages, including the study guide and downloads.
+- 25 unit files and 72 reading pages, including the study guide, videos, content sources, and downloads.
 - A subject menu, page contents, dark mode, and a layout for phones.
 - Search across the notes, with a subject filter.
 - Question papers, syllabus PDFs, practice files, and complete notes ZIPs.
@@ -70,6 +70,14 @@ Keep the opening `---` settings and the `{#heading-id}` parts on headings. They 
 
 The `docs` copies are the website content. Changes in the original Obsidian subject folders are not copied automatically.
 
+## Content source updates
+
+[Content sources](docs/content-sources.md) lists the answers partly rewritten using eStudyHindi and the answers kept. The rewritten parts use original, simple English and link to the matching articles. Programs, worked questions, and question counts stay with the answers.
+
+The detailed review is in `content/source-review.json`. Some source pages could only be read through article text in search results; the review records that limit. It does not claim that a kept topic is missing from the whole source website.
+
+The five subject ZIPs and combined ZIP include the reviewed notes and source lists. Later changes to website pages do not automatically update these ZIPs.
+
 ## Import updated Obsidian notes
 
 If you want to replace the website copies with your latest vault notes, run:
@@ -80,7 +88,7 @@ npm run check
 npm test
 ```
 
-The import reads only the five named subject folders. It never edits the source notes. It regenerates the converted pages, copied downloads, notes ZIPs, menu manifest, and search data. It overwrites the generated copies for matching notes. Save any edits you made only in `docs` before reimporting.
+The import reads only the five named subject folders. It never edits the source notes. It regenerates the converted pages, copied downloads, notes ZIPs, menu manifest, and search data. It overwrites the generated copies for matching notes, including the reviewed content. Save and restore your website edits before using it. Rebuild the ZIPs separately if they should include those restored edits.
 
 For a new source note with a new name, the importer adds a menu entry. If you delete or rename a source note, remove any stale website copy from `docs` after reimporting, then run the content checks.
 
@@ -99,7 +107,7 @@ For a new source note with a new name, the importer adds a menu entry. If you de
 
 ## Verification at delivery
 
-The content checks, search tests, URL tests, configuration loading, source-file copies, and download ZIPs were checked locally. The complete Docusaurus build could not run in the delivery session: npm failed with `ENOTFOUND registry.npmjs.org`. The GitHub workflow installs the packages and runs the full build and built-page checks before publishing.
+The content checks, search and URL tests, download ZIPs, and complete Docusaurus build passed locally. The production build was checked using the GitHub Pages repository path. The GitHub workflow repeats the build and built-page checks before publishing.
 
 The website has not been pushed to GitHub or hosted by the delivery agent.
 

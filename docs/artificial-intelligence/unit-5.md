@@ -175,11 +175,13 @@ Reference for graph and table rules: [Berkeley AI notes on Bayes nets](https://i
 
 ### Meaning {#meaning-2}
 
-An expert system is a program that uses specialist knowledge to give advice or solve problems in a limited field.
+An **expert system** gives advice in a narrow field using stored knowledge and reasoning rules.
 
-A human expert knows much about one subject. The system stores some of that knowledge as facts and rules. It then reasons with the current case.
+Its **knowledge base** holds facts and rules gathered from skilled people. Its **inference engine** applies those rules to the current facts to reach a conclusion.
 
-It does not mean a computer has all the judgement and experience of a human expert.
+A computer fault adviser may use a user's answers to suggest checks. Its advice is limited by its rules and the facts supplied. It does not have all the knowledge or judgement of a person.
+
+Source: [eStudyHindi: Expert systems](https://estudyhindi.com/2022/07/30/expert-system-hindi/).
 
 ### Main diagram {#main-diagram}
 
@@ -193,17 +195,16 @@ User ↔ User interface ↔ Inference engine ↔ Working memory
 
 ### Parts {#parts}
 
-**Knowledge base:** keeps general facts, rules, and field knowledge.
+- **Knowledge base:** general facts and rules about the field.
+- **Inference engine:** uses facts and rules to reach conclusions.
+- **User interface:** lets users enter details and read advice.
+- **Working memory:** facts for the current case.
+- **Explanation part:** shows the rule path behind an answer.
+- **Knowledge collection tools:** help people add and correct knowledge.
 
-**Working memory:** keeps facts about the current case. It is different from the general knowledge base.
+These parts work together. A large rule base alone cannot guarantee a correct answer; the rules and current facts must be suitable.
 
-**Inference engine:** matches facts to rules and derives conclusions. It can use forward or backward chaining.
-
-**User interface:** lets a user enter information and read the result.
-
-**Explanation part:** shows why a question was asked or how a conclusion was reached.
-
-**Knowledge collection tools:** help people add and update expert knowledge. This work is called knowledge acquisition.
+Source: [eStudyHindi: Expert systems](https://estudyhindi.com/2022/07/30/expert-system-hindi/).
 
 ### Working example {#working-example}
 
@@ -299,9 +300,11 @@ An expert-system **shell** supplies reasoning tools without a complete subject k
 
 ### Meaning {#meaning-3}
 
-Learning means improving knowledge or performance using experience. Experience may be examples, past solutions, or feedback.
+**Learning** uses experience to improve a model, rule, or choice. Experience may be examples or feedback.
 
-Knowledge is what is stored. Reasoning uses that knowledge. Learning changes or improves it. These three are related but different.
+Stored knowledge tells us what is known. Reasoning uses it. Learning changes what the system can use later. People still choose the task and check results.
+
+Source: [eStudyHindi: Machine learning and its types](https://estudyhindi.com/2026/04/23/machine-learning-kya-hai-hindi/).
 
 ### Rote learning {#rote-learning}
 

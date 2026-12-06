@@ -174,11 +174,11 @@ Noise, accents, speed, overlapping speakers, and unfamiliar words can make recog
 
 ### Natural language processing {#natural-language-processing}
 
-NLP works with human language. Uses include translation, classifying text, finding named entities, and answering questions.
+**NLP** works with human language. ML can classify messages, translate sentences, or answer questions.
 
-Text must be turned into model inputs such as tokens and learned vectors. Context matters because a word can have several meanings.
+Context matters: the same word may mean different things in different sentences.
 
-BLEU is one translation measure, explained in Unit 4. It is not a universal measure for every NLP task.
+Source: [eStudyHindi: Natural language processing](https://estudyhindi.com/2022/07/22/nlp-hindi/).
 
 ### Other uses {#other-uses}
 

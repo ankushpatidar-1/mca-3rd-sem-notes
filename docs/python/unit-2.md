@@ -15,9 +15,11 @@ Read basic functions in [Unit 1 Introduction to Python](./unit-1.md). Read list 
 
 ### Meaning {#meaning}
 
-A **condition** is a test. Its result can be true or false. For example, `marks >= 40` checks whether the marks are at least 40.
+A **condition** is a test, such as `marks >= 40`. Its result decides which instructions run.
 
-A conditional statement chooses what to do using a condition. Python runs the lines under the true condition. Spaces at the start show which lines belong to it.
+Use `if` for the first test, `elif` for another test, and `else` when no earlier test succeeds. Python follows the first true branch and skips the other branches in that chain. Indentation shows which instructions belong to each branch.
+
+Source: [eStudyHindi: Python control statements](https://estudyhindi.com/2026/05/07/python-control-statements-hindi/).
 
 ### Forms {#forms}
 
@@ -116,11 +118,15 @@ For 3, 4, and 5, all three sum checks are true. For 1, 2, and 3, the answer is n
 
 ### Meaning {#meaning-1}
 
-A loop repeats instructions. The exam word **iteration** means repetition. Each run of the loop body is one repetition.
+A **loop** repeats instructions. One run of its body is an **iteration**.
 
-We use loops to add many marks, show numbers, or read all items in a list. We do not need to write the same instruction many times.
+A `while` loop repeats while its condition is true. A `for` loop takes items from something we can go through, such as a list or string.
 
-The **state** means the current values in the program. In a counting loop, the number and total are parts of its state.
+`break` leaves the nearest loop. `continue` moves to its next repetition. `pass` does nothing; it fills a place where Python needs a statement.
+
+The **state** is the current set of values, such as a counter and running total.
+
+Source: [eStudyHindi: Python control statements](https://estudyhindi.com/2026/05/07/python-control-statements-hindi/).
 
 ### While loop {#while-loop}
 
@@ -212,13 +218,15 @@ A loop can have an `else` part too. It runs when the loop finishes without `brea
 
 ### Meanings {#meanings}
 
-**Scope** tells us where we can use a name in the program.
+**Scope** means the part of a program where a name can be used.
 
-A **local variable** is a name inside a function. We normally use it only inside that function.
+A **local variable** is normally created inside a function and used there. Parameters are local names too.
 
-A **global variable** is a name made outside functions in the Python file. A function can read it.
+A **global variable** belongs to the module, outside its functions. A function can read it. To assign to that global name inside the function, use `global`.
 
-A parameter is also a local name. It gets a value when we call the function.
+An ordinary `if` or `for` block does not create a separate local scope in Python. A function does. Follow the example to see how the names are used.
+
+Source: [eStudyHindi: Python variables](https://estudyhindi.com/2026/04/26/python-variable-hindi/).
 
 ```python
 rate = 10
@@ -315,9 +323,13 @@ So scope and lifetime are different. Scope asks, â€œWhere can I use this name?â€
 
 ### Meaning {#meaning-2}
 
-A **string** is text. We write it inside quotes, such as `"Python"` or `'Python'`. A character is one part of the text, such as `P`.
+A **string** stores text. Put it inside single or double quotes. Triple quotes can hold text across several lines. Digits inside quotes are text too: `"42"` is a string.
 
-An **index** is an item's position number. Python starts counting positions at zero. For `text = "Python"`, `text[0]` is `"P"` and `text[1]` is `"y"`. `text[-1]` means the last character, `"n"`.
+Each character has a position called an **index**. Counting starts at zero. With `text = "Python"`, `text[0]` gives `"P"` and `text[-1]` gives `"n"`.
+
+`len(text)` counts its characters. `+` joins strings, while `*` repeats them. A **slice** takes a part of a string; the next section shows its rules.
+
+Source: [eStudyHindi: Python strings](https://estudyhindi.com/2026/04/23/string-python-hindi/).
 
 ### Slicing means taking a part {#slicing-means-taking-a-part}
 
@@ -407,9 +419,15 @@ This program does not remove punctuation. For an exact check, without changing l
 
 ### Meaning {#meaning-3}
 
-Searching means finding a value in a group of values. The value we want is called the **key**.
+**Searching** means looking for a wanted value, often called the key.
 
-Linear search checks one item after another. It stops when it finds the key or reaches the end. The items do not need to be in sorted order.
+Linear search checks items one by one. It stops at a match or at the end. The list need not be sorted.
+
+Python also gives us search tools. `key in items` answers true or false. `items.index(key)` gives the first matching position, but raises `ValueError` if the key is missing.
+
+When the question asks for the algorithm, write the steps and loop below. A call to `in` alone does not explain those steps.
+
+Source: [eStudyHindi: Searching in a Python list](https://estudyhindi.com/2025/01/19/list-searching-python-hindi/).
 
 ### Steps {#steps}
 
@@ -738,14 +756,18 @@ The numbers become smaller quickly. We do not have to try every possible divisor
 
 ### Recursion means calling the same function again {#recursion-means-calling-the-same-function-again}
 
-A function can call itself. This is called **recursion**. Each call should solve a smaller part of the problem.
+**Recursion** means a function calls itself to solve a smaller version of its task.
 
-It needs two parts:
+It needs two clear parts:
 
-1. **Base case:** the stopping rule.
-2. **Recursive case:** the step that calls the same function again with a smaller problem.
+1. **Base case:** a simple input for which the answer is returned directly. This stops the calls.
+2. **Recursive case:** a call using a smaller or simpler input. It must move towards the base case.
 
-Without a stopping rule, too many calls may cause `RecursionError`.
+Each waiting call resumes when the smaller call returns. For factorial, we multiply by the returned answer.
+
+A missing stopping rule, or too many nested calls, can cause `RecursionError`. Direct recursion calls the same function. Indirect recursion goes through another function before returning to it.
+
+Source: [eStudyHindi: Python recursion](https://estudyhindi.com/2025/01/18/recursion-python-hindi/).
 
 ### Factorial example {#factorial-example}
 

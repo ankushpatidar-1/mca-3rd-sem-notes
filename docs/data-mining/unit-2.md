@@ -13,36 +13,40 @@ This unit explains how data is kept for analysis. Learn the warehouse diagram, d
 
 ### Meaning {#meaning}
 
-A data warehouse stores organised data for analysis and decision support. It commonly brings together data from several sources and keeps useful history.
+A **data warehouse** brings together data from different sources for analysis. It keeps useful history so people can compare periods and make decisions.
 
-An operational database supports daily work, such as recording a sale or changing an account detail. A warehouse helps answer questions such as yearly sales by region.
+A college may combine admission, fee, and exam data to study yearly results.
+
+An **operational database** supports daily work, such as adding a payment. A warehouse supports wider questions, such as how collections changed over several years.
+
+Source: [eStudyHindi: Data warehousing](https://estudyhindi.com/2015/10/04/data-warehousing-in-hindi/).
 
 ### Four common features {#four-common-features}
 
-**Subject oriented:** organised around topics such as sales or customers.
+1. **Subject oriented:** organised around a topic, such as sales or students.
+2. **Integrated:** source codes, names, and units are put into a common form.
+3. **Time variant:** records include time so periods can be compared.
+4. **Nonvolatile:** normal use mainly reads loaded data for analysis, rather than making frequent small transaction changes.
 
-**Integrated:** source names, codes, and units are made consistent.
+Nonvolatile does not mean data can never be refreshed or corrected. It describes the usual use.
 
-**Time variant:** keeps data related to time, so past periods can be compared.
-
-**Nonvolatile:** data is mainly loaded and analysed rather than constantly changed by ordinary user transactions. This does not mean the warehouse is never refreshed or corrected.
+Source: [eStudyHindi: Data warehousing](https://estudyhindi.com/2015/10/04/data-warehousing-in-hindi/).
 
 ### OLTP and OLAP {#oltp-and-olap}
 
-OLTP means Online Transaction Processing. It supports daily transactions.
+**OLTP** means Online Transaction Processing. It handles daily operations. **OLAP** means Online Analytical Processing. It helps study data and summaries.
 
-OLAP means Online Analytical Processing. It supports analysis across views and summary levels.
-
-| Point | Operational database or OLTP work | Warehouse or typical OLAP work |
+| Point | OLTP | OLAP |
 | --- | --- | --- |
-| Main aim | Run daily operations | Study data and trends |
-| Data | Often current detailed records | Often history from several sources |
-| Queries | Many short reads and updates | Complex scans and summaries |
-| Users | Operational staff and applications | Analysts and decision makers |
-| Design | Often normalised to control repeated data | Often dimensional or analysis-oriented |
-| Example | Add one bill | Compare five years of sales |
+| Work | Daily transactions | Analyse patterns and history |
+| Example | Save one ticket booking | Compare yearly bookings by route |
+| Queries | Short reads and updates | Larger scans and summaries |
+| Data focus | Detailed working records | Historical and grouped views |
+| Common design | Normalised tables | Models suited to analysis |
 
-These describe common designs. They are not a rule that every modern system must use exactly one physical layout.
+These are common choices, not fixed rules. Operational databases may keep history too.
+
+Source: [eStudyHindi: OLTP and OLAP](https://estudyhindi.com/2016/01/27/oltp-olap-in-hindi/).
 
 ### Benefits {#benefits}
 

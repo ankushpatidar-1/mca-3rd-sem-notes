@@ -13,9 +13,13 @@ Good mining starts with suitable data. This unit explains cleaning, combining, c
 
 ### Meaning {#meaning}
 
-Data cleaning finds and handles quality problems. These include missing values, wrong entries, repeated records, inconsistent codes, and noise.
+**Data cleaning** handles problems in collected data: missing values, typing errors, repeated rows, or codes used in different ways.
 
-A clean data set is not simply one with every unusual value removed. A rare value may be correct and important.
+Marks above the allowed maximum need checking. A missing mark needs a clear rule; it should not silently become zero.
+
+**Noise** means unwanted error or variation. An unusual value is not always noise. Check it before removing it.
+
+Source: [eStudyHindi: Data preprocessing](https://estudyhindi.com/2019/07/30/data-preprocessing-in-hindi/).
 
 ### Main activities {#main-activities}
 
@@ -84,17 +88,13 @@ Resolve units, time formats, codes, and repeated facts. Check whether joining ta
 
 ### Transformation {#transformation}
 
-Transformation changes data into a suitable form. Examples include scaling numbers, aggregating daily records into monthly totals, encoding categories, and creating useful derived features.
+**Transformation** changes data into a form a mining method can use.
 
-Cleaning mainly addresses quality errors. Transformation mainly changes representation. They can overlap in a real process.
+Examples include scaling numbers, adding daily sales into monthly totals, and creating age bands.
 
-| Task | Example |
-| --- | --- |
-| Cleaning | Fix an impossible age |
-| Integration | Join records from two systems |
-| Transformation | Convert rupees to another stated common unit |
-| Aggregation | Add daily sales into monthly sales |
-| Normalization | Rescale a numeric feature |
+Cleaning fixes quality problems. Transformation changes how data is represented. **Normalization** is one transformation that puts numbers on a suitable scale.
+
+Source: [eStudyHindi: Data preprocessing](https://estudyhindi.com/2019/07/30/data-preprocessing-in-hindi/).
 
 ### Min max formula {#min-max-formula}
 
@@ -259,9 +259,15 @@ Data sources → preparation → database or warehouse server
                                       User interface
 ```
 
-The server supplies task-relevant data. Preparation cleans and transforms it. The engine runs mining methods.
+The **mining engine** runs methods such as classification, clustering, and association analysis.
 
-The knowledge base stores useful hierarchies and domain guidance. Pattern evaluation checks interestingness and quality. The interface lets users state goals and inspect results.
+**Pattern evaluation** checks which results are useful. The **knowledge base** holds field knowledge to guide searching and checking.
+
+The **user interface** lets people state tasks and inspect results. Data sources and the database or warehouse server supply records.
+
+For common item pairs, the engine finds candidates. Evaluation checks them against chosen rules. The interface shows the results.
+
+Source: [eStudyHindi: Data mining architecture](https://estudyhindi.com/2019/02/19/data-mining-architecture-hindi/).
 
 ### Working example {#working-example}
 

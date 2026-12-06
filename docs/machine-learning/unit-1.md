@@ -13,13 +13,13 @@ Start with the meaning of ML. Then learn learning types, data preparation, and t
 
 ### Meaning {#meaning}
 
-Machine learning, or **ML**, helps a computer learn patterns from examples. The learned pattern is used on new cases.
+**Machine learning**, or **ML**, uses examples to learn patterns for a task. It applies the learned pattern to new cases.
 
-A **model** is the learned rule or calculation. **Training** means adjusting the model using examples. A **prediction** is its answer for an input.
+A **model** is the learned rule or calculation. **Training** adjusts it. A **prediction** is its answer.
 
-For example, we give a model past house details and prices. It learns a relation. For a new house, it predicts a price.
+Past house details and prices may help predict a new price. People still select data and methods and check results.
 
-We do not have to write a separate price rule for every house. But people still choose the data, method, and way to check the result.
+Source: [eStudyHindi: Machine learning and its types](https://estudyhindi.com/2026/04/23/machine-learning-kya-hai-hindi/).
 
 ### Main tasks {#main-tasks}
 
@@ -73,19 +73,19 @@ No model is best for every problem. Choose the method and checks to fit the task
 
 ### Supervised learning {#supervised-learning}
 
-Supervised learning uses examples with wanted answers. The model learns a link from inputs to labels.
+**Supervised learning** trains on examples with target answers, called **labels**. It learns a link from input to answer.
 
-Example: an email is given with the label spam or not spam. The model learns to classify new emails.
+For example, labelled emails teach a model to predict spam or not spam.
 
-Training does not mean a person guides every calculation. It means the training examples provide the target answers.
+Source: [eStudyHindi: Machine learning and its types](https://estudyhindi.com/2026/04/23/machine-learning-kya-hai-hindi/).
 
 ### Unsupervised learning {#unsupervised-learning}
 
-Unsupervised learning uses data without those task labels. It looks for structure such as groups.
+**Unsupervised learning** finds structure without given task labels. Clustering is one example: it groups similar customers.
 
-Example: group customers by their buying pattern without giving a group label first. K-means is one such clustering method.
+We still check whether groups help our task. A group number has no automatic real-world meaning.
 
-The groups still need checking. A cluster number does not automatically have a useful real-world meaning.
+Source: [eStudyHindi: Machine learning and its types](https://estudyhindi.com/2026/04/23/machine-learning-kya-hai-hindi/).
 
 ### Comparison {#comparison}
 
@@ -100,14 +100,20 @@ Reinforcement learning is another type. It learns actions through rewards from i
 
 ### Regression and classification {#regression-and-classification}
 
+Both tasks can learn from labelled examples, but their wanted outputs differ.
+
 | Point | Regression | Classification |
 | --- | --- | --- |
-| Output | A number | A class |
-| Example | Predict price | Predict spam class |
-| Common error measure | Mean squared error | Accuracy or class-based measures |
-| Example models | Linear regression, regression trees | Logistic regression, SVM, classifiers |
+| Answer | A numeric amount | A category |
+| Example | Next month's sales total | Sale likely or unlikely |
+| Simple model | Linear regression | Logistic regression |
+| Common check | Size of numeric errors | Correct classes and class-specific errors |
 
-A classifier may first give class scores or probabilities. A rule then chooses a class. A number output alone does not tell us whether a task is regression; a probability can belong to classification.
+In regression, **independent variables** are input details. The **dependent variable** is the target.
+
+Despite its name, logistic regression is commonly used for classification. A predicted probability does not make the task ordinary numeric regression.
+
+Source: [eStudyHindi: Regression in machine learning](https://estudyhindi.com/2022/08/17/regression-machine-learning-hindi/).
 
 ### Model families {#model-families}
 
@@ -189,9 +195,11 @@ Training chooses a model from the allowed space. Validation helps choose setting
 
 ### Meaning {#meaning-2}
 
-Data preparation makes raw data suitable for learning. It includes checking errors, handling missing values, and making inputs consistent.
+**Data preparation** makes collected data ready for learning. Check missing values, wrong entries, repeated records, and inconsistent formats.
 
-A **data set** is a collection of examples. A feature is one input detail, such as height or age.
+A **data set** is a group of examples. A **feature** is one input detail, such as attendance. The preparation rule must suit the data and task.
+
+Source: [eStudyHindi: Data preprocessing](https://estudyhindi.com/2019/07/30/data-preprocessing-in-hindi/).
 
 ### Preparation steps {#preparation-steps}
 

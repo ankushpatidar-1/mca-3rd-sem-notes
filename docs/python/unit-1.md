@@ -15,22 +15,26 @@ The counts are in [01 Important Topics and Repeated Questions](./important-topic
 
 ### Meaning {#meaning}
 
-Python is a programming language. We use it to give instructions to a computer. Its code is easier to read than machine instructions. This is why we call it a **high level language**.
+Python is a language for writing computer programs. Its readable words and short instructions help us learn programming. **High level** means its instructions are easier for people to understand than machine code.
 
-Python is a **general purpose language**. This means we can use it for many kinds of work.
+Python is **general purpose**: we can use it for websites, data work, AI, maths, and repeated file tasks. It supports functions as well as classes and objects.
 
-An **interpreter** is the program that runs Python code. In CPython, the usual version of Python, our code is first changed into an internal form. This form is called bytecode. Python then runs it.
+An **interpreter** runs a Python program. In CPython, the usual Python system, code is first turned into bytecode, an internal form, and then run. Learn this point with the two running modes below.
+
+Source: [eStudyHindi: Python: meaning and features](https://estudyhindi.com/2026/04/21/python-kya-hai-hindi/).
 
 ### Main features {#main-features}
 
-1. **Easy to read:** Many Python instructions look like simple English words.
-2. **Less code:** We can often do a task with fewer lines.
-3. **Indentation:** Spaces at the start of a line show a group of instructions. For example, the lines inside a function need these spaces.
-4. **Dynamic typing:** We do not have to write a type before a variable name. Python knows the type of the value we give it.
-5. **Works on many systems:** Python works on Windows, Linux, and macOS. Some programs may need extra tools to work on another system.
-6. **Ready-made tools:** Python has modules for maths, files, dates, and other work. A module is a group of useful code.
-7. **Supports classes:** We can put related data and functions in a class. Unit 4 explains classes.
-8. **Free and open source:** We can use Python for free. Its source code is also available to read under its licence.
+1. **Readable:** Names and clear spacing help us follow code.
+2. **Short code:** Ready-made tools reduce repeated work.
+3. **Indentation:** Starting spaces group instructions.
+4. **Dynamic typing:** No type declaration is needed before assigning a value.
+5. **Many systems:** Works on Windows, Linux, and macOS; extra tools may be needed.
+6. **Libraries:** Modules provide tools for files, maths, and data.
+7. **Several styles:** Supports functions and classes.
+8. **Free and open source:** Usable under its licence; source code is available.
+
+Source: [eStudyHindi: Python: meaning and features](https://estudyhindi.com/2026/04/21/python-kya-hai-hindi/).
 
 ### Two ways to run Python {#two-ways-to-run-python}
 
@@ -164,7 +168,17 @@ We cannot change every string into a number. For example, `int("hello")` causes 
 
 ### Rules for names {#rules-for-names}
 
-A name can have letters, digits, and `_`. It cannot start with a digit. `marks` and `Marks` are different names. We cannot use Python words such as `if` or `class` as variable names.
+Choose a name that explains the value, such as `total_marks`.
+
+- Use letters, digits, and the underscore `_`.
+- Start with a letter or `_`, never a digit.
+- Do not put spaces inside a name.
+- `score` and `Score` are different names.
+- Do not use a keyword such as `if`, `class`, or `return`.
+
+For example, `unit_2` is valid, but `2unit` is not. Assigning a new value changes what the name refers to.
+
+Source: [eStudyHindi: Python variables](https://estudyhindi.com/2026/04/26/python-variable-hindi/).
 
 **For 10 to 15 marks:** Write the meanings, the type table, examples, dynamic typing, input, type changes, and name rules.
 
@@ -200,13 +214,16 @@ For negative numbers, remember that `//` rounds down. So `-7 // 2` gives `-4`. D
 
 ### Other operators {#other-operators}
 
-- `==` asks whether two values are equal. `!=` asks whether they are different.
-- `<`, `>`, `<=`, and `>=` compare values.
-- `and` joins two conditions that must both be true.
-- `or` joins conditions where at least one must be true.
-- `not` changes true to false, or false to true.
-- `in` checks whether an item is present.
-- `is` checks whether two names point to the same object. Use `==` when checking ordinary values.
+- **Assignment:** `=` gives a value to a name. `total += 2` adds two and assigns the result.
+- **Comparison:** `==`, `!=`, `<`, `>`, `<=`, and `>=` compare values.
+- **Logical:** `and`, `or`, and `not` join or reverse conditions.
+- **Membership:** `in` and `not in` test whether an item is present.
+- **Identity:** `is` and `is not` test whether names refer to the same object.
+- **Bitwise:** `&`, `|`, `^`, `~`, `<<`, and `>>` work on integer bits.
+
+Use `==` for ordinary value checks. `^` is bitwise XOR; `**` is power.
+
+Source: [eStudyHindi: Python operators](https://estudyhindi.com/2018/07/17/python-operators-hindi/).
 
 ### Order of work {#order-of-work}
 
@@ -266,11 +283,13 @@ A comment starts with `#`. It is a note for the person reading the code. Python 
 
 ### Meaning {#meaning-2}
 
-A function is a named group of instructions for one task. We can use it again whenever we need that task.
+A **function** is a group of instructions for a task. Write the task once, then call the function when needed. This saves repeated code and makes a large program easier to follow.
 
-For example, we can write an addition function once. Then we can call it with many pairs of numbers. This saves repeated code.
+Use `def`, a name, parentheses, and a colon to define it. Indent its body. Defining a function does not run its body; calling it does.
 
-A function starts with `def`. The lines inside it have spaces at the start. These spaces are called indentation.
+Input names in the definition are **parameters**. Values supplied in a call are **arguments**. `return` sends a result back to the caller.
+
+Source: [eStudyHindi: Python functions](https://estudyhindi.com/2026/04/22/function-hindi-python/).
 
 ```python
 def add(a, b):
